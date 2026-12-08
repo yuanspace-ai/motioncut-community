@@ -1,0 +1,7 @@
+MotionCut Caption essentials (字幕基础包) v1
+Publisher: YuanBot
+SPDX-License-Identifier: CC0-1.0
+
+YuanBot dedicates the original preset data and catalog presentation in this directory to the public domain under CC0 1.0 Universal.
+
+The license applies to the listed styles and their documentation. Product names identify the publisher and compatible editor.

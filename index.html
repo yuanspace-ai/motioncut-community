@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Three editable subtitle and title styles from YuanBot for MotionCut.">
+<title>Caption essentials · MotionCut</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; background: #f7f8fa; color: #191d24; }
+  body { margin: 0; }
+  main { width: min(62rem, calc(100% - 2rem)); margin: 0 auto; padding: 3rem 0 4rem; }
+  header { border-bottom: 1px solid #d8dde5; padding-bottom: 1.5rem; }
+  h1 { margin: .35rem 0 .4rem; line-height: 1.1; font-size: clamp(2.1rem, 5vw, 3.25rem); }
+  h2 { margin: 0 0 1rem; font-size: 1.25rem; }
+  p { line-height: 1.55; }
+  .meta { margin: 0; color: #4b5666; font-size: .9375rem; }
+  .lead { margin: .75rem 0 0; }
+  section { margin-top: 1.75rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .styles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .875rem; }
+  .styles li { border: 1px solid #d8dde5; border-radius: .75rem; padding: 1rem; background: #fff; }
+  .styles p { margin: .8rem 0 0; color: #4b5666; font-size: .9375rem; }
+  .sample { display: flex; align-items: center; min-height: 4rem; font-size: 1.2rem; }
+  .sample.contrast-surface { min-height: 4rem; padding: 0 .65rem; border-radius: .35rem; background: linear-gradient(140deg, #304d67, #596678); }
+  .contrast { color: #fff; -webkit-text-stroke: .075em #17191f; paint-order: stroke fill; font-weight: 700; }
+  .label { color: #233752; background: #e9f1fc; padding: .12em .32em; border-radius: .20em; font-weight: 650; }
+  .heading { color: #fff; background: #25282f; padding: .12em .30em; border-radius: .10em; font-weight: 750; }
+  .links { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; }
+  a { color: #1759aa; text-decoration-thickness: .075em; text-underline-offset: .2em; }
+  a:focus-visible { outline: .15rem solid #1759aa; outline-offset: .25rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="meta">MotionCut Community</p>
+    <h1>Caption essentials</h1>
+    <p class="meta"><span lang="zh-CN">字幕基础包</span> · YuanBot · Version 1 · CC0</p>
+    <p class="lead">Three editable subtitle and title styles for MotionCut 0.5.4.</p>
+  </header>
+  <section aria-labelledby="styles">
+    <h2 id="styles">Included styles</h2>
+    <ul class="styles">
+      <li>
+        <div class="sample contrast-surface"><strong class="contrast">High contrast</strong></div>
+        <p>White lettering with a dark outline, for busy footage.</p>
+      </li>
+      <li>
+        <div class="sample"><strong class="label">Soft blue label</strong></div>
+        <p>A pale blue label for short names or locations.</p>
+      </li>
+      <li>
+        <div class="sample"><strong class="heading">Chapter heading</strong></div>
+        <p>White lettering on a charcoal panel, for section titles.</p>
+      </li>
+    </ul>
+  </section>
+  <section aria-labelledby="files">
+    <h2 id="files">Catalog files</h2>
+    <ul class="links">
+      <li><a href="./community/v2/catalog.json">Catalog manifest</a></li>
+      <li><a href="./community/v2/shards/886c3ac5d0cd6a9424e7f2c70bb6d255e5f8138cdca374561c32849d7e4e90f6.json">Asset shard</a></li>
+      <li><a href="./SHA256SUMS">SHA-256 checksums</a></li>
+      <li><a href="./LICENSE.txt">CC0 license notice</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
