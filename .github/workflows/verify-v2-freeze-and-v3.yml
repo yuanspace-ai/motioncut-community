@@ -30,18 +30,21 @@ jobs:
             const fs = require("node:fs");
             const path = require("node:path");
 
-            const forbidden = [
+            const forbiddenBrands = [
               "b3BlbmZpbG0=",
               "bW90aW9uZ2l0",
               "YWR1ZGly",
               "6Zi/5p2c",
               "Y2hhdGN1dA==",
-              "bW90aW9uY3V0LnNp",
-            ].map((b) => Buffer.from(b, "base64").toString("utf8"));
+            ].map((b) => new RegExp(Buffer.from(b, "base64").toString("utf8"), "i"));
+            const legacyDomainRe = new RegExp(
+              "(?<![a-z0-9])" + Buffer.from("bW90aW9uY3V0LnNp", "base64").toString("utf8").replace(".", "\\.") + "(?![a-z0-9])",
+              "i",
+            );
 
             const forbiddenCommercial = new Set([
               "price", "priceCents", "price_cents", "accessTier", "access_tier",
-              "tier", "paid", "vip", "sku", "skuCode", "distributionScope", "distribution_scope",
+              "tier", "paid", "vip", "sku", "skuCode", "sku_code", "distributionScope", "distribution_scope",
             ]);
 
             function walk(dir) {
@@ -72,11 +75,8 @@ jobs:
                 continue;
               }
               const text = fs.readFileSync(file, "utf8");
-              const lower = text.toLowerCase();
-              for (const pat of forbidden) {
-                if (lower.includes(pat)) {
-                  throw new Error("Forbidden brand/domain leak in " + file);
-                }
+              if (legacyDomainRe.test(text) || forbiddenBrands.some((re) => re.test(text))) {
+                throw new Error("Forbidden brand/domain leak in " + file);
               }
               if (path.basename(file) === "motioncut.json") {
                 const m = JSON.parse(text);

@@ -36,8 +36,8 @@ A valid `.motioncut` archive is a deterministic ZIP file with **no** duplicate p
 
 | Artifact | Hard Limit |
 |---|---:|
-| Compressed `.motioncut` ZIP | 16 MiB |
-| Uncompressed total size | 64 MiB |
+| Unpacked `card` or `style` pack | 16 MiB |
+| Unpacked `template` pack | 64 MiB |
 | Single `.woff2` font file | 2 MiB |
 | Scrub sprite (`previews/*.webp`) | 80 KiB |
 
@@ -89,7 +89,7 @@ A valid `.motioncut` archive is a deterministic ZIP file with **no** duplicate p
 
 ### 3.2 Forbidden Commercial Fields Inside ZIP
 
-Manifests MUST NOT contain `price`, `priceCents`, `price_cents`, `accessTier`, `access_tier`, `tier`, `paid`, `vip`, `sku`, `skuCode`, `distributionScope`, or `distribution_scope`. Validators MUST reject packages containing any of these keys.
+Manifests MUST NOT contain `price`, `priceCents`, `price_cents`, `accessTier`, `access_tier`, `tier`, `paid`, `vip`, `sku`, `skuCode`, `sku_code`, `distributionScope`, or `distribution_scope`. Validators MUST reject packages containing any of these keys.
 
 ### 3.3 `params` Contract
 
