@@ -1,0 +1,99 @@
+name: Verify V2 Freeze & MotionCut v3.0 Spec
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify legacy v2 catalog & shards are 100% byte-frozen
+        run: |
+          sha256sum -c SHA256SUMS
+
+      - name: Verify MotionCut v3.0 spec, examples & zero brand leaks
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+
+            const forbidden = [
+              "b3BlbmZpbG0=",
+              "bW90aW9uZ2l0",
+              "YWR1ZGly",
+              "6Zi/5p2c",
+              "Y2hhdGN1dA==",
+              "bW90aW9uY3V0LnNp",
+            ].map((b) => Buffer.from(b, "base64").toString("utf8"));
+
+            const forbiddenCommercial = new Set([
+              "price", "priceCents", "price_cents", "accessTier", "access_tier",
+              "tier", "paid", "vip", "sku", "skuCode", "distributionScope", "distribution_scope",
+            ]);
+
+            function walk(dir) {
+              const out = [];
+              if (!fs.existsSync(dir)) return out;
+              for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+                const full = path.join(dir, ent.name);
+                if (ent.isDirectory()) out.push(...walk(full));
+                else out.push(full);
+              }
+              return out;
+            }
+
+            const targets = [...walk("spec"), ...walk("examples")];
+            if (targets.length === 0) throw new Error("Missing spec/ or examples/");
+
+            let manifestCount = 0;
+            let archiveCount = 0;
+            const seenKinds = new Set();
+
+            for (const file of targets) {
+              if (file.endsWith(".motioncut")) {
+                const buf = fs.readFileSync(file);
+                if (buf.length < 4 || buf[0] !== 0x50 || buf[1] !== 0x4b || buf[2] !== 0x03 || buf[3] !== 0x04) {
+                  throw new Error("Invalid ZIP header in " + file);
+                }
+                archiveCount += 1;
+                continue;
+              }
+              const text = fs.readFileSync(file, "utf8");
+              const lower = text.toLowerCase();
+              for (const pat of forbidden) {
+                if (lower.includes(pat)) {
+                  throw new Error("Forbidden brand/domain leak in " + file);
+                }
+              }
+              if (path.basename(file) === "motioncut.json") {
+                const m = JSON.parse(text);
+                if (m.schema !== "motioncut.v3") throw new Error("Invalid schema in " + file);
+                if (!["card", "template", "style"].includes(m.kind)) throw new Error("Invalid kind in " + file);
+                for (const k of Object.keys(m)) {
+                  if (forbiddenCommercial.has(k)) throw new Error("Commercial field " + k + " forbidden in " + file);
+                }
+                seenKinds.add(m.kind);
+                manifestCount += 1;
+              }
+            }
+
+            if (manifestCount < 5) throw new Error("Expected >= 5 starter manifests, found " + manifestCount);
+            if (archiveCount < 5) throw new Error("Expected >= 5 packed .motioncut examples, found " + archiveCount);
+            for (const reqKind of ["card", "template", "style"]) {
+              if (!seenKinds.has(reqKind)) throw new Error("Missing example for kind=" + reqKind);
+            }
+            console.log(JSON.stringify({ ok: true, manifestCount, archiveCount, kinds: [...seenKinds].sort() }));
+          '

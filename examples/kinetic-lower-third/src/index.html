@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;font-family:var(--mc-font-display,"PingFang SC",sans-serif)}
+.lt{position:absolute;left:var(--mc-safe-left,72px);bottom:calc(var(--mc-safe-bottom,140px) + 24px);display:flex;align-items:center;gap:14px;padding:14px 24px;border-radius:var(--mc-radius-md,16px);background:var(--mc-overlay-surface,rgba(255,255,255,.9));color:var(--mc-overlay-ink,#141518);box-shadow:0 12px 32px var(--mc-overlay-scrim,rgba(0,0,0,.22))}
+.bar{width:6px;height:44px;border-radius:4px;background:var(--mc-param-accent,var(--mc-accent,#1A63FF))}
+.name{font-size:32px;font-weight:700;line-height:1.15}.role{font-size:20px;opacity:.75;margin-top:4px}
+</style></head><body>
+<div class="lt" id="lt"><div class="bar"></div><div><div class="name" data-mc-slot="name">创作者姓名</div><div class="role" data-mc-slot="role">产品导演 / 评测主理人</div></div></div>
+<script>
+const lt = document.getElementById('lt');
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+window.film = {
+  duration: 4.5,
+  ready: () => document.fonts ? document.fonts.ready : Promise.resolve(),
+  frame(t) {
+    const enter = 1 - Math.pow(1 - clamp(t / 0.45, 0, 1), 3);
+    const exit = clamp((t - 4.0) / 0.45, 0, 1);
+    lt.style.opacity = String(enter * (1 - exit));
+    lt.style.transform = 'translateX(' + (((1 - enter) * -36) + (exit * -24)).toFixed(2) + 'px)';
+  }
+};
+</script></body></html>

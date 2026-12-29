@@ -1,0 +1,81 @@
+{
+  "schema": "motioncut.v3",
+  "id": "beat-flash-wipe",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "节奏扫光切点转场",
+    "en": "Beat Flash Wipe Transition"
+  },
+  "summary": {
+    "zh-CN": "自动居中吸附镜头切点的快节奏扫光转场，支持换肤。",
+    "en": "Cut-snapping rhythmic wipe transition with style accent theming."
+  },
+  "genres": [
+    "music-beat",
+    "promo",
+    "ecommerce",
+    "vlog"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "official-base"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": null,
+  "durationSec": 0.6,
+  "capabilities": {
+    "themeable": true,
+    "editableParams": false,
+    "anchorAware": true
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "light",
+      "dark",
+      "transparent"
+    ]
+  },
+  "placement": {
+    "role": "transition",
+    "snap": "cut",
+    "cutPoint": 0.5,
+    "loop": false,
+    "defaultBlend": "normal",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "cut",
+      "defaultAt": 0.3,
+      "lock": "cue",
+      "drivers": [
+        "scene-cut",
+        "audio-beat",
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.webp",
+    "scrubSprite": "previews/scrub-sprite.webp",
+    "video": "previews/preview.mp4"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}
