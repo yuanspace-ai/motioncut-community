@@ -1,6 +1,6 @@
 # `.motioncut` v3.0 Open Motion Asset Specification
 
-> Status: **Normative v3.0 (Phase 1)**  
+> Status: **Normative v3.0+ (Backwards-Compatible Runtime & Authoring Unification)**  
 > Media Type: `application/vnd.motioncut+zip`  
 > File Extension: `.motioncut`
 
@@ -19,14 +19,14 @@
 
 ## 2. Canonical Archive Structure
 
-A valid `.motioncut` archive is a deterministic ZIP file with **no** duplicate paths, symlinks, path traversal (`..`), polyglot trailing bytes, or extra unhashed entries:
+A valid `.motioncut` archive is a deterministic ZIP file with **no** duplicate paths (including case-insensitive collisions for Windows/macOS parity), symlinks, path traversal (`..`), Windows reserved device segments, polyglot trailing bytes, or extra unhashed entries:
 
 ```text
 <pack-slug>.motioncut (ZIP, motioncut.json MUST be entry #1)
-├── motioncut.json          # Normative v3.0 manifest (schema: "motioncut.v3")
+├── motioncut.json          # Normative v3.0+ manifest (schema: "motioncut.v3")
 ├── src/                    # Source HTML/CSS/JS/SVG and (for style packs) src/tokens.json
 ├── assets/                 # Optional local fonts (.woff2 ≤ 2MB), images, audio slots
-├── previews/               # poster.webp, optional portraitPoster, scrub-sprite.webp (≤ 80KB), preview.mp4
+├── previews/               # Optional for local authoring/export; Hub publishes real poster/scrubSprite/video
 ├── LICENSE                 # Plain-text license (e.g. CC0-1.0, MIT, Commercial)
 ├── checksums.json          # Closed-world SHA-256 map of every other entry (injected by Signer)
 └── signature.json          # Detached Ed25519 signature envelope over canonical checksums.json
@@ -93,9 +93,16 @@ Manifests MUST NOT contain `price`, `priceCents`, `price_cents`, `accessTier`, `
 
 ### 3.3 `params` Contract
 
-- Each parameter declares `key`, `type` (`"text" | "number" | "color" | "boolean" | "enum"`), `label`, and `default`.
+- Each parameter declares `key`, `type` (`"text" | "number" | "color" | "boolean" | "enum" | "image" | "video" | "audio"`), `label`, and `default`.
 - Color parameters (`"type": "color"`) MUST set `"default": null` and declare `"fallbackToken"` referencing one of the normative color tokens (e.g. `"--mc-accent"`). This ensures cards automatically adapt when the project switches style packs unless the user explicitly overrides the color.
+- Media parameters (`"image" | "video" | "audio"`) MUST set `"default"` to `null` or a safe relative path under `assets/` present in the archive, and MAY set `"accept"` to a subset of `["image", "video", "audio"]`.
 - Multi-scene `template` parameters MAY set `"clipId"` to bind a parameter cleanly to a specific scene clip.
+
+### 3.4 Optional `previews`, Engine Negotiation & Style `aiDna` (v3.0+ Backwards-Compatible Extensions)
+
+- **`previews` (Optional)**: Local authoring, CLI migration, and Studio export archives MAY omit `previews` rather than forging placeholder media bytes. Whenever `previews` is declared, every referenced file MUST exist in the archive, appear in `checksums.json`, and respect size limits (`scrubSprite ≤ 80 KiB`).
+- **Forward-Compatibility Negotiation**: Manifests MAY declare `minEngineVersion` (SemVer string, e.g. `"1.0.151"`) and `requires` (array of capability flags: `"canvas2d" | "webgl2" | "svg" | "audio-reactive" | "caption-bridge" | "ai-dna"`).
+- **Unified AI Visual DNA (`aiDna`, `kind: "style"` only)**: Style packs MAY embed an optional `aiDna` object (`category`, `medium`, `fpsFeel`, `easing`, `typography`, `materials`, `lighting`, `motion`, `camera`, `motionCodeSpec`, `imagePrompt`, `videoPrompt`, `negativePrompt`, `captionPreset`, `radarQuery`, `radarKeywords`, `avoid`) so 24-Token live skins and AI image/video style guides travel in one unified `.motioncut` file.
 
 ---
 
@@ -119,11 +126,12 @@ Style packs reference a `tokens` JSON file (`"schema": "motioncut.tokens.v3"`, e
 
 ---
 
-## 5. Runtime Bridge (`mc-bridge.js`) & Sandbox Isolation
+## 5. Runtime Bridge (`mc-bridge.js`), Theme/Caption Injection & Sandbox Isolation
 
 1. Each preview or render frame runs under a unique per-frame `*.localhost` subdomain bound to its server-side scope token (case-insensitive hostname match; mismatch returns HTTP `403`).
 2. The host injects `mc-bridge.js` before author scripts and establishes a 2-step authenticated `MessageChannel` handshake with a one-time nonce so arbitrary pages cannot spoof control messages.
-3. Motion cards read resolved overrides and timeline state (`t`, `duration`, `fps`, `aspect`, `theme`, `cues`) deterministically for frame-accurate headless capture.
+3. The timeline host exposes `/__film/motioncut-theme.json` (always HTTP `200` with JSON object or `null`, resolving outer project roots across sub-timelines/parts/covers) and `/__film/fonts/mc-theme/<file>.woff2` (strict non-symlink containment) so Studio previews, headless 4K exports, and hardware compositors load all 24 `--mc-*` CSS tokens, bundled `.woff2` `@font-face` rules, literal `captionVars` (`[data-film-captions]`), and responsive `--mc-safe-{top,right,bottom,left}` variables (with `data-mc-avoid-captions` awareness) identically.
+4. Motion cards read resolved overrides and timeline state (`t`, `duration`, `fps`, `aspect`, `surface`, `theme`, `cues`) deterministically for frame-accurate headless capture.
 
 ---
 
