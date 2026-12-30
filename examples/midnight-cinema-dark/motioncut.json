@@ -1,0 +1,70 @@
+{
+  "schema": "motioncut.v3",
+  "id": "midnight-cinema-dark",
+  "version": "1.0.0",
+  "kind": "style",
+  "title": {
+    "zh-CN": "午夜电影哑光深色风格",
+    "en": "Midnight Cinema Dark"
+  },
+  "summary": {
+    "zh-CN": "沉静哑光暗底 + 高饱和电影强调色 + 独立透明叠层护眼配色。",
+    "en": "Matte cinematic dark palette with vibrant accent and independent overlay scrims."
+  },
+  "genres": [
+    "cinema",
+    "music-beat",
+    "promo",
+    "vlog",
+    "talk"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "official-base"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": "src/tokens.json",
+  "durationSec": 3,
+  "capabilities": {
+    "themeable": true,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "dark"
+    ]
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.webp",
+    "scrubSprite": "previews/scrub-sprite.webp",
+    "video": "previews/preview.mp4"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

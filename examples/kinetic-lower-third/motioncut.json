@@ -1,0 +1,117 @@
+{
+  "schema": "motioncut.v3",
+  "id": "kinetic-lower-third",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "透明叠层人物名牌",
+    "en": "Kinetic Lower Third"
+  },
+  "summary": {
+    "zh-CN": "透明视频叠加名牌，自带保护托底并自动避让底部字幕。",
+    "en": "Transparent overlay lower-third with scrim readability and caption avoidance."
+  },
+  "genres": [
+    "vlog",
+    "tutorial",
+    "promo",
+    "talk"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "official-base"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": null,
+  "durationSec": 4.5,
+  "capabilities": {
+    "themeable": true,
+    "editableParams": true,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": true,
+    "surface": "overlay",
+    "themes": [
+      "light",
+      "dark",
+      "transparent"
+    ]
+  },
+  "placement": {
+    "role": "lower-third",
+    "snap": "free",
+    "loop": false,
+    "defaultBlend": "normal",
+    "avoidCaptions": true
+  },
+  "params": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "zh-CN": "姓名",
+        "en": "Name"
+      },
+      "default": "创作者姓名",
+      "bind": {
+        "selector": "[data-mc-slot='name']"
+      }
+    },
+    {
+      "key": "role",
+      "type": "text",
+      "label": {
+        "zh-CN": "身份",
+        "en": "Role"
+      },
+      "default": "产品导演 / 评测主理人",
+      "bind": {
+        "selector": "[data-mc-slot='role']"
+      }
+    },
+    {
+      "key": "accent",
+      "type": "color",
+      "label": {
+        "zh-CN": "竖条色",
+        "en": "Accent Bar"
+      },
+      "default": null,
+      "fallbackToken": "--mc-accent",
+      "bind": {
+        "cssVar": "--mc-param-accent"
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.webp",
+    "portraitPoster": "previews/poster-9x16.webp",
+    "scrubSprite": "previews/scrub-sprite.webp",
+    "video": "previews/preview.mp4"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

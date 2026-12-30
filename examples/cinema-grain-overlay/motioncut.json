@@ -1,0 +1,76 @@
+{
+  "schema": "motioncut.v3",
+  "id": "cinema-grain-overlay",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "电影胶片颗粒叠加层",
+    "en": "Cinema Film Grain Overlay"
+  },
+  "summary": {
+    "zh-CN": "透明可循环电影质感颗粒叠加层，适配 MV、Vlog 与宣传片。",
+    "en": "Looping transparent film-grain overlay for MV, Vlog, and cinema edits."
+  },
+  "genres": [
+    "vlog",
+    "music-beat",
+    "cinema",
+    "promo"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "official-base"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": null,
+  "durationSec": 4,
+  "capabilities": {
+    "themeable": false,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "placement": {
+    "role": "overlay",
+    "snap": "free",
+    "loop": true,
+    "defaultBlend": "screen",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.webp",
+    "scrubSprite": "previews/scrub-sprite.webp",
+    "video": "previews/preview.mp4"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

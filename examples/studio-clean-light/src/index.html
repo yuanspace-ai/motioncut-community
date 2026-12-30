@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--mc-bg,#F7F6F2);color:var(--mc-ink,#141518);font-family:var(--mc-font-display,"PingFang SC",sans-serif);display:grid;place-items:center}
+.wrap{width:min(82%,980px);padding:48px;border-radius:var(--mc-radius-lg,28px);background:var(--mc-surface,#fff);border:1px solid var(--mc-border,rgba(0,0,0,.1));box-shadow:var(--mc-shadow,0 16px 40px rgba(0,0,0,.1))}
+.badge{display:inline-block;padding:8px 16px;border-radius:var(--mc-radius-sm,8px);background:var(--mc-accent-soft,rgba(26,99,255,.12));color:var(--mc-accent,#1A63FF);font-weight:700;font-size:20px}
+h1{font-size:64px;margin:20px 0 12px}p{font-size:26px;color:var(--mc-ink-muted,#5B606B);margin:0}
+</style></head><body>
+<div class="wrap" id="w"><div class="badge">MotionCut v3 Style</div><h1>极简明亮工作室风格</h1><p>24 标准语义 CSS 变量 + 字幕样式实时同步</p></div>
+<script>
+const w = document.getElementById('w');
+window.film = { duration: 3.0, ready: () => document.fonts ? document.fonts.ready : Promise.resolve(), frame(t) { const p = Math.min(1, t / 0.45); w.style.opacity = String(p); w.style.transform = 'translateY(' + ((1 - p) * 20).toFixed(2) + 'px)'; } };
+</script></body></html>

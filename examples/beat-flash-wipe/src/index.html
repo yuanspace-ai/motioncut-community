@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}
+#bar{position:absolute;inset:0;background:var(--mc-accent,#1A63FF);transform-origin:left center}
+</style></head><body><div id="bar"></div>
+<script>
+const bar = document.getElementById('bar');
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+window.film = {
+  duration: 0.6,
+  frame(t) {
+    const p = clamp(t / 0.6, 0, 1);
+    const x = p < 0.5 ? (p * 2 - 1) * 100 : (p - 0.5) * 200;
+    bar.style.transform = 'translateX(' + x.toFixed(2) + '%)';
+  }
+};
+</script></body></html>

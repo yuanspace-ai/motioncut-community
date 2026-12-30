@@ -1,0 +1,70 @@
+{
+  "schema": "motioncut.v3",
+  "id": "studio-clean-light",
+  "version": "1.0.0",
+  "kind": "style",
+  "title": {
+    "zh-CN": "极简明亮工作室风格",
+    "en": "Studio Clean Light"
+  },
+  "summary": {
+    "zh-CN": "克制高亮画布 + 高对比透明叠层 + 同步字幕样式，适合全题材通用。",
+    "en": "Clean bright canvas + crisp overlay scrim tokens + synced caption style."
+  },
+  "genres": [
+    "promo",
+    "tutorial",
+    "vlog",
+    "ecommerce",
+    "talk"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "official-base"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": "src/tokens.json",
+  "durationSec": 3,
+  "capabilities": {
+    "themeable": true,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.webp",
+    "scrubSprite": "previews/scrub-sprite.webp",
+    "video": "previews/preview.mp4"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "motioncut.v3",
+  "id": "metric-pulse-card",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "弹性数据脉冲卡",
+    "en": "Metric Pulse Card"
+  },
+  "summary": {
+    "zh-CN": "全题材通用核心数据动效卡，支持横竖屏安全区、换肤与多时钟踩点。",
+    "en": "Universal metric card with adaptive safe areas, theming, and multi-driver cues."
+  },
+  "genres": [
+    "promo",
+    "vlog",
+    "tutorial",
+    "ecommerce",
+    "music-beat",
+    "talk"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "official-base"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": null,
+  "durationSec": 4.2,
+  "capabilities": {
+    "themeable": true,
+    "editableParams": true,
+    "anchorAware": true
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "nativeSize": {
+      "width": 1920,
+      "height": 1080
+    },
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "placement": {
+    "role": "graphic",
+    "snap": "beat",
+    "cutPoint": null,
+    "loop": false,
+    "defaultBlend": "normal",
+    "box": {
+      "x": 0.5,
+      "y": 0.5,
+      "fit": 1
+    },
+    "avoidCaptions": true
+  },
+  "params": [
+    {
+      "key": "headline",
+      "type": "text",
+      "label": {
+        "zh-CN": "主标题",
+        "en": "Headline"
+      },
+      "default": "核心效率提升",
+      "maxChars": {
+        "zh-CN": 16,
+        "en": 38
+      },
+      "bind": {
+        "selector": "[data-mc-slot='headline']"
+      }
+    },
+    {
+      "key": "metric",
+      "type": "text",
+      "label": {
+        "zh-CN": "核心数值",
+        "en": "Metric"
+      },
+      "default": "3.2×",
+      "maxChars": {
+        "zh-CN": 10,
+        "en": 10
+      },
+      "bind": {
+        "selector": "[data-mc-slot='metric']"
+      }
+    },
+    {
+      "key": "accent",
+      "type": "color",
+      "label": {
+        "zh-CN": "强调色",
+        "en": "Accent Color"
+      },
+      "default": null,
+      "fallbackToken": "--mc-accent",
+      "bind": {
+        "cssVar": "--mc-param-accent"
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    },
+    {
+      "id": "peak",
+      "defaultAt": 0.8,
+      "lock": "cue",
+      "drivers": [
+        "audio-beat",
+        "scene-cut",
+        "speech-cue",
+        "timeline"
+      ]
+    },
+    {
+      "id": "exit",
+      "defaultAt": -0.45,
+      "lock": "end",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.webp",
+    "portraitPoster": "previews/poster-9x16.webp",
+    "scrubSprite": "previews/scrub-sprite.webp",
+    "video": "previews/preview.mp4"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

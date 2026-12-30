@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}
+canvas{width:100%;height:100%;display:block}
+</style></head><body><canvas id="c" width="640" height="360"></canvas>
+<script>
+const canvas = document.getElementById('c');
+const ctx2d = canvas.getContext('2d');
+window.film = {
+  duration: 4.0,
+  frame(t) {
+    const w = canvas.width, h = canvas.height;
+    const img = ctx2d.createImageData(w, h);
+    let seed = Math.floor(t * 24) * 2654435761 >>> 0;
+    for (let i = 0; i < img.data.length; i += 4) {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      const v = (seed >>> 24) & 255;
+      img.data[i] = v; img.data[i + 1] = v; img.data[i + 2] = v; img.data[i + 3] = 22;
+    }
+    ctx2d.putImageData(img, 0, 0);
+  }
+};
+</script></body></html>
