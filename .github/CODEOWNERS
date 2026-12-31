@@ -1,0 +1,13 @@
+# Official MotionCut namespaces, allowlist, specification, verification tools & CI require maintainer approval.
+/packs/@yuantanzhang/ @YuanSleuth
+/packs/@yuanbot/ @YuanSleuth
+/packs/@motioncut/ @YuanSleuth
+/packs/@official/ @YuanSleuth
+/packs/@lingmengdao/ @YuanSleuth
+/packs/@yuanspace/ @YuanSleuth
+/examples/ @YuanSleuth
+/registry/official-allowlist.json @YuanSleuth
+/tools/ @YuanSleuth
+/spec/ @YuanSleuth
+/.github/ @YuanSleuth
+/SHA256SUMS @YuanSleuth

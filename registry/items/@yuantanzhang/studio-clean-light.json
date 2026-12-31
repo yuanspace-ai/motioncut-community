@@ -1,0 +1,145 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": true
+  },
+  "downloadUrl": "examples/dist/studio-clean-light.motioncut",
+  "durationSec": 3,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1414,
+      "path": "motioncut.json",
+      "sha256": "e4a5d006c47ee75d1d2506142f92530f3ea1f8a648d170da4093df74553e6c33"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "0f67897c7b600ac8b2bd4bfbb0f8d7d2d486eb149234db507bd364faba9a342c"
+    },
+    {
+      "bytes": 1300,
+      "path": "src/index.html",
+      "sha256": "d0e12f00668e831d1f91040b6b40bc6ea74216c6dff5ad779ed5dc1c9b0eba98"
+    },
+    {
+      "bytes": 1383,
+      "path": "src/tokens.json",
+      "sha256": "48ea7c6bf60ad87242f5e708d855c38360b6614fb31599fc6cb6c2d82a286e46"
+    }
+  ],
+  "genres": [
+    "promo",
+    "tutorial",
+    "vlog",
+    "ecommerce",
+    "talk"
+  ],
+  "integrity": {
+    "archiveBytes": 3594,
+    "archiveSha256": "03359c8a0bb16544505592291a462045600abc410beb99402911e4c460027318",
+    "checksumsSha256": "98ea40e3786319d5afc556ce2a70dc206dc84641c7c2d5a1180da3f7e1e75264"
+  },
+  "kind": "style",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/studio-clean-light@1.0.0",
+  "placement": null,
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fstudio-clean-light",
+  "qualifiedId": "@yuantanzhang/studio-clean-light",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "studio-clean-light",
+  "sourceDir": "examples/studio-clean-light",
+  "styleTokens": {
+    "captionVars": {
+      "--box": "rgba(255, 255, 255, 0.9)",
+      "--box-pad": "6px 14px",
+      "--box-radius": "10px",
+      "--color": "#141518",
+      "--font": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--size": "44px",
+      "--stroke": "0px",
+      "--stroke-color": "transparent",
+      "--weight": "700"
+    },
+    "schema": "motioncut.tokens.v3",
+    "surfaceDefault": "canvas",
+    "tokens": {
+      "--mc-accent": "#1A63FF",
+      "--mc-accent-ink": "#FFFFFF",
+      "--mc-accent-soft": "rgba(26, 99, 255, 0.12)",
+      "--mc-bg": "#F7F6F2",
+      "--mc-border": "rgba(20, 21, 24, 0.12)",
+      "--mc-danger": "#DC2626",
+      "--mc-ease-enter": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "--mc-ease-exit": "cubic-bezier(0.4, 0, 1, 1)",
+      "--mc-font-body": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--mc-font-display": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--mc-font-mono": "\"JetBrains Mono\", monospace",
+      "--mc-ink": "#141518",
+      "--mc-ink-muted": "#5B606B",
+      "--mc-overlay-ink": "#141518",
+      "--mc-overlay-scrim": "rgba(14, 16, 22, 0.24)",
+      "--mc-overlay-surface": "rgba(255, 255, 255, 0.88)",
+      "--mc-positive": "#12A150",
+      "--mc-radius-lg": "28px",
+      "--mc-radius-md": "16px",
+      "--mc-radius-sm": "8px",
+      "--mc-shadow": "0 16px 40px rgba(15, 23, 42, 0.12)",
+      "--mc-surface": "#FFFFFF",
+      "--mc-surface-alt": "#EFECE6",
+      "--mc-warning": "#D97706"
+    }
+  },
+  "summary": {
+    "en": "Clean bright canvas + crisp overlay scrim tokens + synced caption style.",
+    "zh-CN": "克制高亮画布 + 高对比透明叠层 + 同步字幕样式，适合全题材通用。"
+  },
+  "title": {
+    "en": "Studio Clean Light",
+    "zh-CN": "极简明亮工作室风格"
+  },
+  "tokensPath": "src/tokens.json",
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

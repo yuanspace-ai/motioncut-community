@@ -1,0 +1,166 @@
+{
+  "schema": "motioncut.v3",
+  "id": "quote-callout-card",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "评论痛点金句引用卡",
+    "en": "Editorial Quote Callout Card"
+  },
+  "summary": {
+    "zh-CN": "适配评论区高赞质疑与金句特写的高质感引用卡片，支持 24-Token 自动换肤、横竖屏避字幕安全区与阻尼弹性入场。",
+    "en": "Editorial callout card for high-signal quotes and audience questions with 24-token theming, caption-safe margins, and spring entrance."
+  },
+  "genres": [
+    "talk",
+    "tutorial",
+    "promo",
+    "vlog"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "editorial-kit"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": null,
+  "durationSec": 4.8,
+  "minEngineVersion": "1.0.151",
+  "requires": [
+    "caption-bridge"
+  ],
+  "capabilities": {
+    "themeable": true,
+    "editableParams": true,
+    "anchorAware": true
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "nativeSize": {
+      "width": 1920,
+      "height": 1080
+    },
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "placement": {
+    "role": "graphic",
+    "snap": "speech-cue",
+    "cutPoint": null,
+    "loop": false,
+    "defaultBlend": "normal",
+    "box": {
+      "x": 0.5,
+      "y": 0.48,
+      "fit": 1
+    },
+    "avoidCaptions": true
+  },
+  "params": [
+    {
+      "key": "tag",
+      "type": "text",
+      "label": {
+        "zh-CN": "顶部标签",
+        "en": "Eyebrow Tag"
+      },
+      "default": "评论区高赞追问",
+      "maxChars": {
+        "zh-CN": 14,
+        "en": 28
+      },
+      "bind": {
+        "selector": "[data-mc-slot='tag']"
+      }
+    },
+    {
+      "key": "quote",
+      "type": "text",
+      "label": {
+        "zh-CN": "核心金句",
+        "en": "Quote Text"
+      },
+      "default": "参数看着都很强，但真正每天用起来，到底值不值得花这笔钱？",
+      "maxChars": {
+        "zh-CN": 48,
+        "en": 120
+      },
+      "bind": {
+        "selector": "[data-mc-slot='quote']"
+      }
+    },
+    {
+      "key": "author",
+      "type": "text",
+      "label": {
+        "zh-CN": "来源标注",
+        "en": "Attribution"
+      },
+      "default": "实测评论区 · 2.4k 赞同",
+      "maxChars": {
+        "zh-CN": 24,
+        "en": 48
+      },
+      "bind": {
+        "selector": "[data-mc-slot='author']"
+      }
+    },
+    {
+      "key": "accent",
+      "type": "color",
+      "label": {
+        "zh-CN": "强调色",
+        "en": "Accent Color"
+      },
+      "default": null,
+      "fallbackToken": "--mc-accent",
+      "bind": {
+        "cssVar": "--mc-param-accent"
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    },
+    {
+      "id": "emphasis",
+      "defaultAt": 0.9,
+      "lock": "cue",
+      "drivers": [
+        "speech-cue",
+        "audio-beat",
+        "timeline"
+      ]
+    },
+    {
+      "id": "exit",
+      "defaultAt": -0.45,
+      "lock": "end",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

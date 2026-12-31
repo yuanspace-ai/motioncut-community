@@ -1,0 +1,176 @@
+{
+  "aiDna": {
+    "avoid": [
+      "neon-glare",
+      "cluttered-rainbow-badges",
+      "linear-robotic-slide"
+    ],
+    "camera": "Locked editorial frame with subtle 1.02x breathing push",
+    "captionPreset": "editorial-clean-bottom",
+    "category": "editorial-explainer",
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "fpsFeel": "60fps-silky-damped",
+    "imagePrompt": "Minimal editorial infographic illustration on matte warm ivory paper #F6F4EE, crisp charcoal ink #15171A, single vermilion accent #C84B31, clean architectural grid, generous negative space",
+    "lighting": "Even studio daylight, zero neon glow",
+    "materials": "Matte warm porcelain paper, hairline borders, soft diffused elevation",
+    "medium": "clean-vector-and-tactile-paper",
+    "motion": "Anticipation, spring settle, follow-through",
+    "motionCodeSpec": "Drive every card strictly from window.film.frame(t, ctx) consuming var(--mc-*) tokens",
+    "negativePrompt": "neon glow, cyberpunk clutter, oversaturated rainbow gradients, cheap 3D bevel, watermark",
+    "radarKeywords": [
+      "editorial",
+      "warm-paper",
+      "infographic"
+    ],
+    "radarQuery": "AI industry deep dive editorial explainer visual style",
+    "typography": "High-contrast Chinese sans display with tabular mono metrics",
+    "videoPrompt": "Calm editorial motion graphic camera glide over warm matte ivory surface, tactile print aesthetic, natural studio lighting, zero flicker"
+  },
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": true
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/warm-editorial-paper@1.0.0.motioncut",
+  "durationSec": 3,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 2951,
+      "path": "motioncut.json",
+      "sha256": "aed68aa40b3ff51a513dccae7ce811722f4bd8e3a3ea1b318eafd34ce33f85f1"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "764e6afa1bd5f32ef22f7ecdac592d55e501c302de61b2a0b9dc8fdb6c6c8fe9"
+    },
+    {
+      "bytes": 2472,
+      "path": "src/index.html",
+      "sha256": "001924d7174241d55a43b986ed168e783fdc47c2e2c740d9131a364a4569bb42"
+    },
+    {
+      "bytes": 1385,
+      "path": "src/tokens.json",
+      "sha256": "d348c06e8f7f8c272386d4606c0dbc32b941bb0b4d3ec6a7fbb49438251774b9"
+    }
+  ],
+  "genres": [
+    "talk",
+    "tutorial",
+    "promo"
+  ],
+  "integrity": {
+    "archiveBytes": 4157,
+    "archiveSha256": "ea12b96dca6a44d8a64815a6f8c041f8e04d055bde6f4d16b2f839351766c469",
+    "checksumsSha256": "bb218cddc7f1aaec4ddb2bd2d3a05d93ca2710c60e3f0bb0215f7cea0ebd8c13"
+  },
+  "kind": "style",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": "@yuantanzhang/studio-clean-light@1.0.0"
+  },
+  "minEngineVersion": "1.0.151",
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [
+      "ai-dna",
+      "caption-bridge"
+    ],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/warm-editorial-paper@1.0.0",
+  "placement": null,
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fwarm-editorial-paper",
+  "qualifiedId": "@yuantanzhang/warm-editorial-paper",
+  "requires": [
+    "caption-bridge",
+    "ai-dna"
+  ],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "warm-editorial-paper",
+  "sourceDir": "packs/@yuantanzhang/warm-editorial-paper",
+  "styleTokens": {
+    "captionVars": {
+      "--box": "rgba(246, 244, 238, 0.94)",
+      "--box-pad": "6px 16px",
+      "--box-radius": "10px",
+      "--color": "#15171A",
+      "--font": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--size": "44px",
+      "--stroke": "0px",
+      "--stroke-color": "transparent",
+      "--weight": "700"
+    },
+    "schema": "motioncut.tokens.v3",
+    "surfaceDefault": "canvas",
+    "tokens": {
+      "--mc-accent": "#C84B31",
+      "--mc-accent-ink": "#FFFFFF",
+      "--mc-accent-soft": "rgba(200, 75, 49, 0.12)",
+      "--mc-bg": "#F6F4EE",
+      "--mc-border": "rgba(21, 23, 26, 0.12)",
+      "--mc-danger": "#B91C1C",
+      "--mc-ease-enter": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "--mc-ease-exit": "cubic-bezier(0.4, 0, 1, 1)",
+      "--mc-font-body": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--mc-font-display": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--mc-font-mono": "\"JetBrains Mono\", monospace",
+      "--mc-ink": "#15171A",
+      "--mc-ink-muted": "#5C626E",
+      "--mc-overlay-ink": "#15171A",
+      "--mc-overlay-scrim": "rgba(21, 23, 26, 0.16)",
+      "--mc-overlay-surface": "rgba(246, 244, 238, 0.92)",
+      "--mc-positive": "#1F7A4C",
+      "--mc-radius-lg": "24px",
+      "--mc-radius-md": "16px",
+      "--mc-radius-sm": "8px",
+      "--mc-shadow": "0 18px 46px rgba(21, 23, 26, 0.09)",
+      "--mc-surface": "#FFFFFF",
+      "--mc-surface-alt": "#EDE9DF",
+      "--mc-warning": "#B45309"
+    }
+  },
+  "summary": {
+    "en": "Restrained 60/30/10 warm porcelain canvas with vermilion editorial accent, synced caption tokens, and unified AI visual DNA.",
+    "zh-CN": "60/30/10 克制暖白瓷底色 + 朱砂强调色 + 同步字幕样式与完整 AI 视觉 DNA，适合商业科技深度口播与教程。"
+  },
+  "title": {
+    "en": "Warm Editorial Porcelain Style",
+    "zh-CN": "暖白瓷纸感深度解说风格"
+  },
+  "tokensPath": "src/tokens.json",
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

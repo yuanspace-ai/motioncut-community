@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; font-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="description" content="MotionCut v3.0 Open Decentralized Registry & Interactive 24-Token Live Playground.">
+  <title>MotionCut v3 · Open Registry &amp; Live Playground</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <div>
+          <h1>MotionCut v3 Registry</h1>
+          <p class="subtitle">去中心化开放动效注册表 · 24-Token 实时换肤与帧级沙盒</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a class="btn-ghost" href="../registry/index.json" target="_blank" rel="noopener">registry.json</a>
+        <a class="btn-ghost" href="../spec/motioncut-registry.md" target="_blank" rel="noopener">开放协议</a>
+        <button class="btn-ghost" id="btn-theme" type="button">深色外观</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <aside class="sidebar" aria-label="Pack directory">
+      <div class="controls">
+        <input id="search-input" class="search" type="search" placeholder="搜索动效卡 / 模板 / 风格包..." autocomplete="off">
+        <div class="tabs" id="kind-tabs" role="tablist" aria-label="资产类型筛选">
+          <button type="button" class="tab active" role="tab" aria-selected="true" data-kind="all">全部</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-kind="card">动效卡</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-kind="template">模板</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-kind="style">风格包</button>
+        </div>
+      </div>
+      <div class="catalog-meta" id="catalog-meta">正在加载注册表…</div>
+      <ul class="pack-list" id="pack-list"></ul>
+    </aside>
+
+    <section class="workspace" aria-label="Live sandbox playground">
+      <div class="stage-card">
+        <div class="stage-bar">
+          <div class="stage-title-group">
+            <h2 id="active-title">选择一个资产包</h2>
+            <code id="active-ref" class="ref-pill">—</code>
+          </div>
+          <div class="stage-controls">
+            <label class="inline-field" id="scene-field" hidden>
+              <span>模板分镜</span>
+              <select id="scene-select"></select>
+            </label>
+            <label class="inline-field">
+              <span>套用风格</span>
+              <select id="style-select"></select>
+            </label>
+            <div class="aspect-group" id="aspect-group" role="group" aria-label="Aspect ratio"></div>
+          </div>
+        </div>
+
+        <div class="stage-error" id="stage-error" role="alert" hidden></div>
+
+        <div class="stage-viewport">
+          <div class="frame-shell" id="frame-shell" data-aspect="16:9">
+            <iframe
+              id="sandbox-frame"
+              title="MotionCut isolated sandbox preview"
+              sandbox="allow-scripts"
+              referrerpolicy="no-referrer"
+              src="./sandbox.html"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="timeline-bar">
+          <button type="button" class="btn-primary" id="btn-play">播放</button>
+          <input id="time-scrubber" class="scrubber" type="range" min="0" max="4" step="0.01" value="1.2">
+          <span class="time-readout" id="time-readout">0.00s / 0.00s</span>
+        </div>
+      </div>
+
+      <div class="inspector-grid">
+        <section class="panel">
+          <h3>实时参数 &amp; 24-Token 调参</h3>
+          <div id="params-container" class="form-stack"></div>
+          <div class="token-overrides" id="token-overrides">
+            <label class="field-row">
+              <span>自定义强调色 (--mc-accent)</span>
+              <div class="color-row">
+                <input type="color" id="override-accent" value="#1A63FF">
+                <button type="button" class="btn-mini" id="btn-reset-accent">跟随风格</button>
+              </div>
+            </label>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>安全审计 &amp; 锁定版本安装</h3>
+          <div class="badges" id="security-badges"></div>
+          <dl class="facts" id="integrity-facts"></dl>
+          <div class="cli-box">
+            <code id="cli-command">—</code>
+            <button type="button" class="btn-mini" id="btn-copy-cli">复制命令</button>
+          </div>
+          <div class="action-row">
+            <a class="btn-primary" id="btn-download" href="#" download>下载 .motioncut</a>
+            <a class="btn-ghost" id="btn-item-json" href="#" target="_blank" rel="noopener">查看 item.json</a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

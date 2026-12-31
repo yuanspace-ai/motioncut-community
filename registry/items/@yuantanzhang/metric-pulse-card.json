@@ -1,0 +1,182 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    },
+    {
+      "defaultAt": 0.8,
+      "drivers": [
+        "audio-beat",
+        "scene-cut",
+        "speech-cue",
+        "timeline"
+      ],
+      "id": "peak",
+      "lock": "cue"
+    },
+    {
+      "defaultAt": -0.45,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "exit",
+      "lock": "end"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": true,
+    "editableParams": true,
+    "themeable": true
+  },
+  "downloadUrl": "examples/dist/metric-pulse-card.motioncut",
+  "durationSec": 4.2,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 2989,
+      "path": "motioncut.json",
+      "sha256": "96b3382c4427d99eb3f6bd1286e2534580598aefac4d91214f8d8a44b52f37a1"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "0f67897c7b600ac8b2bd4bfbb0f8d7d2d486eb149234db507bd364faba9a342c"
+    },
+    {
+      "bytes": 1951,
+      "path": "src/index.html",
+      "sha256": "f33e6486a3709093879faa969dd3fc1168146bbd88ac3983c7d14913c748bcce"
+    }
+  ],
+  "genres": [
+    "promo",
+    "vlog",
+    "tutorial",
+    "ecommerce",
+    "music-beat",
+    "talk"
+  ],
+  "integrity": {
+    "archiveBytes": 3733,
+    "archiveSha256": "f3d4ed093a25dc14867d6d17e0992807a23bc9dcad2d74e84cdfc463cb16fce7",
+    "checksumsSha256": "2c3a89c4f570ea7618d7d5fe09f3d088fce96426353b21e1f5a27b6691b7bafe"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [
+    {
+      "bind": {
+        "selector": "[data-mc-slot='headline']"
+      },
+      "default": "核心效率提升",
+      "key": "headline",
+      "label": {
+        "en": "Headline",
+        "zh-CN": "主标题"
+      },
+      "maxChars": {
+        "en": 38,
+        "zh-CN": 16
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "selector": "[data-mc-slot='metric']"
+      },
+      "default": "3.2×",
+      "key": "metric",
+      "label": {
+        "en": "Metric",
+        "zh-CN": "核心数值"
+      },
+      "maxChars": {
+        "en": 10,
+        "zh-CN": 10
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "cssVar": "--mc-param-accent"
+      },
+      "default": null,
+      "fallbackToken": "--mc-accent",
+      "key": "accent",
+      "label": {
+        "en": "Accent Color",
+        "zh-CN": "强调色"
+      },
+      "type": "color"
+    }
+  ],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/metric-pulse-card@1.0.0",
+  "placement": {
+    "avoidCaptions": true,
+    "box": {
+      "fit": 1,
+      "x": 0.5,
+      "y": 0.5
+    },
+    "cutPoint": null,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "graphic",
+    "snap": "beat"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fmetric-pulse-card",
+  "qualifiedId": "@yuantanzhang/metric-pulse-card",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "nativeSize": {
+      "height": 1080,
+      "width": 1920
+    },
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "metric-pulse-card",
+  "sourceDir": "examples/metric-pulse-card",
+  "summary": {
+    "en": "Universal metric card with adaptive safe areas, theming, and multi-driver cues.",
+    "zh-CN": "全题材通用核心数据动效卡，支持横竖屏安全区、换肤与多时钟踩点。"
+  },
+  "title": {
+    "en": "Metric Pulse Card",
+    "zh-CN": "弹性数据脉冲卡"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}
