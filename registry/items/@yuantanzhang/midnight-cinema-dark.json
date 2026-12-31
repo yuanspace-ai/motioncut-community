@@ -1,0 +1,145 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": true
+  },
+  "downloadUrl": "examples/dist/midnight-cinema-dark.motioncut",
+  "durationSec": 3,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1418,
+      "path": "motioncut.json",
+      "sha256": "b6a774cf58aadd9f3c7f0993795b8785b062cbc7ec4072adbf85a9a59f71cda1"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "0f67897c7b600ac8b2bd4bfbb0f8d7d2d486eb149234db507bd364faba9a342c"
+    },
+    {
+      "bytes": 1303,
+      "path": "src/index.html",
+      "sha256": "6d347a91697fbcdff9204b97b8d6e4f2ebd96d9fa1d237e2680b494609bb8a84"
+    },
+    {
+      "bytes": 1382,
+      "path": "src/tokens.json",
+      "sha256": "8ab23d160912744eeca03359818dd086435bc4f2e3030c80f344a4d4061ddf7d"
+    }
+  ],
+  "genres": [
+    "cinema",
+    "music-beat",
+    "promo",
+    "vlog",
+    "talk"
+  ],
+  "integrity": {
+    "archiveBytes": 3581,
+    "archiveSha256": "694afcb7790b34c37b612ba9a8bf5a53f058f6aa459b8212f78d8ab781720946",
+    "checksumsSha256": "647dffa3926eccfc4d21017a659c40d7719036404d8d404687d9bb98b1f380d4"
+  },
+  "kind": "style",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/midnight-cinema-dark@1.0.0",
+  "placement": null,
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fmidnight-cinema-dark",
+  "qualifiedId": "@yuantanzhang/midnight-cinema-dark",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "dark"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "midnight-cinema-dark",
+  "sourceDir": "examples/midnight-cinema-dark",
+  "styleTokens": {
+    "captionVars": {
+      "--box": "rgba(11, 13, 18, 0.72)",
+      "--box-pad": "6px 14px",
+      "--box-radius": "10px",
+      "--color": "#FFFFFF",
+      "--font": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--size": "44px",
+      "--stroke": "2px",
+      "--stroke-color": "rgba(0, 0, 0, 0.85)",
+      "--weight": "700"
+    },
+    "schema": "motioncut.tokens.v3",
+    "surfaceDefault": "canvas",
+    "tokens": {
+      "--mc-accent": "#FF5E3A",
+      "--mc-accent-ink": "#FFFFFF",
+      "--mc-accent-soft": "rgba(255, 94, 58, 0.18)",
+      "--mc-bg": "#0B0D12",
+      "--mc-border": "rgba(244, 246, 250, 0.14)",
+      "--mc-danger": "#EF4444",
+      "--mc-ease-enter": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "--mc-ease-exit": "cubic-bezier(0.4, 0, 1, 1)",
+      "--mc-font-body": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--mc-font-display": "\"PingFang SC\", \"Inter\", sans-serif",
+      "--mc-font-mono": "\"JetBrains Mono\", monospace",
+      "--mc-ink": "#F4F6FA",
+      "--mc-ink-muted": "#9BA3B4",
+      "--mc-overlay-ink": "#F8FAFC",
+      "--mc-overlay-scrim": "rgba(0, 0, 0, 0.48)",
+      "--mc-overlay-surface": "rgba(11, 13, 18, 0.78)",
+      "--mc-positive": "#22C55E",
+      "--mc-radius-lg": "28px",
+      "--mc-radius-md": "16px",
+      "--mc-radius-sm": "8px",
+      "--mc-shadow": "0 24px 56px rgba(0, 0, 0, 0.55)",
+      "--mc-surface": "#151923",
+      "--mc-surface-alt": "#1E2432",
+      "--mc-warning": "#F59E0B"
+    }
+  },
+  "summary": {
+    "en": "Matte cinematic dark palette with vibrant accent and independent overlay scrims.",
+    "zh-CN": "沉静哑光暗底 + 高饱和电影强调色 + 独立透明叠层护眼配色。"
+  },
+  "title": {
+    "en": "Midnight Cinema Dark",
+    "zh-CN": "午夜电影哑光深色风格"
+  },
+  "tokensPath": "src/tokens.json",
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

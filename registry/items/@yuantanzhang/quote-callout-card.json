@@ -1,0 +1,199 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    },
+    {
+      "defaultAt": 0.9,
+      "drivers": [
+        "speech-cue",
+        "audio-beat",
+        "timeline"
+      ],
+      "id": "emphasis",
+      "lock": "cue"
+    },
+    {
+      "defaultAt": -0.45,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "exit",
+      "lock": "end"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": true,
+    "editableParams": true,
+    "themeable": true
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/quote-callout-card@1.0.0.motioncut",
+  "durationSec": 4.8,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 3370,
+      "path": "motioncut.json",
+      "sha256": "a951061a3ba1f5e31f88496e75742637515946f1df571f09a284eda378a6567a"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "764e6afa1bd5f32ef22f7ecdac592d55e501c302de61b2a0b9dc8fdb6c6c8fe9"
+    },
+    {
+      "bytes": 4828,
+      "path": "src/index.html",
+      "sha256": "0f36575d10cffcd10737ffda93283c7301a0378a705d7c558da293958b40df11"
+    }
+  ],
+  "genres": [
+    "talk",
+    "tutorial",
+    "promo",
+    "vlog"
+  ],
+  "integrity": {
+    "archiveBytes": 4062,
+    "archiveSha256": "bf0761ea64924e8fe558a29bb6614de9c759c69dafd7a08f0e60da57add15cbd",
+    "checksumsSha256": "e4f828c24f74a601f2a4c16cfebd63bbff845ea66c9f5bf54bc7f4aed1d2c8dd"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": "1.0.151",
+  "owner": "yuantanzhang",
+  "params": [
+    {
+      "bind": {
+        "selector": "[data-mc-slot='tag']"
+      },
+      "default": "评论区高赞追问",
+      "key": "tag",
+      "label": {
+        "en": "Eyebrow Tag",
+        "zh-CN": "顶部标签"
+      },
+      "maxChars": {
+        "en": 28,
+        "zh-CN": 14
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "selector": "[data-mc-slot='quote']"
+      },
+      "default": "参数看着都很强，但真正每天用起来，到底值不值得花这笔钱？",
+      "key": "quote",
+      "label": {
+        "en": "Quote Text",
+        "zh-CN": "核心金句"
+      },
+      "maxChars": {
+        "en": 120,
+        "zh-CN": 48
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "selector": "[data-mc-slot='author']"
+      },
+      "default": "实测评论区 · 2.4k 赞同",
+      "key": "author",
+      "label": {
+        "en": "Attribution",
+        "zh-CN": "来源标注"
+      },
+      "maxChars": {
+        "en": 48,
+        "zh-CN": 24
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "cssVar": "--mc-param-accent"
+      },
+      "default": null,
+      "fallbackToken": "--mc-accent",
+      "key": "accent",
+      "label": {
+        "en": "Accent Color",
+        "zh-CN": "强调色"
+      },
+      "type": "color"
+    }
+  ],
+  "permissions": {
+    "declaredCapabilities": [
+      "caption-bridge"
+    ],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/quote-callout-card@1.0.0",
+  "placement": {
+    "avoidCaptions": true,
+    "box": {
+      "fit": 1,
+      "x": 0.5,
+      "y": 0.48
+    },
+    "cutPoint": null,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "graphic",
+    "snap": "speech-cue"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fquote-callout-card",
+  "qualifiedId": "@yuantanzhang/quote-callout-card",
+  "requires": [
+    "caption-bridge"
+  ],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "nativeSize": {
+      "height": 1080,
+      "width": 1920
+    },
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "quote-callout-card",
+  "sourceDir": "packs/@yuantanzhang/quote-callout-card",
+  "summary": {
+    "en": "Editorial callout card for high-signal quotes and audience questions with 24-token theming, caption-safe margins, and spring entrance.",
+    "zh-CN": "适配评论区高赞质疑与金句特写的高质感引用卡片，支持 24-Token 自动换肤、横竖屏避字幕安全区与阻尼弹性入场。"
+  },
+  "title": {
+    "en": "Editorial Quote Callout Card",
+    "zh-CN": "评论痛点金句引用卡"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

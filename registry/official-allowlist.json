@@ -1,0 +1,14 @@
+{
+  "officialPacks": [
+    "@yuantanzhang/beat-flash-wipe",
+    "@yuantanzhang/cinema-grain-overlay",
+    "@yuantanzhang/kinetic-lower-third",
+    "@yuantanzhang/metric-pulse-card",
+    "@yuantanzhang/midnight-cinema-dark",
+    "@yuantanzhang/multi-scene-opener",
+    "@yuantanzhang/quote-callout-card",
+    "@yuantanzhang/studio-clean-light",
+    "@yuantanzhang/warm-editorial-paper"
+  ],
+  "schema": "motioncut.official-allowlist.v1"
+}

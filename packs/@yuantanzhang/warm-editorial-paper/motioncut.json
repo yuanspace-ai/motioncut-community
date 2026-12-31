@@ -1,0 +1,95 @@
+{
+  "schema": "motioncut.v3",
+  "id": "warm-editorial-paper",
+  "version": "1.0.0",
+  "kind": "style",
+  "title": {
+    "zh-CN": "暖白瓷纸感深度解说风格",
+    "en": "Warm Editorial Porcelain Style"
+  },
+  "summary": {
+    "zh-CN": "60/30/10 克制暖白瓷底色 + 朱砂强调色 + 同步字幕样式与完整 AI 视觉 DNA，适合商业科技深度口播与教程。",
+    "en": "Restrained 60/30/10 warm porcelain canvas with vermilion editorial accent, synced caption tokens, and unified AI visual DNA."
+  },
+  "genres": [
+    "talk",
+    "tutorial",
+    "promo"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "editorial-kit"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": "src/tokens.json",
+  "durationSec": 3.0,
+  "minEngineVersion": "1.0.151",
+  "requires": [
+    "caption-bridge",
+    "ai-dna"
+  ],
+  "capabilities": {
+    "themeable": true,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "aiDna": {
+    "category": "editorial-explainer",
+    "medium": "clean-vector-and-tactile-paper",
+    "fpsFeel": "60fps-silky-damped",
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "typography": "High-contrast Chinese sans display with tabular mono metrics",
+    "materials": "Matte warm porcelain paper, hairline borders, soft diffused elevation",
+    "lighting": "Even studio daylight, zero neon glow",
+    "motion": "Anticipation, spring settle, follow-through",
+    "camera": "Locked editorial frame with subtle 1.02x breathing push",
+    "motionCodeSpec": "Drive every card strictly from window.film.frame(t, ctx) consuming var(--mc-*) tokens",
+    "imagePrompt": "Minimal editorial infographic illustration on matte warm ivory paper #F6F4EE, crisp charcoal ink #15171A, single vermilion accent #C84B31, clean architectural grid, generous negative space",
+    "videoPrompt": "Calm editorial motion graphic camera glide over warm matte ivory surface, tactile print aesthetic, natural studio lighting, zero flicker",
+    "negativePrompt": "neon glow, cyberpunk clutter, oversaturated rainbow gradients, cheap 3D bevel, watermark",
+    "captionPreset": "editorial-clean-bottom",
+    "radarQuery": "AI industry deep dive editorial explainer visual style",
+    "radarKeywords": [
+      "editorial",
+      "warm-paper",
+      "infographic"
+    ],
+    "avoid": [
+      "neon-glare",
+      "cluttered-rainbow-badges",
+      "linear-robotic-slide"
+    ]
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": "@yuantanzhang/studio-clean-light@1.0.0"
+  }
+}

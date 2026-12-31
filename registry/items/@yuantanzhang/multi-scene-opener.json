@@ -1,0 +1,220 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    },
+    {
+      "defaultAt": 1,
+      "drivers": [
+        "audio-beat",
+        "scene-cut",
+        "speech-cue",
+        "timeline"
+      ],
+      "id": "peak",
+      "lock": "cue"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": true,
+    "editableParams": true,
+    "themeable": true
+  },
+  "downloadUrl": "examples/dist/multi-scene-opener.motioncut",
+  "durationSec": 8,
+  "entry": "src/scene-intro.html",
+  "files": [
+    {
+      "bytes": 3928,
+      "path": "motioncut.json",
+      "sha256": "eadfc7461e7ff75d42dc008e6249c3a1bb4b6ccf176c281da6c92fcbb574a98d"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "0f67897c7b600ac8b2bd4bfbb0f8d7d2d486eb149234db507bd364faba9a342c"
+    },
+    {
+      "bytes": 1951,
+      "path": "src/scene-intro.html",
+      "sha256": "f33e6486a3709093879faa969dd3fc1168146bbd88ac3983c7d14913c748bcce"
+    },
+    {
+      "bytes": 623,
+      "path": "src/trans-wipe.html",
+      "sha256": "0fd4dc251863bd5b9e5657e36b3fe07e4fc961939d870e28b5d99083e16869ea"
+    }
+  ],
+  "genres": [
+    "promo",
+    "vlog",
+    "ecommerce",
+    "tutorial"
+  ],
+  "integrity": {
+    "archiveBytes": 4904,
+    "archiveSha256": "9da0ecd3a8dec32e40452196d518cdc6c98d58b0943827b984a9c4aa539480ae",
+    "checksumsSha256": "34aabe20aedf01189177918cd475c0c90a3144ae99da19671eb5fee229dbcd38"
+  },
+  "kind": "template",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [
+    {
+      "bind": {
+        "selector": "[data-mc-slot='headline']"
+      },
+      "clipId": "intro-title",
+      "default": "新一代剪辑工作流",
+      "key": "introHeadline",
+      "label": {
+        "en": "Intro Headline",
+        "zh-CN": "开篇主标题"
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "selector": "[data-mc-slot='metric']"
+      },
+      "clipId": "intro-title",
+      "default": "5s 同步",
+      "key": "introMetric",
+      "label": {
+        "en": "Highlight",
+        "zh-CN": "亮点标签"
+      },
+      "type": "text"
+    }
+  ],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/multi-scene-opener@1.0.0",
+  "placement": null,
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fmulti-scene-opener",
+  "qualifiedId": "@yuantanzhang/multi-scene-opener",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": true,
+    "surface": "canvas",
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "multi-scene-opener",
+  "sourceDir": "examples/multi-scene-opener",
+  "summary": {
+    "en": "3-track starter template with opener title, cut wipe, visual slot, and auto-duck audio slot.",
+    "zh-CN": "含开场标题、扫光转场、主画面素材槽与自动闪避配乐槽的通用三轨模板。"
+  },
+  "title": {
+    "en": "Universal Multi-Track Opener",
+    "zh-CN": "通用多轨高能开场模板"
+  },
+  "tokensPath": null,
+  "tracks": [
+    {
+      "clips": [
+        {
+          "anchors": {
+            "peak": 1
+          },
+          "at": 0,
+          "duration": 3.2,
+          "fade": [
+            0,
+            0.25
+          ],
+          "id": "intro-title",
+          "kind": "page",
+          "place": {
+            "fit": 1,
+            "x": 0.5,
+            "y": 0.5
+          },
+          "src": "src/scene-intro.html"
+        },
+        {
+          "at": 2.95,
+          "cutPoint": 0.5,
+          "duration": 0.6,
+          "id": "cut-wipe",
+          "kind": "transition",
+          "src": "src/trans-wipe.html"
+        }
+      ],
+      "id": "t-overlay",
+      "role": "overlay"
+    },
+    {
+      "clips": [
+        {
+          "accept": [
+            "video",
+            "image"
+          ],
+          "animation": "hero-zoom 8s linear both",
+          "at": 0,
+          "duration": 8,
+          "example": "assets/hero-demo.jpg",
+          "id": "hero-footage",
+          "kind": "slot-visual",
+          "place": {
+            "fit": 1,
+            "x": 0.5,
+            "y": 0.5
+          },
+          "slotIndex": 1
+        }
+      ],
+      "id": "t-media",
+      "role": "media"
+    },
+    {
+      "clips": [
+        {
+          "at": 0,
+          "duckDb": 10,
+          "duration": 8,
+          "example": "assets/bgm-demo.m4a",
+          "fade": [
+            0.3,
+            0.8
+          ],
+          "id": "bgm-slot",
+          "kind": "slot-audio",
+          "slotIndex": 1,
+          "volume": 0.7
+        }
+      ],
+      "id": "t-bgm",
+      "role": "audio"
+    }
+  ],
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

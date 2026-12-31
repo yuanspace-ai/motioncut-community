@@ -1,0 +1,144 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": true,
+    "themeable": true
+  },
+  "downloadUrl": "examples/dist/kinetic-lower-third.motioncut",
+  "durationSec": 4.5,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 2354,
+      "path": "motioncut.json",
+      "sha256": "0d44724297de82ed1351cb383d9ce47c823b218bf301f5885fc94c14671a71ce"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "0f67897c7b600ac8b2bd4bfbb0f8d7d2d486eb149234db507bd364faba9a342c"
+    },
+    {
+      "bytes": 1499,
+      "path": "src/index.html",
+      "sha256": "523148db1bcf9e22f0cc3e2cca8ebd360d60afcf6cfe06fa185eeddf8695658d"
+    }
+  ],
+  "genres": [
+    "vlog",
+    "tutorial",
+    "promo",
+    "talk"
+  ],
+  "integrity": {
+    "archiveBytes": 3377,
+    "archiveSha256": "55be4106a0b5d98efb36490bdee32363121e4c86f36aeb24cec8d3b5ed61d7a5",
+    "checksumsSha256": "ce1b7c648f799e0c4c86033421ec32e9e6fb229c44966da7dd64c5228edb5f6f"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [
+    {
+      "bind": {
+        "selector": "[data-mc-slot='name']"
+      },
+      "default": "创作者姓名",
+      "key": "name",
+      "label": {
+        "en": "Name",
+        "zh-CN": "姓名"
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "selector": "[data-mc-slot='role']"
+      },
+      "default": "产品导演 / 评测主理人",
+      "key": "role",
+      "label": {
+        "en": "Role",
+        "zh-CN": "身份"
+      },
+      "type": "text"
+    },
+    {
+      "bind": {
+        "cssVar": "--mc-param-accent"
+      },
+      "default": null,
+      "fallbackToken": "--mc-accent",
+      "key": "accent",
+      "label": {
+        "en": "Accent Bar",
+        "zh-CN": "竖条色"
+      },
+      "type": "color"
+    }
+  ],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/kinetic-lower-third@1.0.0",
+  "placement": {
+    "avoidCaptions": true,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "lower-third",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fkinetic-lower-third",
+  "qualifiedId": "@yuantanzhang/kinetic-lower-third",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": true,
+    "surface": "overlay",
+    "themes": [
+      "light",
+      "dark",
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "kinetic-lower-third",
+  "sourceDir": "examples/kinetic-lower-third",
+  "summary": {
+    "en": "Transparent overlay lower-third with scrim readability and caption avoidance.",
+    "zh-CN": "透明视频叠加名牌，自带保护托底并自动避让底部字幕。"
+  },
+  "title": {
+    "en": "Kinetic Lower Third",
+    "zh-CN": "透明叠层人物名牌"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

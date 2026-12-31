@@ -1,0 +1,583 @@
+{
+  "catalogDigest": "2cb041afbc964190c508b615b7fb51f9184c1e1e652dbc11595d1aa8744af084",
+  "itemCount": 9,
+  "items": [
+    {
+      "downloadUrl": "examples/dist/beat-flash-wipe.motioncut",
+      "durationSec": 0.6,
+      "genres": [
+        "music-beat",
+        "promo",
+        "ecommerce",
+        "vlog"
+      ],
+      "integrity": {
+        "archiveBytes": 2535,
+        "archiveSha256": "a4182aeb7abb306a7ff439576dc5c1577c3aea2a4dc4b87548ae2053158abd7a",
+        "checksumsSha256": "173d8bbbfe9c9ee7a9ed3b6aeb140eaf2b4fcf48d5302941d20b91442b270f86"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/beat-flash-wipe.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/beat-flash-wipe@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fbeat-flash-wipe",
+      "qualifiedId": "@yuantanzhang/beat-flash-wipe",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "light",
+          "dark",
+          "transparent"
+        ]
+      },
+      "slug": "beat-flash-wipe",
+      "sourceDir": "examples/beat-flash-wipe",
+      "summary": {
+        "en": "Cut-snapping rhythmic wipe transition with style accent theming.",
+        "zh-CN": "自动居中吸附镜头切点的快节奏扫光转场，支持换肤。"
+      },
+      "title": {
+        "en": "Beat Flash Wipe Transition",
+        "zh-CN": "节奏扫光切点转场"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "examples/dist/cinema-grain-overlay.motioncut",
+      "durationSec": 4,
+      "genres": [
+        "vlog",
+        "music-beat",
+        "cinema",
+        "promo"
+      ],
+      "integrity": {
+        "archiveBytes": 2552,
+        "archiveSha256": "eea83858e3cb8f02a7a1cdad93999f7959dff5dd96a3d93549273e05f77add31",
+        "checksumsSha256": "4cf0d883f6a1dc1b87c68b84a5241221ac05b8ff675ad29f322bb6e71b013ed4"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/cinema-grain-overlay.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/cinema-grain-overlay@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fcinema-grain-overlay",
+      "qualifiedId": "@yuantanzhang/cinema-grain-overlay",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "cinema-grain-overlay",
+      "sourceDir": "examples/cinema-grain-overlay",
+      "summary": {
+        "en": "Looping transparent film-grain overlay for MV, Vlog, and cinema edits.",
+        "zh-CN": "透明可循环电影质感颗粒叠加层，适配 MV、Vlog 与宣传片。"
+      },
+      "title": {
+        "en": "Cinema Film Grain Overlay",
+        "zh-CN": "电影胶片颗粒叠加层"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "examples/dist/kinetic-lower-third.motioncut",
+      "durationSec": 4.5,
+      "genres": [
+        "vlog",
+        "tutorial",
+        "promo",
+        "talk"
+      ],
+      "integrity": {
+        "archiveBytes": 3377,
+        "archiveSha256": "55be4106a0b5d98efb36490bdee32363121e4c86f36aeb24cec8d3b5ed61d7a5",
+        "checksumsSha256": "ce1b7c648f799e0c4c86033421ec32e9e6fb229c44966da7dd64c5228edb5f6f"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/kinetic-lower-third.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 3,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/kinetic-lower-third@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fkinetic-lower-third",
+      "qualifiedId": "@yuantanzhang/kinetic-lower-third",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": true,
+        "surface": "overlay",
+        "themes": [
+          "light",
+          "dark",
+          "transparent"
+        ]
+      },
+      "slug": "kinetic-lower-third",
+      "sourceDir": "examples/kinetic-lower-third",
+      "summary": {
+        "en": "Transparent overlay lower-third with scrim readability and caption avoidance.",
+        "zh-CN": "透明视频叠加名牌，自带保护托底并自动避让底部字幕。"
+      },
+      "title": {
+        "en": "Kinetic Lower Third",
+        "zh-CN": "透明叠层人物名牌"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "examples/dist/metric-pulse-card.motioncut",
+      "durationSec": 4.2,
+      "genres": [
+        "promo",
+        "vlog",
+        "tutorial",
+        "ecommerce",
+        "music-beat",
+        "talk"
+      ],
+      "integrity": {
+        "archiveBytes": 3733,
+        "archiveSha256": "f3d4ed093a25dc14867d6d17e0992807a23bc9dcad2d74e84cdfc463cb16fce7",
+        "checksumsSha256": "2c3a89c4f570ea7618d7d5fe09f3d088fce96426353b21e1f5a27b6691b7bafe"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/metric-pulse-card.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 3,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/metric-pulse-card@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fmetric-pulse-card",
+      "qualifiedId": "@yuantanzhang/metric-pulse-card",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "nativeSize": {
+          "height": 1080,
+          "width": 1920
+        },
+        "safeAreaAware": true,
+        "surface": "canvas",
+        "themes": [
+          "light",
+          "dark"
+        ]
+      },
+      "slug": "metric-pulse-card",
+      "sourceDir": "examples/metric-pulse-card",
+      "summary": {
+        "en": "Universal metric card with adaptive safe areas, theming, and multi-driver cues.",
+        "zh-CN": "全题材通用核心数据动效卡，支持横竖屏安全区、换肤与多时钟踩点。"
+      },
+      "title": {
+        "en": "Metric Pulse Card",
+        "zh-CN": "弹性数据脉冲卡"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "examples/dist/midnight-cinema-dark.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "cinema",
+        "music-beat",
+        "promo",
+        "vlog",
+        "talk"
+      ],
+      "integrity": {
+        "archiveBytes": 3581,
+        "archiveSha256": "694afcb7790b34c37b612ba9a8bf5a53f058f6aa459b8212f78d8ab781720946",
+        "checksumsSha256": "647dffa3926eccfc4d21017a659c40d7719036404d8d404687d9bb98b1f380d4"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/midnight-cinema-dark.json",
+      "kind": "style",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/midnight-cinema-dark@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fmidnight-cinema-dark",
+      "qualifiedId": "@yuantanzhang/midnight-cinema-dark",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": true,
+        "surface": "canvas",
+        "themes": [
+          "dark"
+        ]
+      },
+      "slug": "midnight-cinema-dark",
+      "sourceDir": "examples/midnight-cinema-dark",
+      "summary": {
+        "en": "Matte cinematic dark palette with vibrant accent and independent overlay scrims.",
+        "zh-CN": "沉静哑光暗底 + 高饱和电影强调色 + 独立透明叠层护眼配色。"
+      },
+      "title": {
+        "en": "Midnight Cinema Dark",
+        "zh-CN": "午夜电影哑光深色风格"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "examples/dist/multi-scene-opener.motioncut",
+      "durationSec": 8,
+      "genres": [
+        "promo",
+        "vlog",
+        "ecommerce",
+        "tutorial"
+      ],
+      "integrity": {
+        "archiveBytes": 4904,
+        "archiveSha256": "9da0ecd3a8dec32e40452196d518cdc6c98d58b0943827b984a9c4aa539480ae",
+        "checksumsSha256": "34aabe20aedf01189177918cd475c0c90a3144ae99da19671eb5fee229dbcd38"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/multi-scene-opener.json",
+      "kind": "template",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 2,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/multi-scene-opener@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fmulti-scene-opener",
+      "qualifiedId": "@yuantanzhang/multi-scene-opener",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": true,
+        "surface": "canvas",
+        "themes": [
+          "light",
+          "dark"
+        ]
+      },
+      "slug": "multi-scene-opener",
+      "sourceDir": "examples/multi-scene-opener",
+      "summary": {
+        "en": "3-track starter template with opener title, cut wipe, visual slot, and auto-duck audio slot.",
+        "zh-CN": "含开场标题、扫光转场、主画面素材槽与自动闪避配乐槽的通用三轨模板。"
+      },
+      "title": {
+        "en": "Universal Multi-Track Opener",
+        "zh-CN": "通用多轨高能开场模板"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/quote-callout-card@1.0.0.motioncut",
+      "durationSec": 4.8,
+      "genres": [
+        "talk",
+        "tutorial",
+        "promo",
+        "vlog"
+      ],
+      "integrity": {
+        "archiveBytes": 4062,
+        "archiveSha256": "bf0761ea64924e8fe558a29bb6614de9c759c69dafd7a08f0e60da57add15cbd",
+        "checksumsSha256": "e4f828c24f74a601f2a4c16cfebd63bbff845ea66c9f5bf54bc7f4aed1d2c8dd"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/quote-callout-card.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 4,
+      "permissions": {
+        "declaredCapabilities": [
+          "caption-bridge"
+        ],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/quote-callout-card@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fquote-callout-card",
+      "qualifiedId": "@yuantanzhang/quote-callout-card",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "nativeSize": {
+          "height": 1080,
+          "width": 1920
+        },
+        "safeAreaAware": true,
+        "surface": "canvas",
+        "themes": [
+          "light",
+          "dark"
+        ]
+      },
+      "slug": "quote-callout-card",
+      "sourceDir": "packs/@yuantanzhang/quote-callout-card",
+      "summary": {
+        "en": "Editorial callout card for high-signal quotes and audience questions with 24-token theming, caption-safe margins, and spring entrance.",
+        "zh-CN": "适配评论区高赞质疑与金句特写的高质感引用卡片，支持 24-Token 自动换肤、横竖屏避字幕安全区与阻尼弹性入场。"
+      },
+      "title": {
+        "en": "Editorial Quote Callout Card",
+        "zh-CN": "评论痛点金句引用卡"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "examples/dist/studio-clean-light.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "promo",
+        "tutorial",
+        "vlog",
+        "ecommerce",
+        "talk"
+      ],
+      "integrity": {
+        "archiveBytes": 3594,
+        "archiveSha256": "03359c8a0bb16544505592291a462045600abc410beb99402911e4c460027318",
+        "checksumsSha256": "98ea40e3786319d5afc556ce2a70dc206dc84641c7c2d5a1180da3f7e1e75264"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/studio-clean-light.json",
+      "kind": "style",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/studio-clean-light@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fstudio-clean-light",
+      "qualifiedId": "@yuantanzhang/studio-clean-light",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": true,
+        "surface": "canvas",
+        "themes": [
+          "light"
+        ]
+      },
+      "slug": "studio-clean-light",
+      "sourceDir": "examples/studio-clean-light",
+      "summary": {
+        "en": "Clean bright canvas + crisp overlay scrim tokens + synced caption style.",
+        "zh-CN": "克制高亮画布 + 高对比透明叠层 + 同步字幕样式，适合全题材通用。"
+      },
+      "title": {
+        "en": "Studio Clean Light",
+        "zh-CN": "极简明亮工作室风格"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/warm-editorial-paper@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "talk",
+        "tutorial",
+        "promo"
+      ],
+      "integrity": {
+        "archiveBytes": 4157,
+        "archiveSha256": "ea12b96dca6a44d8a64815a6f8c041f8e04d055bde6f4d16b2f839351766c469",
+        "checksumsSha256": "bb218cddc7f1aaec4ddb2bd2d3a05d93ca2710c60e3f0bb0215f7cea0ebd8c13"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/warm-editorial-paper.json",
+      "kind": "style",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": "@yuantanzhang/studio-clean-light@1.0.0"
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [
+          "ai-dna",
+          "caption-bridge"
+        ],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/warm-editorial-paper@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fwarm-editorial-paper",
+      "qualifiedId": "@yuantanzhang/warm-editorial-paper",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": true,
+        "surface": "canvas",
+        "themes": [
+          "light"
+        ]
+      },
+      "slug": "warm-editorial-paper",
+      "sourceDir": "packs/@yuantanzhang/warm-editorial-paper",
+      "summary": {
+        "en": "Restrained 60/30/10 warm porcelain canvas with vermilion editorial accent, synced caption tokens, and unified AI visual DNA.",
+        "zh-CN": "60/30/10 克制暖白瓷底色 + 朱砂强调色 + 同步字幕样式与完整 AI 视觉 DNA，适合商业科技深度口播与教程。"
+      },
+      "title": {
+        "en": "Warm Editorial Porcelain Style",
+        "zh-CN": "暖白瓷纸感深度解说风格"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    }
+  ],
+  "kinds": {
+    "card": 5,
+    "style": 3,
+    "template": 1
+  },
+  "playgroundUrl": "v3/index.html",
+  "registryId": "motioncut-official-open",
+  "registryVersion": "1.0.0",
+  "schema": "motioncut.registry.v1",
+  "specUrl": "spec/motioncut-registry.md",
+  "title": {
+    "en": "MotionCut Open Motion Asset Registry",
+    "zh-CN": "MotionCut 开放动效资产注册表"
+  }
+}

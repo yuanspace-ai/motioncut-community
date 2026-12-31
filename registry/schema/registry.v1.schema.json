@@ -1,0 +1,329 @@
+{
+  "$id": "https://motioncut.dev/schemas/registry.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "catalogDigest": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "itemCount": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "items": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "downloadUrl": {
+            "pattern": "^(?:examples/dist|registry/dist/@[a-z0-9-]+)/[a-z0-9@._+-]+\\.motioncut$",
+            "type": "string"
+          },
+          "durationSec": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "genres": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "integrity": {
+            "additionalProperties": false,
+            "properties": {
+              "archiveBytes": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "archiveSha256": {
+                "pattern": "^[a-f0-9]{64}$",
+                "type": "string"
+              },
+              "checksumsSha256": {
+                "pattern": "^[a-f0-9]{64}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "archiveSha256",
+              "archiveBytes",
+              "checksumsSha256"
+            ],
+            "type": "object"
+          },
+          "itemUrl": {
+            "pattern": "^registry/items/@[a-z0-9-]+/[a-z0-9-]+\\.json$",
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "card",
+              "template",
+              "style"
+            ]
+          },
+          "license": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "lineage": {
+            "additionalProperties": false,
+            "properties": {
+              "derivedFrom": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "derivedFrom"
+            ],
+            "type": "object"
+          },
+          "owner": {
+            "pattern": "^[a-z0-9][a-z0-9-]{1,31}$",
+            "type": "string"
+          },
+          "paramCount": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "permissions": {
+            "additionalProperties": false,
+            "properties": {
+              "declaredCapabilities": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "deterministicClock": {
+                "type": "boolean"
+              },
+              "filesystem": {
+                "const": "none"
+              },
+              "hasSkill": {
+                "type": "boolean"
+              },
+              "network": {
+                "const": "none"
+              },
+              "sandbox": {
+                "const": "isolated-iframe"
+              }
+            },
+            "required": [
+              "network",
+              "filesystem",
+              "sandbox",
+              "deterministicClock",
+              "hasSkill",
+              "declaredCapabilities"
+            ],
+            "type": "object"
+          },
+          "pinnedRef": {
+            "pattern": "^@[a-z0-9][a-z0-9-]{1,31}/[a-z0-9][a-z0-9-]{1,63}@[0-9]+\\.[0-9]+\\.[0-9]+",
+            "type": "string"
+          },
+          "playgroundUrl": {
+            "pattern": "^v3/index\\.html\\?pack=",
+            "type": "string"
+          },
+          "qualifiedId": {
+            "pattern": "^@[a-z0-9][a-z0-9-]{1,31}/[a-z0-9][a-z0-9-]{1,63}$",
+            "type": "string"
+          },
+          "responsive": {
+            "properties": {
+              "aspects": {
+                "items": {
+                  "enum": [
+                    "16:9",
+                    "9:16",
+                    "3:4",
+                    "4:3",
+                    "1:1",
+                    "21:9"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array"
+              },
+              "mode": {
+                "enum": [
+                  "adaptive",
+                  "fixed"
+                ]
+              },
+              "safeAreaAware": {
+                "type": "boolean"
+              },
+              "surface": {
+                "enum": [
+                  "canvas",
+                  "overlay"
+                ]
+              },
+              "themes": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "mode",
+              "aspects"
+            ],
+            "type": "object"
+          },
+          "slug": {
+            "pattern": "^[a-z0-9][a-z0-9-]{1,63}$",
+            "type": "string"
+          },
+          "sourceDir": {
+            "pattern": "^(?:examples/[a-z0-9-]+|packs/@[a-z0-9-]+/[a-z0-9-]+)$",
+            "type": "string"
+          },
+          "summary": {
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "zh-CN": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "title": {
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "zh-CN": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "verifiedOfficial": {
+            "type": "boolean"
+          },
+          "version": {
+            "pattern": "^(?:0|[1-9]\\d*)\\.(?:0|[1-9]\\d*)\\.(?:0|[1-9]\\d*)",
+            "type": "string"
+          }
+        },
+        "required": [
+          "qualifiedId",
+          "pinnedRef",
+          "owner",
+          "slug",
+          "version",
+          "kind",
+          "verifiedOfficial",
+          "title",
+          "summary",
+          "license",
+          "genres",
+          "durationSec",
+          "responsive",
+          "paramCount",
+          "lineage",
+          "permissions",
+          "integrity",
+          "itemUrl",
+          "downloadUrl",
+          "sourceDir",
+          "playgroundUrl"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "kinds": {
+      "additionalProperties": false,
+      "properties": {
+        "card": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "style": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "template": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "card",
+        "template",
+        "style"
+      ],
+      "type": "object"
+    },
+    "playgroundUrl": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "registryId": {
+      "maxLength": 64,
+      "minLength": 2,
+      "type": "string"
+    },
+    "registryVersion": {
+      "pattern": "^1\\.0\\.",
+      "type": "string"
+    },
+    "schema": {
+      "const": "motioncut.registry.v1"
+    },
+    "specUrl": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "title": {
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "zh-CN": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "registryVersion",
+    "registryId",
+    "title",
+    "specUrl",
+    "playgroundUrl",
+    "catalogDigest",
+    "itemCount",
+    "kinds",
+    "items"
+  ],
+  "title": "MotionCut Decentralized Registry Index (motioncut.registry.v1)",
+  "type": "object"
+}

@@ -1,0 +1,104 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "examples/dist/cinema-grain-overlay.motioncut",
+  "durationSec": 4,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1530,
+      "path": "motioncut.json",
+      "sha256": "fd96cb997e964395a93fadb2a36c528f4b4b4c7d8ec8010d78ccbef723603d2f"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "0f67897c7b600ac8b2bd4bfbb0f8d7d2d486eb149234db507bd364faba9a342c"
+    },
+    {
+      "bytes": 836,
+      "path": "src/index.html",
+      "sha256": "681f6cdcf6204d48c35acfdf4cef4a4127121564088a5fe77800b5a28a551222"
+    }
+  ],
+  "genres": [
+    "vlog",
+    "music-beat",
+    "cinema",
+    "promo"
+  ],
+  "integrity": {
+    "archiveBytes": 2552,
+    "archiveSha256": "eea83858e3cb8f02a7a1cdad93999f7959dff5dd96a3d93549273e05f77add31",
+    "checksumsSha256": "4cf0d883f6a1dc1b87c68b84a5241221ac05b8ff675ad29f322bb6e71b013ed4"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/cinema-grain-overlay@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "screen",
+    "loop": true,
+    "role": "overlay",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fcinema-grain-overlay",
+  "qualifiedId": "@yuantanzhang/cinema-grain-overlay",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "cinema-grain-overlay",
+  "sourceDir": "examples/cinema-grain-overlay",
+  "summary": {
+    "en": "Looping transparent film-grain overlay for MV, Vlog, and cinema edits.",
+    "zh-CN": "透明可循环电影质感颗粒叠加层，适配 MV、Vlog 与宣传片。"
+  },
+  "title": {
+    "en": "Cinema Film Grain Overlay",
+    "zh-CN": "电影胶片颗粒叠加层"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

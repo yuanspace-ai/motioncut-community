@@ -1,0 +1,109 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0.3,
+      "drivers": [
+        "scene-cut",
+        "audio-beat",
+        "timeline"
+      ],
+      "id": "cut",
+      "lock": "cue"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": true,
+    "editableParams": false,
+    "themeable": true
+  },
+  "downloadUrl": "examples/dist/beat-flash-wipe.motioncut",
+  "durationSec": 0.6,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1609,
+      "path": "motioncut.json",
+      "sha256": "1c1025eb6ab9fd673126dab9be034ce7c9087fad03b63297780e1f0df7d5e4ca"
+    },
+    {
+      "bytes": 102,
+      "path": "LICENSE",
+      "sha256": "0f67897c7b600ac8b2bd4bfbb0f8d7d2d486eb149234db507bd364faba9a342c"
+    },
+    {
+      "bytes": 623,
+      "path": "src/index.html",
+      "sha256": "0fd4dc251863bd5b9e5657e36b3fe07e4fc961939d870e28b5d99083e16869ea"
+    }
+  ],
+  "genres": [
+    "music-beat",
+    "promo",
+    "ecommerce",
+    "vlog"
+  ],
+  "integrity": {
+    "archiveBytes": 2535,
+    "archiveSha256": "a4182aeb7abb306a7ff439576dc5c1577c3aea2a4dc4b87548ae2053158abd7a",
+    "checksumsSha256": "173d8bbbfe9c9ee7a9ed3b6aeb140eaf2b4fcf48d5302941d20b91442b270f86"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/beat-flash-wipe@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "cutPoint": 0.5,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "transition",
+    "snap": "cut"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fbeat-flash-wipe",
+  "qualifiedId": "@yuantanzhang/beat-flash-wipe",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "light",
+      "dark",
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "beat-flash-wipe",
+  "sourceDir": "examples/beat-flash-wipe",
+  "summary": {
+    "en": "Cut-snapping rhythmic wipe transition with style accent theming.",
+    "zh-CN": "自动居中吸附镜头切点的快节奏扫光转场，支持换肤。"
+  },
+  "title": {
+    "en": "Beat Flash Wipe Transition",
+    "zh-CN": "节奏扫光切点转场"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

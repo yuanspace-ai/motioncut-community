@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body {
+    margin: 0; width: 100%; height: 100%; overflow: hidden;
+    background: var(--mc-bg, #F6F4EE);
+    color: var(--mc-ink, #15171A);
+    font-family: var(--mc-font-display, "PingFang SC", "Inter", sans-serif);
+    display: grid; place-items: center;
+    padding: var(--mc-safe-top, 56px) var(--mc-safe-right, 64px) var(--mc-safe-bottom, 128px) var(--mc-safe-left, 64px);
+  }
+  .sheet {
+    position: relative;
+    width: min(100%, 1160px);
+    padding: clamp(16px, 4.2vw, 64px) clamp(18px, 4.8vw, 72px);
+    border-radius: var(--mc-radius-lg, 24px);
+    background: var(--mc-surface, #FFFFFF);
+    border: 1px solid var(--mc-border, rgba(21, 23, 26, 0.12));
+    box-shadow: var(--mc-shadow, 0 18px 48px rgba(15, 23, 42, 0.1));
+    will-change: transform, opacity;
+  }
+  .rail {
+    position: absolute; left: 0; top: clamp(14px, 3.6vw, 48px); bottom: clamp(14px, 3.6vw, 48px);
+    width: clamp(4px, 0.5vw, 6px); border-radius: 0 4px 4px 0;
+    background: var(--mc-param-accent, var(--mc-accent, #C84B31));
+    transform-origin: top center;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: clamp(4px, 0.8vw, 6px) clamp(9px, 1.4vw, 14px); border-radius: var(--mc-radius-sm, 8px);
+    background: var(--mc-accent-soft, rgba(200, 75, 49, 0.12));
+    color: var(--mc-param-accent, var(--mc-accent, #C84B31));
+    font-size: clamp(11px, 1.5vw, 22px); font-weight: 700; letter-spacing: 0.04em;
+  }
+  .quote {
+    margin: clamp(12px, 2.4vw, 32px) 0 clamp(14px, 2.6vw, 34px);
+    font-size: clamp(16px, 3.6vw, 54px);
+    font-weight: 700; line-height: 1.34; letter-spacing: -0.02em;
+    color: var(--mc-ink, #15171A);
+  }
+  .meta {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding-top: clamp(10px, 1.8vw, 22px);
+    border-top: 1px solid var(--mc-border, rgba(21, 23, 26, 0.1));
+    color: var(--mc-ink-muted, #5C626E);
+    font-family: var(--mc-font-body, "PingFang SC", "Inter", sans-serif);
+    font-size: clamp(11px, 1.45vw, 22px);
+  }
+  .dot {
+    width: 10px; height: 10px; border-radius: 50%; flex: none;
+    background: var(--mc-param-accent, var(--mc-accent, #C84B31));
+  }
+</style>
+</head>
+<body>
+  <article class="sheet" id="sheet">
+    <div class="rail" id="rail"></div>
+    <div class="eyebrow" id="eyebrow" data-mc-slot="tag">评论区高赞追问</div>
+    <blockquote class="quote" id="quote" data-mc-slot="quote">参数看着都很强，但真正每天用起来，到底值不值得花这笔钱？</blockquote>
+    <footer class="meta" id="meta">
+      <span data-mc-slot="author">实测评论区 · 2.4k 赞同</span>
+      <span class="dot" id="dot" aria-hidden="true"></span>
+    </footer>
+  </article>
+<script>
+const sheet = document.getElementById('sheet');
+const rail = document.getElementById('rail');
+const eyebrow = document.getElementById('eyebrow');
+const quote = document.getElementById('quote');
+const meta = document.getElementById('meta');
+const dot = document.getElementById('dot');
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const easeOutQuint = (x) => 1 - Math.pow(1 - x, 5);
+const easeOutBack = (x) => {
+  const c1 = 1.45, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+};
+
+window.film = {
+  duration: 4.8,
+  ready: () => (document.fonts ? document.fonts.ready : Promise.resolve()),
+  frame(t, ctx) {
+    const cues = (ctx && ctx.cues) || {};
+    const emphasis = typeof cues.emphasis === 'number' ? cues.emphasis : 0.9;
+    const exitAt = typeof cues.exit === 'number' ? cues.exit : 4.35;
+
+    const pCard = easeOutQuint(clamp(t / 0.52, 0, 1));
+    const pRail = easeOutBack(clamp((t - 0.14) / 0.48, 0, 1));
+    const pQuote = easeOutQuint(clamp((t - 0.18) / 0.55, 0, 1));
+    const pMeta = easeOutQuint(clamp((t - 0.34) / 0.45, 0, 1));
+    const pOut = clamp((t - exitAt) / 0.45, 0, 1);
+    const fade = 1 - pOut * pOut;
+
+    const pulseWindow = clamp(1 - Math.abs(t - emphasis) / 0.35, 0, 1);
+    const pulseScale = 1 + 0.014 * Math.sin(pulseWindow * Math.PI);
+
+    sheet.style.opacity = String(clamp(t / 0.24, 0, 1) * fade);
+    sheet.style.transform = 'translateY(' + ((1 - pCard) * 34 - pOut * 14).toFixed(2) + 'px) scale(' + ((0.94 + 0.06 * pCard) * pulseScale * (1 - 0.03 * pOut)).toFixed(4) + ')';
+    rail.style.transform = 'scaleY(' + clamp(pRail, 0, 1.06).toFixed(4) + ')';
+    eyebrow.style.opacity = String(pCard * fade);
+    quote.style.opacity = String(pQuote * fade);
+    quote.style.transform = 'translateY(' + ((1 - pQuote) * 18).toFixed(2) + 'px)';
+    meta.style.opacity = String(pMeta * fade);
+    dot.style.transform = 'scale(' + (1 + 0.45 * pulseWindow).toFixed(3) + ')';
+  },
+};
+</script>
+</body>
+</html>
