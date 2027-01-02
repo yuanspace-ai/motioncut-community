@@ -1,0 +1,107 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-check-badge@1.0.0.motioncut",
+  "durationSec": 3,
+  "entry": "src/sticker.html",
+  "files": [
+    {
+      "bytes": 1338,
+      "path": "motioncut.json",
+      "sha256": "bc1ce7268d5dcfb50b1580b7e484988e819f07a469551b2af46c7d315b5c7856"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 349,
+      "path": "src/sticker.html",
+      "sha256": "3dbc512739472be4600eef07fbd05fdf2659ec504dc2f8e15de1d667fbc252ff"
+    },
+    {
+      "bytes": 486,
+      "path": "src/sticker.svg",
+      "sha256": "ee91fe5fb668641eab1da1a11f56e9567b3ccee158a0b25aa70d4a08a96c0d88"
+    }
+  ],
+  "genres": [
+    "mark",
+    "button"
+  ],
+  "integrity": {
+    "archiveBytes": 2071,
+    "archiveSha256": "8403c96df857dec452e1505947882080271255360123dcd65fe1eeaa1fb6d9a7",
+    "checksumsSha256": "9036bc747c4117560c958b2f24d5e644891614aecd6ee52ecc1dc8d66bfe3f0d"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-sticker-check-badge@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "sticker",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-check-badge",
+  "qualifiedId": "@yuantanzhang/yuan-sticker-check-badge",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-sticker-check-badge",
+  "sourceDir": "packs/@yuantanzhang/yuan-sticker-check-badge",
+  "summary": {
+    "en": "Clean emerald confirmation badge for completed steps and verified takeaways.",
+    "zh-CN": "实测通过徽章（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Verified Check",
+    "zh-CN": "实测通过徽章"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

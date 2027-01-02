@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}
+.l{position:fixed;inset:0;transform:translateX(-100%)}
+#a{background:#2563eb}#b{background:#f5f3ee}
+</style></head><body><div id="a" class="l"></div><div id="b" class="l"></div><script>
+const ease = x => x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3)/2;
+const draw = (t) => {
+  const p = Math.max(0, Math.min(1, t / 0.75));
+  const move = u => u < 0.5 ? -100 + ease(u * 2) * 100 : ease((u - 0.5) * 2) * 100;
+  document.getElementById('a').style.transform = 'translateX(' + move(Math.min(1, p * 1.12)).toFixed(2) + '%)';
+  document.getElementById('b').style.transform = 'translateX(' + move(Math.max(0, (p - 0.08) / 0.92)).toFixed(2) + '%)';
+};
+window.film = { duration: 0.75, frame(t) { draw(t); } };
+if (!window.filmHost) { let t0 = 0; const tick = (n) => { if (!t0) t0 = n; draw(((n - t0) / 1000) % 0.75); requestAnimationFrame(tick); }; draw(0.28); requestAnimationFrame(tick); }
+</script></body></html>

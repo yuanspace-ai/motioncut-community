@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #f6f4ef; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", sans-serif; }
+  #viewport { position: fixed; inset: 0; overflow: hidden; }
+  #canvas { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; margin-left: -960px; margin-top: -540px; transform-origin: center center; }
+  :root { --ink: #14161a; --muted: #5a616e; --accent: #2563eb; }
+      #canvas { color: var(--ink); }
+      .stage { position: relative; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 120px 160px; }
+      .grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(20,22,26,.065) 1.5px, transparent 1.5px); background-size: 42px 42px; }
+      .kicker { position: relative; display: inline-flex; align-items: center; gap: 14px; font-size: 30px; font-weight: 700; letter-spacing: .12em; color: var(--accent); margin-bottom: 34px; }
+      .kicker i { width: 42px; height: 5px; border-radius: 99px; background: var(--accent); display: inline-block; }
+      .title { position: relative; font-size: 118px; font-weight: 800; line-height: 1.12; letter-spacing: -0.02em; max-width: 1520px; }
+      .sub { position: relative; margin-top: 42px; font-size: 44px; font-weight: 500; color: var(--muted); max-width: 1320px; line-height: 1.45; }
+      .rule { position: relative; margin-top: 64px; height: 2px; width: 100%; background: linear-gradient(90deg, rgba(20,22,26,.22), rgba(20,22,26,.03)); }
+      .meta { position: relative; margin-top: 26px; display: flex; justify-content: space-between; font-size: 26px; color: var(--muted); letter-spacing: .04em; }
+</style></head>
+<body>
+<div id="viewport"><div id="canvas"><div class="stage">
+        <div class="grid"></div>
+        <div class="kicker" id="k"><i></i><span class="kicker-text">深度拆解 · CORE INSIGHT</span></div>
+        <h1 class="title" id="t">别只看表面参数<br>真正拉开差距的只有这一步</h1>
+        <p class="sub" id="s">3 分钟讲透底层逻辑、真实成本与可落地的判断标准</p>
+        <div class="rule" id="r"></div>
+        <div class="meta" id="m"><span>01 / 开场核心结论</span><span>16:9 · 60FPS EDITORIAL</span></div>
+      </div></div></div>
+<script>
+(() => {
+  const cv = document.getElementById('canvas');
+  const fit = () => {
+    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    cv.style.transform = 'scale(' + s.toFixed(6) + ')';
+  };
+  fit();
+  window.addEventListener('resize', fit);
+})();
+const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+      window.film = {
+        duration: 3.6,
+        frame(t) {
+          const k = ease(t / 0.45), h = ease((t - 0.12) / 0.55), s = ease((t - 0.3) / 0.55), r = ease((t - 0.45) / 0.5);
+          const el = id => document.getElementById(id);
+          el('k').style.cssText = 'opacity:' + k + ';transform:translateY(' + ((1 - k) * 28) + 'px)';
+          el('t').style.cssText = 'opacity:' + h + ';transform:translateY(' + ((1 - h) * 44) + 'px)';
+          el('s').style.cssText = 'opacity:' + s + ';transform:translateY(' + ((1 - s) * 32) + 'px)';
+          el('r').style.cssText = 'opacity:' + r + ';transform:scaleX(' + (0.1 + 0.9 * r) + ');transform-origin:left';
+          el('m').style.cssText = 'opacity:' + r;
+        }
+      };
+if (!window.filmHost) {
+  let t0 = 0;
+  const tick = (now) => {
+    if (!t0) t0 = now;
+    window.film.frame(((now - t0) / 1000) % 3.6);
+    requestAnimationFrame(tick);
+  };
+  window.film.frame(1.6);
+  requestAnimationFrame(tick);
+}
+</script></body></html>

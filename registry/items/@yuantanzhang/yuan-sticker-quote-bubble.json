@@ -1,0 +1,107 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-quote-bubble@1.0.0.motioncut",
+  "durationSec": 3,
+  "entry": "src/sticker.html",
+  "files": [
+    {
+      "bytes": 1330,
+      "path": "motioncut.json",
+      "sha256": "4156b6c264dd5897b0dc3ca7dde4e5c6b8063ae624e3802691f2b29318da25e0"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 349,
+      "path": "src/sticker.html",
+      "sha256": "3dbc512739472be4600eef07fbd05fdf2659ec504dc2f8e15de1d667fbc252ff"
+    },
+    {
+      "bytes": 672,
+      "path": "src/sticker.svg",
+      "sha256": "35bcfbddb73bcdcc19bfd0b8e85cee0e0d636aded8e812c1279be6494588cb2c"
+    }
+  ],
+  "genres": [
+    "symbol",
+    "mark"
+  ],
+  "integrity": {
+    "archiveBytes": 2124,
+    "archiveSha256": "bb546ed50c9134692ec1404c348dfe28f21c02b61a1e739de6a55ac71cc18232",
+    "checksumsSha256": "b3ef82f25dc54617aec8da205dacfd95a9ab468890f847ef8b0113056c65d39a"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-sticker-quote-bubble@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "sticker",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-quote-bubble",
+  "qualifiedId": "@yuantanzhang/yuan-sticker-quote-bubble",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-sticker-quote-bubble",
+  "sourceDir": "packs/@yuantanzhang/yuan-sticker-quote-bubble",
+  "summary": {
+    "en": "Crisp conversation callout bubble for audience questions and commentary.",
+    "zh-CN": "追问气泡框（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Question Bubble",
+    "zh-CN": "追问气泡框"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

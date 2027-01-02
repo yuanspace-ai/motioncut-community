@@ -1,0 +1,69 @@
+{
+  "schema": "motioncut.v3",
+  "id": "yuan-sticker-check-badge",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "实测通过徽章",
+    "en": "Verified Check"
+  },
+  "summary": {
+    "zh-CN": "实测通过徽章（YuanBot 官方内置 MotionCut v3.0 素材）",
+    "en": "Clean emerald confirmation badge for completed steps and verified takeaways."
+  },
+  "genres": [
+    "mark",
+    "button"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "open-stickers"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/sticker.html",
+  "tokens": null,
+  "durationSec": 3,
+  "capabilities": {
+    "themeable": false,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "placement": {
+    "role": "sticker",
+    "snap": "free",
+    "loop": false,
+    "defaultBlend": "normal",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

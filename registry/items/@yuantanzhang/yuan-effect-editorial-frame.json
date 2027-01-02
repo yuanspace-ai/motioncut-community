@@ -1,0 +1,118 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-editorial-frame@1.0.0.motioncut",
+  "durationSec": 4,
+  "entry": "src/effect.html",
+  "files": [
+    {
+      "bytes": 1414,
+      "path": "motioncut.json",
+      "sha256": "9714fbcdd476a99108510fa709797080bb7124c578fefd36bcef1f7c33f196a5"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 18157,
+      "path": "previews/poster.jpg",
+      "sha256": "4a0f3b011444d67b77006860b719ebfb147e8af12a1b97f30c4c0cdbed7f3b16"
+    },
+    {
+      "bytes": 6454,
+      "path": "previews/preview.mp4",
+      "sha256": "6b9e42578b1badd33eabc021438996ea1b415cfef91ea12cab486b1e95a5e048"
+    },
+    {
+      "bytes": 18157,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "4a0f3b011444d67b77006860b719ebfb147e8af12a1b97f30c4c0cdbed7f3b16"
+    },
+    {
+      "bytes": 1091,
+      "path": "src/effect.html",
+      "sha256": "1621e1a419e351fa79057d4d192914c3f68a3787eac37bbce01f5bcbfed96680"
+    }
+  ],
+  "genres": [
+    "frame",
+    "film",
+    "hud"
+  ],
+  "integrity": {
+    "archiveBytes": 41066,
+    "archiveSha256": "c66f50ac223ba95a5404daac66983924f232b833f38abadd2282a8c6464bc52c",
+    "checksumsSha256": "909176c8700b2f0294ce060914294ed4c5aa5ab4a4a5d974de8846e6b50fce75"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-effect-editorial-frame@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": true,
+    "role": "overlay",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-editorial-frame",
+  "qualifiedId": "@yuantanzhang/yuan-effect-editorial-frame",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-effect-editorial-frame",
+  "sourceDir": "packs/@yuantanzhang/yuan-effect-editorial-frame",
+  "summary": {
+    "en": "Precision 2.35:1 widescreen letterbox bars with subtle timecode readout.",
+    "zh-CN": "2.35:1 宽银幕画框（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "2.35:1 Cinema Frame",
+    "zh-CN": "2.35:1 宽银幕画框"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

@@ -1,0 +1,118 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-transition-clean-wipe@1.0.0.motioncut",
+  "durationSec": 0.8,
+  "entry": "src/transition.html",
+  "files": [
+    {
+      "bytes": 1429,
+      "path": "motioncut.json",
+      "sha256": "dba07c5efcd9bed272981af1229a5469f2568b8915e9d3e01b862ec769d6e645"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 8038,
+      "path": "previews/poster.jpg",
+      "sha256": "16b7f5ee0803fc5e02bd40b9dcb6473d29040624007a4e007efb67ac179dfda5"
+    },
+    {
+      "bytes": 5677,
+      "path": "previews/preview.mp4",
+      "sha256": "7eb59829c042882d5a139d1c238df03441430db771549ac1971d096c764b14bc"
+    },
+    {
+      "bytes": 8038,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "16b7f5ee0803fc5e02bd40b9dcb6473d29040624007a4e007efb67ac179dfda5"
+    },
+    {
+      "bytes": 821,
+      "path": "src/transition.html",
+      "sha256": "5c4c15bfc830c5161b9abfafdb4c80068d232db683643d31e358452c7a61fc3e"
+    }
+  ],
+  "genres": [
+    "wipe",
+    "slide"
+  ],
+  "integrity": {
+    "archiveBytes": 18926,
+    "archiveSha256": "58b92a84b19092e6f6d3b94aa4bb43678a78746c600c8304471cc47af04a6d09",
+    "checksumsSha256": "1ce15267680ead73cee14597f79a43e11e6ced250dc76b31d77d298746eec34b"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-transition-clean-wipe@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "cutPoint": 0.5,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "transition",
+    "snap": "cut"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-transition-clean-wipe",
+  "qualifiedId": "@yuantanzhang/yuan-transition-clean-wipe",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-transition-clean-wipe",
+  "sourceDir": "packs/@yuantanzhang/yuan-transition-clean-wipe",
+  "summary": {
+    "en": "Crisp matte curtain sweep with razor-sharp edge for clean scene changes.",
+    "zh-CN": "极简横扫擦除（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Editorial Clean Wipe",
+    "zh-CN": "极简横扫擦除"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

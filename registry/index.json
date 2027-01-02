@@ -1,6 +1,6 @@
 {
-  "catalogDigest": "2cb041afbc964190c508b615b7fb51f9184c1e1e652dbc11595d1aa8744af084",
-  "itemCount": 9,
+  "catalogDigest": "abd827489335036ac318d3acfce74a53444abcae851581b23e857102a79e02ed",
+  "itemCount": 27,
   "items": [
     {
       "downloadUrl": "examples/dist/beat-flash-wipe.motioncut",
@@ -564,10 +564,1070 @@
       },
       "verifiedOfficial": true,
       "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-dust-bokeh@1.0.0.motioncut",
+      "durationSec": 4,
+      "genres": [
+        "particles",
+        "dust",
+        "light"
+      ],
+      "integrity": {
+        "archiveBytes": 45920,
+        "archiveSha256": "3eabca85a3be87fdb8d09b4a751c047acbbf6eb6bc08811b1e0e5148c7b07877",
+        "checksumsSha256": "f88e3226e48340c2fbfb55af746decbeac41cc8e90d0b21e75e135fa649c16bd"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-effect-dust-bokeh.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-effect-dust-bokeh@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-dust-bokeh",
+      "qualifiedId": "@yuantanzhang/yuan-effect-dust-bokeh",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-effect-dust-bokeh",
+      "sourceDir": "packs/@yuantanzhang/yuan-effect-dust-bokeh",
+      "summary": {
+        "en": "Gentle warm out-of-focus ambient bokeh particles floating across studio footage.",
+        "zh-CN": "微尘柔光浮粒（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Warm Floating Dust",
+        "zh-CN": "微尘柔光浮粒"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-editorial-frame@1.0.0.motioncut",
+      "durationSec": 4,
+      "genres": [
+        "frame",
+        "film",
+        "hud"
+      ],
+      "integrity": {
+        "archiveBytes": 41066,
+        "archiveSha256": "c66f50ac223ba95a5404daac66983924f232b833f38abadd2282a8c6464bc52c",
+        "checksumsSha256": "909176c8700b2f0294ce060914294ed4c5aa5ab4a4a5d974de8846e6b50fce75"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-effect-editorial-frame.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-effect-editorial-frame@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-editorial-frame",
+      "qualifiedId": "@yuantanzhang/yuan-effect-editorial-frame",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-effect-editorial-frame",
+      "sourceDir": "packs/@yuantanzhang/yuan-effect-editorial-frame",
+      "summary": {
+        "en": "Precision 2.35:1 widescreen letterbox bars with subtle timecode readout.",
+        "zh-CN": "2.35:1 宽银幕画框（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "2.35:1 Cinema Frame",
+        "zh-CN": "2.35:1 宽银幕画框"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-film-grain@1.0.0.motioncut",
+      "durationSec": 4,
+      "genres": [
+        "film",
+        "retro",
+        "vintage"
+      ],
+      "integrity": {
+        "archiveBytes": 123171,
+        "archiveSha256": "48a08ad1757531b8ee1fe3762e9149ef13819de11c8ac3bf8c6032eeaf5902c4",
+        "checksumsSha256": "ddfccc557db399cb471b725eded3565064d449e5989c68046c19c7b4ecda17f7"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-effect-film-grain.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-effect-film-grain@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-film-grain",
+      "qualifiedId": "@yuantanzhang/yuan-effect-film-grain",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-effect-film-grain",
+      "sourceDir": "packs/@yuantanzhang/yuan-effect-film-grain",
+      "summary": {
+        "en": "Subtle organic 35mm film grain overlay adding tactile cinema texture without muddying details.",
+        "zh-CN": "电影细颗粒（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Cinema Film Grain",
+        "zh-CN": "电影细颗粒"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-scan-beam@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "light",
+        "hud",
+        "light-leak"
+      ],
+      "integrity": {
+        "archiveBytes": 39463,
+        "archiveSha256": "fb5b84b54106320e59ae0d2302cc2b6b793d0477c2ef732ecada4622e4d70563",
+        "checksumsSha256": "ae4e4e3d61210b2d3469af624f2f04275f30596f2c17611aca3d033508765a15"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-effect-scan-beam.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-effect-scan-beam@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-scan-beam",
+      "qualifiedId": "@yuantanzhang/yuan-effect-scan-beam",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-effect-scan-beam",
+      "sourceDir": "packs/@yuantanzhang/yuan-effect-scan-beam",
+      "summary": {
+        "en": "Clean diagonal glass light sweep gliding smoothly across slides, product shots, or UI demos.",
+        "zh-CN": "高级扫光聚焦（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Light Sweep Highlight",
+        "zh-CN": "高级扫光聚焦"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-soft-vignette@1.0.0.motioncut",
+      "durationSec": 4,
+      "genres": [
+        "light",
+        "moody",
+        "film"
+      ],
+      "integrity": {
+        "archiveBytes": 42981,
+        "archiveSha256": "1a8cc84746f3c322106e081d2cbb796fb364f05639c37109092253dad33dc7a6",
+        "checksumsSha256": "0567b5b139cc097fa889730c7710a922c5bf180bc6669b073d229ffb6ee03d19"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-effect-soft-vignette.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-effect-soft-vignette@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-soft-vignette",
+      "qualifiedId": "@yuantanzhang/yuan-effect-soft-vignette",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-effect-soft-vignette",
+      "sourceDir": "packs/@yuantanzhang/yuan-effect-soft-vignette",
+      "summary": {
+        "en": "Restrained radial vignette drawing eye focus smoothly toward the center subject.",
+        "zh-CN": "柔焦电影暗角（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Soft Cinema Vignette",
+        "zh-CN": "柔焦电影暗角"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-arrow-curve@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "arrow",
+        "mark"
+      ],
+      "integrity": {
+        "archiveBytes": 2070,
+        "archiveSha256": "285a2c85265f6225eb33f3dfda6b100c4e8f86bfdde6c9cbc7f92bb4b037da59",
+        "checksumsSha256": "b5632c4e7aa281e7bb0227ec58d30840f12f4a49b98b38d5bb3d11ea8aa32dde"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-sticker-arrow-curve.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-sticker-arrow-curve@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-arrow-curve",
+      "qualifiedId": "@yuantanzhang/yuan-sticker-arrow-curve",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-sticker-arrow-curve",
+      "sourceDir": "packs/@yuantanzhang/yuan-sticker-arrow-curve",
+      "summary": {
+        "en": "Clean curved indicator arrow pointing straight to key numbers or UI targets.",
+        "zh-CN": "重点手绘箭头（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Focus Arrow",
+        "zh-CN": "重点手绘箭头"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-check-badge@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "mark",
+        "button"
+      ],
+      "integrity": {
+        "archiveBytes": 2071,
+        "archiveSha256": "8403c96df857dec452e1505947882080271255360123dcd65fe1eeaa1fb6d9a7",
+        "checksumsSha256": "9036bc747c4117560c958b2f24d5e644891614aecd6ee52ecc1dc8d66bfe3f0d"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-sticker-check-badge.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-sticker-check-badge@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-check-badge",
+      "qualifiedId": "@yuantanzhang/yuan-sticker-check-badge",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-sticker-check-badge",
+      "sourceDir": "packs/@yuantanzhang/yuan-sticker-check-badge",
+      "summary": {
+        "en": "Clean emerald confirmation badge for completed steps and verified takeaways.",
+        "zh-CN": "实测通过徽章（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Verified Check",
+        "zh-CN": "实测通过徽章"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-highlight-box@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "mark",
+        "symbol"
+      ],
+      "integrity": {
+        "archiveBytes": 1950,
+        "archiveSha256": "7cb6a4c2d59508b0d93eeaf6fbab205241333ced5e181ebd7b963c4aa02a29fd",
+        "checksumsSha256": "4851e90bbc75f09f14ec7ce417c7ea6106752135cc6842c358c1ba68326d6e3d"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-sticker-highlight-box.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-sticker-highlight-box@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-highlight-box",
+      "qualifiedId": "@yuantanzhang/yuan-sticker-highlight-box",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-sticker-highlight-box",
+      "sourceDir": "packs/@yuantanzhang/yuan-sticker-highlight-box",
+      "summary": {
+        "en": "Sharp editorial callout frame for spotlighting screen details or figures.",
+        "zh-CN": "红框高亮标注（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Highlight Frame",
+        "zh-CN": "红框高亮标注"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-price-tag@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "money",
+        "card"
+      ],
+      "integrity": {
+        "archiveBytes": 2108,
+        "archiveSha256": "ea3162726ff4d69cb1aa2a623cd7dd0863e7183b2929dfc959bba97f56f9a699",
+        "checksumsSha256": "40fe405864f71c46d17ced090ee6a840906f4e8309c726f124527a00ab09664d"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-sticker-price-tag.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-sticker-price-tag@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-price-tag",
+      "qualifiedId": "@yuantanzhang/yuan-sticker-price-tag",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-sticker-price-tag",
+      "sourceDir": "packs/@yuantanzhang/yuan-sticker-price-tag",
+      "summary": {
+        "en": "Minimal charcoal tag icon for price breakdowns and value comparisons.",
+        "zh-CN": "成本算账标签（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Value Tag",
+        "zh-CN": "成本算账标签"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-quote-bubble@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "symbol",
+        "mark"
+      ],
+      "integrity": {
+        "archiveBytes": 2124,
+        "archiveSha256": "bb546ed50c9134692ec1404c348dfe28f21c02b61a1e739de6a55ac71cc18232",
+        "checksumsSha256": "b3ef82f25dc54617aec8da205dacfd95a9ab468890f847ef8b0113056c65d39a"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-sticker-quote-bubble.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-sticker-quote-bubble@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-quote-bubble",
+      "qualifiedId": "@yuantanzhang/yuan-sticker-quote-bubble",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-sticker-quote-bubble",
+      "sourceDir": "packs/@yuantanzhang/yuan-sticker-quote-bubble",
+      "summary": {
+        "en": "Crisp conversation callout bubble for audience questions and commentary.",
+        "zh-CN": "追问气泡框（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Question Bubble",
+        "zh-CN": "追问气泡框"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-sparkle-burst@1.0.0.motioncut",
+      "durationSec": 3,
+      "genres": [
+        "sparkle",
+        "star"
+      ],
+      "integrity": {
+        "archiveBytes": 2092,
+        "archiveSha256": "941443daadfbae88f1cdc009449057e4f3a6bf738d5c043a7f305a38c02d0186",
+        "checksumsSha256": "261996bac74a405b9023ce15455df8ee7ced2d31791411aa7b4ac6a490af85b5"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-sticker-sparkle-burst.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-sticker-sparkle-burst@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-sparkle-burst",
+      "qualifiedId": "@yuantanzhang/yuan-sticker-sparkle-burst",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-sticker-sparkle-burst",
+      "sourceDir": "packs/@yuantanzhang/yuan-sticker-sparkle-burst",
+      "summary": {
+        "en": "Restrained four-point accent star for highlighting key moments.",
+        "zh-CN": "高光星芒点缀（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Key Sparkle",
+        "zh-CN": "高光星芒点缀"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-comment-quote@1.0.0.motioncut",
+      "durationSec": 3.6,
+      "genres": [
+        "quote",
+        "review",
+        "social"
+      ],
+      "integrity": {
+        "archiveBytes": 55524,
+        "archiveSha256": "8756aea9bc3458423e8b64038efccd325654148314290a465cf26429151490d1",
+        "checksumsSha256": "220ffbc3aa03a1fcb8d8c010a3638c16b0f186efc014f9a7a146f36da449a1f6"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-template-comment-quote.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-template-comment-quote@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-comment-quote",
+      "qualifiedId": "@yuantanzhang/yuan-template-comment-quote",
+      "responsive": {
+        "aspects": [
+          "16:9"
+        ],
+        "mode": "fixed",
+        "nativeSize": {
+          "height": 1080,
+          "width": 1920
+        },
+        "safeAreaAware": false,
+        "surface": "canvas",
+        "themes": [
+          "light"
+        ]
+      },
+      "slug": "yuan-template-comment-quote",
+      "sourceDir": "packs/@yuantanzhang/yuan-template-comment-quote",
+      "summary": {
+        "en": "Editorial audience quote card highlighting top-voted questions and community discussions.",
+        "zh-CN": "高赞热评引用卡（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Top Comment Quote",
+        "zh-CN": "高赞热评引用卡"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-cost-ledger@1.0.0.motioncut",
+      "durationSec": 4.2,
+      "genres": [
+        "explainer",
+        "ranking",
+        "product"
+      ],
+      "integrity": {
+        "archiveBytes": 73002,
+        "archiveSha256": "c0c2548f80d5afd1206ef11e18d4552cdb2e1dfd6d59722fa9b2b5cf5c5ad0ab",
+        "checksumsSha256": "67dff10a092e357140d186cbbe953c9eec0aa8633a96c563c236323c0efa5def"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-template-cost-ledger.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-template-cost-ledger@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-cost-ledger",
+      "qualifiedId": "@yuantanzhang/yuan-template-cost-ledger",
+      "responsive": {
+        "aspects": [
+          "16:9"
+        ],
+        "mode": "fixed",
+        "nativeSize": {
+          "height": 1080,
+          "width": 1920
+        },
+        "safeAreaAware": false,
+        "surface": "canvas",
+        "themes": [
+          "light"
+        ]
+      },
+      "slug": "yuan-template-cost-ledger",
+      "sourceDir": "packs/@yuantanzhang/yuan-template-cost-ledger",
+      "summary": {
+        "en": "Clean two-column cost and value ledger for transparent side-by-side comparisons.",
+        "zh-CN": "算账对比决策表（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Cost Comparison Card",
+        "zh-CN": "算账对比决策表"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-opening-hook@1.0.0.motioncut",
+      "durationSec": 3.6,
+      "genres": [
+        "opener",
+        "explainer",
+        "cinematic-look"
+      ],
+      "integrity": {
+        "archiveBytes": 61804,
+        "archiveSha256": "f66d6657aa9015763c740148a9929208e89c5b023086c86632af40dc46fc31fd",
+        "checksumsSha256": "16aa12d9f045a11f7789b651484b69c8601241df5f1ddc80447950cba35087f5"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-template-opening-hook.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-template-opening-hook@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-opening-hook",
+      "qualifiedId": "@yuantanzhang/yuan-template-opening-hook",
+      "responsive": {
+        "aspects": [
+          "16:9"
+        ],
+        "mode": "fixed",
+        "nativeSize": {
+          "height": 1080,
+          "width": 1920
+        },
+        "safeAreaAware": false,
+        "surface": "canvas",
+        "themes": [
+          "light"
+        ]
+      },
+      "slug": "yuan-template-opening-hook",
+      "sourceDir": "packs/@yuantanzhang/yuan-template-opening-hook",
+      "summary": {
+        "en": "Warm editorial headline card with subtle accent rail and smooth entrance for the first 3 seconds.",
+        "zh-CN": "开场大字反差卡（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Opening Hook Card",
+        "zh-CN": "开场大字反差卡"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-outro-follow@1.0.0.motioncut",
+      "durationSec": 3.6,
+      "genres": [
+        "social",
+        "opener",
+        "announcement"
+      ],
+      "integrity": {
+        "archiveBytes": 47202,
+        "archiveSha256": "be6b02c3434ee01e7a8d1dd1412a4c73cefafdbd06327ec49f5d19f80e1f7419",
+        "checksumsSha256": "3b311e2d60793136d9a0a468bf43d60371a44b2736c87919ce0a5490ef4402da"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-template-outro-follow.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-template-outro-follow@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-outro-follow",
+      "qualifiedId": "@yuantanzhang/yuan-template-outro-follow",
+      "responsive": {
+        "aspects": [
+          "16:9"
+        ],
+        "mode": "fixed",
+        "nativeSize": {
+          "height": 1080,
+          "width": 1920
+        },
+        "safeAreaAware": false,
+        "surface": "canvas",
+        "themes": [
+          "light"
+        ]
+      },
+      "slug": "yuan-template-outro-follow",
+      "sourceDir": "packs/@yuantanzhang/yuan-template-outro-follow",
+      "summary": {
+        "en": "Minimal matte-dark closing slate with clean bookmark and follow callout.",
+        "zh-CN": "片尾关注引导卡（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Outro Follow Card",
+        "zh-CN": "片尾关注引导卡"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-three-step-flow@1.0.0.motioncut",
+      "durationSec": 4.2,
+      "genres": [
+        "explainer",
+        "how-to",
+        "steps"
+      ],
+      "integrity": {
+        "archiveBytes": 51542,
+        "archiveSha256": "58871a32dd5e40d1d99ed2769346fad395ed1a0248bbc1aa6189dc709b711c4c",
+        "checksumsSha256": "c7cae6071b1b9aad1824cf91ed0e636f5528c0526b530ded97c22b32137513ca"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-template-three-step-flow.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-template-three-step-flow@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-three-step-flow",
+      "qualifiedId": "@yuantanzhang/yuan-template-three-step-flow",
+      "responsive": {
+        "aspects": [
+          "16:9"
+        ],
+        "mode": "fixed",
+        "nativeSize": {
+          "height": 1080,
+          "width": 1920
+        },
+        "safeAreaAware": false,
+        "surface": "canvas",
+        "themes": [
+          "light"
+        ]
+      },
+      "slug": "yuan-template-three-step-flow",
+      "sourceDir": "packs/@yuantanzhang/yuan-template-three-step-flow",
+      "summary": {
+        "en": "Crisp three-node sequential diagram for breaking down complex workflows in plain language.",
+        "zh-CN": "三步流程图解（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Three-Step Explainer",
+        "zh-CN": "三步流程图解"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-transition-accent-slide@1.0.0.motioncut",
+      "durationSec": 0.75,
+      "genres": [
+        "slide",
+        "swipe",
+        "quick"
+      ],
+      "integrity": {
+        "archiveBytes": 20454,
+        "archiveSha256": "03e7ae7d524db515cd4188fdfcefe7dbaebe76c94f1fba1c7c1bd4db6925b3da",
+        "checksumsSha256": "ab955dd6891b2ea1f1441ce0a1d3fde762d4972048c90009d2e1ba4388007afe"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-transition-accent-slide.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-transition-accent-slide@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-transition-accent-slide",
+      "qualifiedId": "@yuantanzhang/yuan-transition-accent-slide",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-transition-accent-slide",
+      "sourceDir": "packs/@yuantanzhang/yuan-transition-accent-slide",
+      "summary": {
+        "en": "Energetic two-layer neutral + cobalt panel sweep for brisk pacing transitions.",
+        "zh-CN": "双层色块推拉（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Layered Slide Push",
+        "zh-CN": "双层色块推拉"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
+    },
+    {
+      "downloadUrl": "registry/dist/@yuantanzhang/yuan-transition-clean-wipe@1.0.0.motioncut",
+      "durationSec": 0.8,
+      "genres": [
+        "wipe",
+        "slide"
+      ],
+      "integrity": {
+        "archiveBytes": 18926,
+        "archiveSha256": "58b92a84b19092e6f6d3b94aa4bb43678a78746c600c8304471cc47af04a6d09",
+        "checksumsSha256": "1ce15267680ead73cee14597f79a43e11e6ced250dc76b31d77d298746eec34b"
+      },
+      "itemUrl": "registry/items/@yuantanzhang/yuan-transition-clean-wipe.json",
+      "kind": "card",
+      "license": "CC0-1.0",
+      "lineage": {
+        "derivedFrom": null
+      },
+      "owner": "yuantanzhang",
+      "paramCount": 0,
+      "permissions": {
+        "declaredCapabilities": [],
+        "deterministicClock": true,
+        "filesystem": "none",
+        "hasSkill": false,
+        "network": "none",
+        "sandbox": "isolated-iframe"
+      },
+      "pinnedRef": "@yuantanzhang/yuan-transition-clean-wipe@1.0.0",
+      "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-transition-clean-wipe",
+      "qualifiedId": "@yuantanzhang/yuan-transition-clean-wipe",
+      "responsive": {
+        "aspects": [
+          "16:9",
+          "9:16",
+          "3:4",
+          "1:1"
+        ],
+        "mode": "adaptive",
+        "safeAreaAware": false,
+        "surface": "overlay",
+        "themes": [
+          "transparent"
+        ]
+      },
+      "slug": "yuan-transition-clean-wipe",
+      "sourceDir": "packs/@yuantanzhang/yuan-transition-clean-wipe",
+      "summary": {
+        "en": "Crisp matte curtain sweep with razor-sharp edge for clean scene changes.",
+        "zh-CN": "极简横扫擦除（YuanBot 官方内置 MotionCut v3.0 素材）"
+      },
+      "title": {
+        "en": "Editorial Clean Wipe",
+        "zh-CN": "极简横扫擦除"
+      },
+      "verifiedOfficial": true,
+      "version": "1.0.0"
     }
   ],
   "kinds": {
-    "card": 5,
+    "card": 23,
     "style": 3,
     "template": 1
   },

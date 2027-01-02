@@ -1,0 +1,119 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-three-step-flow@1.0.0.motioncut",
+  "durationSec": 4.2,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1458,
+      "path": "motioncut.json",
+      "sha256": "8cd09a3a4790981abe78bfdaf61ac4127fba07eda644690eaf7b633e20977721"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 20574,
+      "path": "previews/poster.jpg",
+      "sha256": "a7af5bdb842c2cb3b27e80fc0f2c5920a4f6c5da4bae77aad09641f628acbee4"
+    },
+    {
+      "bytes": 12080,
+      "path": "previews/preview.mp4",
+      "sha256": "c0515b63b7220214d39d2c01509c4b53314571e112bdb47fd1931bfcb513855a"
+    },
+    {
+      "bytes": 20574,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "a7af5bdb842c2cb3b27e80fc0f2c5920a4f6c5da4bae77aad09641f628acbee4"
+    },
+    {
+      "bytes": 3736,
+      "path": "src/index.html",
+      "sha256": "8cbc028a9ea5323c92a8ddcbf579b50eb0c71206e53614375d73afb6e2f602fc"
+    }
+  ],
+  "genres": [
+    "explainer",
+    "how-to",
+    "steps"
+  ],
+  "integrity": {
+    "archiveBytes": 51542,
+    "archiveSha256": "58871a32dd5e40d1d99ed2769346fad395ed1a0248bbc1aa6189dc709b711c4c",
+    "checksumsSha256": "c7cae6071b1b9aad1824cf91ed0e636f5528c0526b530ded97c22b32137513ca"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-template-three-step-flow@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "graphic",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-three-step-flow",
+  "qualifiedId": "@yuantanzhang/yuan-template-three-step-flow",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9"
+    ],
+    "mode": "fixed",
+    "nativeSize": {
+      "height": 1080,
+      "width": 1920
+    },
+    "safeAreaAware": false,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-template-three-step-flow",
+  "sourceDir": "packs/@yuantanzhang/yuan-template-three-step-flow",
+  "summary": {
+    "en": "Crisp three-node sequential diagram for breaking down complex workflows in plain language.",
+    "zh-CN": "三步流程图解（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Three-Step Explainer",
+    "zh-CN": "三步流程图解"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

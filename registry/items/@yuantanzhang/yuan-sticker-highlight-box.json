@@ -1,0 +1,107 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-highlight-box@1.0.0.motioncut",
+  "durationSec": 3,
+  "entry": "src/sticker.html",
+  "files": [
+    {
+      "bytes": 1338,
+      "path": "motioncut.json",
+      "sha256": "8acc2214228ae3389f7de7dd89198b51f03e74b1949bee2900b7553f0d29d8b5"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 349,
+      "path": "src/sticker.html",
+      "sha256": "3dbc512739472be4600eef07fbd05fdf2659ec504dc2f8e15de1d667fbc252ff"
+    },
+    {
+      "bytes": 263,
+      "path": "src/sticker.svg",
+      "sha256": "18ab605ac69c4e3a708a50f8701e72ab5d5f2252b8412448fb53ac450874c1f6"
+    }
+  ],
+  "genres": [
+    "mark",
+    "symbol"
+  ],
+  "integrity": {
+    "archiveBytes": 1950,
+    "archiveSha256": "7cb6a4c2d59508b0d93eeaf6fbab205241333ced5e181ebd7b963c4aa02a29fd",
+    "checksumsSha256": "4851e90bbc75f09f14ec7ce417c7ea6106752135cc6842c358c1ba68326d6e3d"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-sticker-highlight-box@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "sticker",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-highlight-box",
+  "qualifiedId": "@yuantanzhang/yuan-sticker-highlight-box",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-sticker-highlight-box",
+  "sourceDir": "packs/@yuantanzhang/yuan-sticker-highlight-box",
+  "summary": {
+    "en": "Sharp editorial callout frame for spotlighting screen details or figures.",
+    "zh-CN": "红框高亮标注（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Highlight Frame",
+    "zh-CN": "红框高亮标注"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

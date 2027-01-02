@@ -1,0 +1,74 @@
+{
+  "schema": "motioncut.v3",
+  "id": "yuan-template-three-step-flow",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "三步流程图解",
+    "en": "Three-Step Explainer"
+  },
+  "summary": {
+    "zh-CN": "三步流程图解（YuanBot 官方内置 MotionCut v3.0 素材）",
+    "en": "Crisp three-node sequential diagram for breaking down complex workflows in plain language."
+  },
+  "genres": [
+    "explainer",
+    "how-to",
+    "steps"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "open-templates"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": null,
+  "durationSec": 4.2,
+  "capabilities": {
+    "themeable": false,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "fixed",
+    "nativeSize": {
+      "width": 1920,
+      "height": 1080
+    },
+    "aspects": [
+      "16:9"
+    ],
+    "safeAreaAware": false,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "placement": {
+    "role": "graphic",
+    "snap": "free",
+    "loop": false,
+    "defaultBlend": "normal",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.jpg"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

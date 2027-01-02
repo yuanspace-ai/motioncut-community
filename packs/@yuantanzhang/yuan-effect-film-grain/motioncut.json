@@ -1,0 +1,73 @@
+{
+  "schema": "motioncut.v3",
+  "id": "yuan-effect-film-grain",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "电影细颗粒",
+    "en": "Cinema Film Grain"
+  },
+  "summary": {
+    "zh-CN": "电影细颗粒（YuanBot 官方内置 MotionCut v3.0 素材）",
+    "en": "Subtle organic 35mm film grain overlay adding tactile cinema texture without muddying details."
+  },
+  "genres": [
+    "film",
+    "retro",
+    "vintage"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "open-effects"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/effect.html",
+  "tokens": null,
+  "durationSec": 4,
+  "capabilities": {
+    "themeable": false,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "placement": {
+    "role": "overlay",
+    "snap": "free",
+    "loop": true,
+    "defaultBlend": "normal",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.jpg"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

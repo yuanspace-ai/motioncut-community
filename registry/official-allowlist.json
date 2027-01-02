@@ -8,7 +8,25 @@
     "@yuantanzhang/multi-scene-opener",
     "@yuantanzhang/quote-callout-card",
     "@yuantanzhang/studio-clean-light",
-    "@yuantanzhang/warm-editorial-paper"
+    "@yuantanzhang/warm-editorial-paper",
+    "@yuantanzhang/yuan-effect-dust-bokeh",
+    "@yuantanzhang/yuan-effect-editorial-frame",
+    "@yuantanzhang/yuan-effect-film-grain",
+    "@yuantanzhang/yuan-effect-scan-beam",
+    "@yuantanzhang/yuan-effect-soft-vignette",
+    "@yuantanzhang/yuan-sticker-arrow-curve",
+    "@yuantanzhang/yuan-sticker-check-badge",
+    "@yuantanzhang/yuan-sticker-highlight-box",
+    "@yuantanzhang/yuan-sticker-price-tag",
+    "@yuantanzhang/yuan-sticker-quote-bubble",
+    "@yuantanzhang/yuan-sticker-sparkle-burst",
+    "@yuantanzhang/yuan-template-comment-quote",
+    "@yuantanzhang/yuan-template-cost-ledger",
+    "@yuantanzhang/yuan-template-opening-hook",
+    "@yuantanzhang/yuan-template-outro-follow",
+    "@yuantanzhang/yuan-template-three-step-flow",
+    "@yuantanzhang/yuan-transition-accent-slide",
+    "@yuantanzhang/yuan-transition-clean-wipe"
   ],
   "schema": "motioncut.official-allowlist.v1"
 }

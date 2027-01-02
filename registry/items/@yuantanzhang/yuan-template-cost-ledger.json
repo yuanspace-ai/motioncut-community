@@ -1,0 +1,119 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-cost-ledger@1.0.0.motioncut",
+  "durationSec": 4.2,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1453,
+      "path": "motioncut.json",
+      "sha256": "5537a32b677eb024330c9581f66cdba63db084cedb7f0a251b723644264aeddf"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 29533,
+      "path": "previews/poster.jpg",
+      "sha256": "4d1284ffe07a76369c613ff1264020fe31a4cc475e9f5a71870cfa25b21bb8f4"
+    },
+    {
+      "bytes": 18651,
+      "path": "previews/preview.mp4",
+      "sha256": "231e71780d44cd87114f989e380ba932de5f61839221c7e3113a3eef7cf1f9f2"
+    },
+    {
+      "bytes": 29533,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "4d1284ffe07a76369c613ff1264020fe31a4cc475e9f5a71870cfa25b21bb8f4"
+    },
+    {
+      "bytes": 4453,
+      "path": "src/index.html",
+      "sha256": "eb5d5ee182840d201a8bdc8d551b69f7c76a1c5b7df7339e3246ad2dcd389b87"
+    }
+  ],
+  "genres": [
+    "explainer",
+    "ranking",
+    "product"
+  ],
+  "integrity": {
+    "archiveBytes": 73002,
+    "archiveSha256": "c0c2548f80d5afd1206ef11e18d4552cdb2e1dfd6d59722fa9b2b5cf5c5ad0ab",
+    "checksumsSha256": "67dff10a092e357140d186cbbe953c9eec0aa8633a96c563c236323c0efa5def"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-template-cost-ledger@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "graphic",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-cost-ledger",
+  "qualifiedId": "@yuantanzhang/yuan-template-cost-ledger",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9"
+    ],
+    "mode": "fixed",
+    "nativeSize": {
+      "height": 1080,
+      "width": 1920
+    },
+    "safeAreaAware": false,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-template-cost-ledger",
+  "sourceDir": "packs/@yuantanzhang/yuan-template-cost-ledger",
+  "summary": {
+    "en": "Clean two-column cost and value ledger for transparent side-by-side comparisons.",
+    "zh-CN": "算账对比决策表（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Cost Comparison Card",
+    "zh-CN": "算账对比决策表"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}
