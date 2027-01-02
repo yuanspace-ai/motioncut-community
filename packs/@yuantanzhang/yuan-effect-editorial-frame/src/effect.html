@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.bar{position:fixed;left:0;right:0;height:11%;background:#0b0c10;display:flex;align-items:center;justify-content:space-between;padding:0 3.5%;color:rgba(255,255,255,.55);font-size:clamp(10px,1.5vw,18px);letter-spacing:.12em}
+.top{top:0}.bot{bottom:0}
+</style></head><body><div class="bar top"><span>REC · 2.35:1</span><span id="tc">00:00:01:12</span></div><div class="bar bot"><span>24 FPS · PRO STUDIO</span><span>4K UHD</span></div><script>
+const draw = (t) => { const s = Math.floor(t), f = Math.floor((t - s) * 24); document.getElementById('tc').textContent = '00:00:' + String(s).padStart(2,'0') + ':' + String(f).padStart(2,'0'); };
+window.film = { duration: 4, frame(t) { draw(t); } };
+if (!window.filmHost) { let t0 = 0; const tick = (n) => { if (!t0) t0 = n; draw(((n - t0) / 1000) % 4); requestAnimationFrame(tick); }; draw(1.5); requestAnimationFrame(tick); }
+</script></body></html>

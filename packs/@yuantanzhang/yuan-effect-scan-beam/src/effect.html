@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}
+#b{position:fixed;top:-30%;width:34%;height:160%;transform:skewX(-22deg);background:linear-gradient(90deg, transparent, rgba(255,255,255,.32), rgba(219,234,254,.48), rgba(255,255,255,.32), transparent);filter:blur(10px);}
+</style></head><body><div id="b"></div><script>
+const draw = (t) => { const p = (t % 3) / 3; document.getElementById('b').style.left = (-45 + p * 190) + '%'; };
+window.film = { duration: 3, frame(t) { draw(t); } };
+if (!window.filmHost) { let t0 = 0; const tick = (n) => { if (!t0) t0 = n; draw(((n - t0) / 1000) % 3); requestAnimationFrame(tick); }; draw(1.45); requestAnimationFrame(tick); }
+</script></body></html>

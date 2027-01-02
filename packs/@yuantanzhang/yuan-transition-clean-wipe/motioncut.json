@@ -1,0 +1,73 @@
+{
+  "schema": "motioncut.v3",
+  "id": "yuan-transition-clean-wipe",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "极简横扫擦除",
+    "en": "Editorial Clean Wipe"
+  },
+  "summary": {
+    "zh-CN": "极简横扫擦除（YuanBot 官方内置 MotionCut v3.0 素材）",
+    "en": "Crisp matte curtain sweep with razor-sharp edge for clean scene changes."
+  },
+  "genres": [
+    "wipe",
+    "slide"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "open-transitions"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/transition.html",
+  "tokens": null,
+  "durationSec": 0.8,
+  "capabilities": {
+    "themeable": false,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "placement": {
+    "role": "transition",
+    "snap": "cut",
+    "cutPoint": 0.5,
+    "loop": false,
+    "defaultBlend": "normal",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.jpg"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

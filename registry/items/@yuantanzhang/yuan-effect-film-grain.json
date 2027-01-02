@@ -1,0 +1,118 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-film-grain@1.0.0.motioncut",
+  "durationSec": 4,
+  "entry": "src/effect.html",
+  "files": [
+    {
+      "bytes": 1419,
+      "path": "motioncut.json",
+      "sha256": "aba1ed6e937870b7b5b7138146c189473cd98ed5501dbbbce9d163cc7c40f5e7"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 50254,
+      "path": "previews/poster.jpg",
+      "sha256": "864e020a0a36336d55946bd79473c31f9b4ecc65056334162c11d45b17fd9c26"
+    },
+    {
+      "bytes": 21209,
+      "path": "previews/preview.mp4",
+      "sha256": "2c078fc4b7687e70a818eb2922524087896d682a8f48fcf84e1ed76d2497cead"
+    },
+    {
+      "bytes": 50254,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "864e020a0a36336d55946bd79473c31f9b4ecc65056334162c11d45b17fd9c26"
+    },
+    {
+      "bytes": 901,
+      "path": "src/effect.html",
+      "sha256": "29101fc25a307f1f555923205b26ef461a647c3e7faa455428d4e5474fc0a5db"
+    }
+  ],
+  "genres": [
+    "film",
+    "retro",
+    "vintage"
+  ],
+  "integrity": {
+    "archiveBytes": 123171,
+    "archiveSha256": "48a08ad1757531b8ee1fe3762e9149ef13819de11c8ac3bf8c6032eeaf5902c4",
+    "checksumsSha256": "ddfccc557db399cb471b725eded3565064d449e5989c68046c19c7b4ecda17f7"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-effect-film-grain@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": true,
+    "role": "overlay",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-film-grain",
+  "qualifiedId": "@yuantanzhang/yuan-effect-film-grain",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-effect-film-grain",
+  "sourceDir": "packs/@yuantanzhang/yuan-effect-film-grain",
+  "summary": {
+    "en": "Subtle organic 35mm film grain overlay adding tactile cinema texture without muddying details.",
+    "zh-CN": "电影细颗粒（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Cinema Film Grain",
+    "zh-CN": "电影细颗粒"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

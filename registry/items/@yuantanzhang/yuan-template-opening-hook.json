@@ -1,0 +1,119 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-opening-hook@1.0.0.motioncut",
+  "durationSec": 3.6,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1474,
+      "path": "motioncut.json",
+      "sha256": "3d2005ad86dae42e0e591b0bb8c6b851b5f85cbcb8678230d5e85cdec704998d"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 24971,
+      "path": "previews/poster.jpg",
+      "sha256": "7227e2c8cb0adc0016203fb1eea2bf2656cb58d14e3f35f86d012a866191d276"
+    },
+    {
+      "bytes": 12535,
+      "path": "previews/preview.mp4",
+      "sha256": "73bd6a9982eaef1a4c38cad606ee46220c3030765b78a60554f7350a565bb1d2"
+    },
+    {
+      "bytes": 24971,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "7227e2c8cb0adc0016203fb1eea2bf2656cb58d14e3f35f86d012a866191d276"
+    },
+    {
+      "bytes": 3909,
+      "path": "src/index.html",
+      "sha256": "93c53d3cb50e33af1c980736eea82d61d2dc1f0e3ebc6cac0c4860043f4dfc62"
+    }
+  ],
+  "genres": [
+    "opener",
+    "explainer",
+    "cinematic-look"
+  ],
+  "integrity": {
+    "archiveBytes": 61804,
+    "archiveSha256": "f66d6657aa9015763c740148a9929208e89c5b023086c86632af40dc46fc31fd",
+    "checksumsSha256": "16aa12d9f045a11f7789b651484b69c8601241df5f1ddc80447950cba35087f5"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-template-opening-hook@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "graphic",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-opening-hook",
+  "qualifiedId": "@yuantanzhang/yuan-template-opening-hook",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9"
+    ],
+    "mode": "fixed",
+    "nativeSize": {
+      "height": 1080,
+      "width": 1920
+    },
+    "safeAreaAware": false,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-template-opening-hook",
+  "sourceDir": "packs/@yuantanzhang/yuan-template-opening-hook",
+  "summary": {
+    "en": "Warm editorial headline card with subtle accent rail and smooth entrance for the first 3 seconds.",
+    "zh-CN": "开场大字反差卡（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Opening Hook Card",
+    "zh-CN": "开场大字反差卡"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

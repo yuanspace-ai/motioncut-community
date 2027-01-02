@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #f4f2ec; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", sans-serif; }
+  #viewport { position: fixed; inset: 0; overflow: hidden; }
+  #canvas { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; margin-left: -960px; margin-top: -540px; transform-origin: center center; }
+  #canvas { color: #16181d; display: grid; place-items: center; }
+      .card { width: 1460px; background: #fff; border: 2px solid rgba(22,24,29,.08); border-radius: 36px; padding: 84px 96px; box-shadow: 0 32px 90px rgba(22,24,29,.08); }
+      .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 44px; }
+      .who { display: flex; align-items: center; gap: 22px; }
+      .av { width: 72px; height: 72px; border-radius: 999px; background: #16181d; color: #fff; font-size: 30px; font-weight: 700; display: grid; place-items: center; }
+      .who b { display: block; font-size: 32px; font-weight: 700; }
+      .who span { font-size: 24px; color: #6b7280; }
+      .likes { font-size: 26px; font-weight: 700; padding: 12px 26px; border-radius: 999px; background: #fef2f2; color: #dc2626; }
+      blockquote { font-size: 62px; font-weight: 750; line-height: 1.38; letter-spacing: -0.015em; }
+      blockquote mark { background: #dbeafe; color: #1d4ed8; padding: 2px 14px; border-radius: 12px; }
+      .foot { margin-top: 48px; padding-top: 28px; border-top: 1px solid rgba(22,24,29,.08); font-size: 26px; color: #6b7280; display: flex; justify-content: space-between; }
+</style></head>
+<body>
+<div id="viewport"><div id="canvas"><div class="card" id="card">
+        <div class="top">
+          <div class="who"><div class="av">评</div><div><b>评论区高赞追问</b><span>来自本期真实观众反馈</span></div></div>
+          <div class="likes">▲ 1.2w 赞同</div>
+        </div>
+        <blockquote>“参数吹得天花乱坠，普通人最关心的其实是：<mark>上手到底难不难、每月要花多少钱？</mark>”</blockquote>
+        <div class="foot"><span>直答观众核心质疑</span><span>REAL AUDIENCE SIGNAL</span></div>
+      </div></div></div>
+<script>
+(() => {
+  const cv = document.getElementById('canvas');
+  const fit = () => {
+    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    cv.style.transform = 'scale(' + s.toFixed(6) + ')';
+  };
+  fit();
+  window.addEventListener('resize', fit);
+})();
+const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+      window.film = {
+        duration: 3.6,
+        frame(t) {
+          const k = ease(t / 0.5);
+          document.getElementById('card').style.cssText = 'opacity:' + k + ';transform:scale(' + (0.94 + 0.06 * k) + ') translateY(' + ((1 - k) * 28) + 'px)';
+        }
+      };
+if (!window.filmHost) {
+  let t0 = 0;
+  const tick = (now) => {
+    if (!t0) t0 = now;
+    window.film.frame(((now - t0) / 1000) % 3.6);
+    requestAnimationFrame(tick);
+  };
+  window.film.frame(1.6);
+  requestAnimationFrame(tick);
+}
+</script></body></html>

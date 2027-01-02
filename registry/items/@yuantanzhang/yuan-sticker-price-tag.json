@@ -1,0 +1,107 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-sticker-price-tag@1.0.0.motioncut",
+  "durationSec": 3,
+  "entry": "src/sticker.html",
+  "files": [
+    {
+      "bytes": 1323,
+      "path": "motioncut.json",
+      "sha256": "16c8de5a5d4ecf780f6cd129b6eb35c1004780c4620a6cc0cdce118e16dadada"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 349,
+      "path": "src/sticker.html",
+      "sha256": "3dbc512739472be4600eef07fbd05fdf2659ec504dc2f8e15de1d667fbc252ff"
+    },
+    {
+      "bytes": 610,
+      "path": "src/sticker.svg",
+      "sha256": "62afab57fdf5303617953e48091c0e9354e4566c53645de96640668d708498cd"
+    }
+  ],
+  "genres": [
+    "money",
+    "card"
+  ],
+  "integrity": {
+    "archiveBytes": 2108,
+    "archiveSha256": "ea3162726ff4d69cb1aa2a623cd7dd0863e7183b2929dfc959bba97f56f9a699",
+    "checksumsSha256": "40fe405864f71c46d17ced090ee6a840906f4e8309c726f124527a00ab09664d"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-sticker-price-tag@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "sticker",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-sticker-price-tag",
+  "qualifiedId": "@yuantanzhang/yuan-sticker-price-tag",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-sticker-price-tag",
+  "sourceDir": "packs/@yuantanzhang/yuan-sticker-price-tag",
+  "summary": {
+    "en": "Minimal charcoal tag icon for price breakdowns and value comparisons.",
+    "zh-CN": "成本算账标签（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Value Tag",
+    "zh-CN": "成本算账标签"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

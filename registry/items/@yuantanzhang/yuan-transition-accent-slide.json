@@ -1,0 +1,119 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-transition-accent-slide@1.0.0.motioncut",
+  "durationSec": 0.75,
+  "entry": "src/transition.html",
+  "files": [
+    {
+      "bytes": 1450,
+      "path": "motioncut.json",
+      "sha256": "2d55d48252bc1eeed5f2080dea839a4a43ac703df387aeaf0c78f54b133cece7"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 9125,
+      "path": "previews/poster.jpg",
+      "sha256": "91ef29e17f4e948775e763de0cad50b43655e567f0e207ce81a25d9b9f9ae9b9"
+    },
+    {
+      "bytes": 6782,
+      "path": "previews/preview.mp4",
+      "sha256": "091088d22e22997b75e217aa9a2faf7b3dcaf3b30836708acef91c592e6aadba"
+    },
+    {
+      "bytes": 9125,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "91ef29e17f4e948775e763de0cad50b43655e567f0e207ce81a25d9b9f9ae9b9"
+    },
+    {
+      "bytes": 1043,
+      "path": "src/transition.html",
+      "sha256": "5198d7057165a92bb9759f64d67266a609ba7496d2ce9d3a3173845c555505ad"
+    }
+  ],
+  "genres": [
+    "slide",
+    "swipe",
+    "quick"
+  ],
+  "integrity": {
+    "archiveBytes": 20454,
+    "archiveSha256": "03e7ae7d524db515cd4188fdfcefe7dbaebe76c94f1fba1c7c1bd4db6925b3da",
+    "checksumsSha256": "ab955dd6891b2ea1f1441ce0a1d3fde762d4972048c90009d2e1ba4388007afe"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-transition-accent-slide@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "cutPoint": 0.5,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "transition",
+    "snap": "cut"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-transition-accent-slide",
+  "qualifiedId": "@yuantanzhang/yuan-transition-accent-slide",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-transition-accent-slide",
+  "sourceDir": "packs/@yuantanzhang/yuan-transition-accent-slide",
+  "summary": {
+    "en": "Energetic two-layer neutral + cobalt panel sweep for brisk pacing transitions.",
+    "zh-CN": "双层色块推拉（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Layered Slide Push",
+    "zh-CN": "双层色块推拉"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

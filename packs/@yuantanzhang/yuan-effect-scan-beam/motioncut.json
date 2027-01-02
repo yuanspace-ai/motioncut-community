@@ -1,0 +1,73 @@
+{
+  "schema": "motioncut.v3",
+  "id": "yuan-effect-scan-beam",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "高级扫光聚焦",
+    "en": "Light Sweep Highlight"
+  },
+  "summary": {
+    "zh-CN": "高级扫光聚焦（YuanBot 官方内置 MotionCut v3.0 素材）",
+    "en": "Clean diagonal glass light sweep gliding smoothly across slides, product shots, or UI demos."
+  },
+  "genres": [
+    "light",
+    "hud",
+    "light-leak"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "open-effects"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/effect.html",
+  "tokens": null,
+  "durationSec": 3,
+  "capabilities": {
+    "themeable": false,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "adaptive",
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "placement": {
+    "role": "overlay",
+    "snap": "free",
+    "loop": true,
+    "defaultBlend": "normal",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.jpg"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

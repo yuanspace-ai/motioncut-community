@@ -1,0 +1,118 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-dust-bokeh@1.0.0.motioncut",
+  "durationSec": 4,
+  "entry": "src/effect.html",
+  "files": [
+    {
+      "bytes": 1414,
+      "path": "motioncut.json",
+      "sha256": "26a288da32afca84863e40415064151d3054f744838fddbecf9467722975b413"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 19494,
+      "path": "previews/poster.jpg",
+      "sha256": "af735b1ccc98492ab3ae0a8a2b622ecfbb69f76771c3ed8efe676caff12c9688"
+    },
+    {
+      "bytes": 8067,
+      "path": "previews/preview.mp4",
+      "sha256": "d6311ff47ff4db5cd9ff7c8227346dd33f77cb844378e49e937f2fd5d847600a"
+    },
+    {
+      "bytes": 19494,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "af735b1ccc98492ab3ae0a8a2b622ecfbb69f76771c3ed8efe676caff12c9688"
+    },
+    {
+      "bytes": 1210,
+      "path": "src/effect.html",
+      "sha256": "3f87357c2ae2bb760931710f7773b108a8ae8128340e94642589ea45725770b9"
+    }
+  ],
+  "genres": [
+    "particles",
+    "dust",
+    "light"
+  ],
+  "integrity": {
+    "archiveBytes": 45920,
+    "archiveSha256": "3eabca85a3be87fdb8d09b4a751c047acbbf6eb6bc08811b1e0e5148c7b07877",
+    "checksumsSha256": "f88e3226e48340c2fbfb55af746decbeac41cc8e90d0b21e75e135fa649c16bd"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-effect-dust-bokeh@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": true,
+    "role": "overlay",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-dust-bokeh",
+  "qualifiedId": "@yuantanzhang/yuan-effect-dust-bokeh",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-effect-dust-bokeh",
+  "sourceDir": "packs/@yuantanzhang/yuan-effect-dust-bokeh",
+  "summary": {
+    "en": "Gentle warm out-of-focus ambient bokeh particles floating across studio footage.",
+    "zh-CN": "微尘柔光浮粒（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Warm Floating Dust",
+    "zh-CN": "微尘柔光浮粒"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

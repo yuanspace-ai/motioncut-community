@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}
+#p{position:fixed;inset:0;background:#14161b;transform:translateX(-100%)}
+</style></head><body><div id="p"></div><script>
+const ease = x => x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3)/2;
+const draw = (t) => {
+  const p = Math.max(0, Math.min(1, t / 0.8));
+  const x = p < 0.5 ? -100 + ease(p * 2) * 100 : ease((p - 0.5) * 2) * 100;
+  document.getElementById('p').style.transform = 'translateX(' + x.toFixed(2) + '%)';
+};
+window.film = { duration: 0.8, frame(t) { draw(t); } };
+if (!window.filmHost) { let t0 = 0; const tick = (n) => { if (!t0) t0 = n; draw(((n - t0) / 1000) % 0.8); requestAnimationFrame(tick); }; draw(0.32); requestAnimationFrame(tick); }
+</script></body></html>

@@ -1,0 +1,1476 @@
+{
+  "schema": "motioncut.showcase-vip.v1",
+  "generatedAt": "2027-01-02T12:55:53.019Z",
+  "policy": {
+    "creator_yuantanzhang": {
+      "requiredTier": "vip_68",
+      "allowedPlans": [
+        "monthly_68",
+        "site_vip",
+        "vip_398",
+        "vip_498"
+      ]
+    },
+    "official_yuanbot": {
+      "requiredTier": "vip_398",
+      "allowedPlans": [
+        "vip_398",
+        "vip_498"
+      ]
+    },
+    "open_community": {
+      "requiredTier": "free",
+      "allowedPlans": [
+        "free"
+      ]
+    }
+  },
+  "counts": {
+    "totalVip": 38,
+    "creatorVip68Or398": 21,
+    "officialVip398Only": 17
+  },
+  "items": [
+    {
+      "id": "@yuantanzhang/ep04-ai-control-ai",
+      "slug": "ep04-ai-control-ai",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第04期《让 AI 控制 AI》整片复刻包",
+        "en": "Ep.04 \"Let AI Control AI\" Full Episode Pack"
+      },
+      "summary": {
+        "zh-CN": "25万+播放爆款同款完整工程骨架：暖白纸桌与黑曜石双底切换、46 页高密度动画分镜与节奏卡点，替换口播与录屏槽位即可 1:1 复刻。",
+        "en": "Full reproducible timeline from Ep.04 (250k+ views): dual light/dark dot-matrix canvas, kinetic 3D cards, and clean replaceable slots."
+      },
+      "genres": [
+        "explainer",
+        "tech",
+        "tutorial"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 19,
+        "trackCount": 9,
+        "slotCount": 11,
+        "scrubbedPrivateAssets": 96
+      },
+      "poster": "showcase/posters/ep04-ai-control-ai.jpg",
+      "archiveBytes": 200144,
+      "archiveSha256": "de87eca51117ef4b82d733d1d2f2185a7f069e7d454d0793dbf486c73dd0ab80",
+      "downloadEndpoint": "/v1/motioncut/packs/ep04-ai-control-ai/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep05-antigravity-tutorial-1",
+      "slug": "ep05-antigravity-tutorial-1",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第05期《谷歌反重力保姆级教学（上）》整片复刻包",
+        "en": "Ep.05 \"Antigravity Hands-On Tutorial Part 1\" Episode Pack"
+      },
+      "summary": {
+        "zh-CN": "25万+播放保姆级实操教学工程骨架：含 4K 录屏激光聚焦槽位、步骤卡与双背景呼吸节奏，一键复刻同款 AI 工具教程。",
+        "en": "Full hands-on AI tutorial structure with 4K screencast spotlight slots, zero-spoiler step cards, and dual-tone dot-matrix backdrop."
+      },
+      "genres": [
+        "tutorial",
+        "tech",
+        "explainer"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 15,
+        "trackCount": 10,
+        "slotCount": 14,
+        "scrubbedPrivateAssets": 103
+      },
+      "poster": "showcase/posters/ep05-antigravity-tutorial-1.jpg",
+      "archiveBytes": 284176,
+      "archiveSha256": "9b00c29969eb9c7d7df194aa280e751459b862f0c072c916b03f5775fc8a9025",
+      "downloadEndpoint": "/v1/motioncut/packs/ep05-antigravity-tutorial-1/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep06-antigravity-tutorial-2",
+      "slug": "ep06-antigravity-tutorial-2",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第06期《谷歌反重力终极答疑与16项Pro权益》整片复刻包",
+        "en": "Ep.06 \"Antigravity Pro Deep Dive & Q&A\" Episode Pack"
+      },
+      "summary": {
+        "zh-CN": "第 6 期终极答疑与 16 项权益拆解完整工程骨架：Bento 卡片矩阵、对比曲线、录屏聚焦槽与零剧透讲解结构。",
+        "en": "Full Ep.06 tutorial Q&A and feature-matrix breakdown with Bento cards, smooth curves, and clean screencast slots."
+      },
+      "genres": [
+        "tutorial",
+        "tech",
+        "review"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 14,
+        "trackCount": 10,
+        "slotCount": 22,
+        "scrubbedPrivateAssets": 115
+      },
+      "poster": "showcase/posters/ep06-antigravity-tutorial-2.jpg",
+      "archiveBytes": 268395,
+      "archiveSha256": "46e50bcece7a05d62a8f6892468de2fcd4c5c1086c41a485afc275538a78618a",
+      "downloadEndpoint": "/v1/motioncut/packs/ep06-antigravity-tutorial-2/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep07-welcome-singularity",
+      "slug": "ep07-welcome-singularity",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第07期《欢迎来到奇点》深度解说复刻包",
+        "en": "Ep.07 \"Welcome to the Singularity\" Deep Explainer Pack"
+      },
+      "summary": {
+        "zh-CN": "科技商业深度解说标杆工程：黑白双态动态点阵底、宏观趋势卡片与叙事推进结构，替换真人出镜与旁白槽位即可复刻。",
+        "en": "Flagship deep-tech storytelling structure with dual-mode dynamic dot-matrix canvas, thesis cards, and replaceable presenter slots."
+      },
+      "genres": [
+        "explainer",
+        "finance",
+        "tech"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 12,
+        "trackCount": 9,
+        "slotCount": 18,
+        "scrubbedPrivateAssets": 111
+      },
+      "poster": "showcase/posters/ep07-welcome-singularity.jpg",
+      "archiveBytes": 327421,
+      "archiveSha256": "618eaa04bc6fc2f49b40c9dedc841026b73743f87f8c4356961498b346a5cb5f",
+      "downloadEndpoint": "/v1/motioncut/packs/ep07-welcome-singularity/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep08-buffett-trillion-farewell",
+      "slug": "ep08-buffett-trillion-farewell",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "专题《巴菲特：一万亿的告别》黑曜石人物复刻包",
+        "en": "Special \"Buffett: Trillion-Dollar Farewell\" Obsidian Pack"
+      },
+      "summary": {
+        "zh-CN": "纯黑曜石动态点阵底商业人物专题工程：含 22 页财经数据卡、时间轴与金句排版，适合商业传记与财经深度拆解。",
+        "en": "Obsidian dark dot-matrix documentary template with 22 financial data cards, timeline graphs, and editorial typography."
+      },
+      "genres": [
+        "finance",
+        "explainer",
+        "documentary"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 13,
+        "trackCount": 8,
+        "slotCount": 12,
+        "scrubbedPrivateAssets": 51
+      },
+      "poster": "showcase/posters/ep08-buffett-trillion-farewell.jpg",
+      "archiveBytes": 222597,
+      "archiveSha256": "eb8d0c57df7312f0852b6eeb839ac4be81a08800bd6a03d8698c434ca2d236a0",
+      "downloadEndpoint": "/v1/motioncut/packs/ep08-buffett-trillion-farewell/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep11-astra-flight-code",
+      "slug": "ep11-astra-flight-code",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第11期《云鲸 · 纯代码飞行实测》极简科技复刻包",
+        "en": "Ep.11 \"Pure-Code Flight Benchmark\" Minimal Tech Pack"
+      },
+      "summary": {
+        "zh-CN": "第 11 期纯代码科技演示工程骨架：极简指标浮层与高对比度科技展示分镜，适合硬核产品测评与实测短片。",
+        "en": "Clean technical demo template from Ep.11 designed for hardware/AI benchmark showcases and product launches."
+      },
+      "genres": [
+        "tech",
+        "review",
+        "promo"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 5,
+        "trackCount": 5,
+        "slotCount": 2,
+        "scrubbedPrivateAssets": 4
+      },
+      "poster": "showcase/posters/ep11-astra-flight-code.jpg",
+      "archiveBytes": 370776,
+      "archiveSha256": "c5ac2e222c8753ca0a7828be26a78811ec4d5b3ca7e964abb96b4d22867faf03",
+      "downloadEndpoint": "/v1/motioncut/packs/ep11-astra-flight-code/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep12-astra-google-neon",
+      "slug": "ep12-astra-google-neon",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第12期《大模型深度实测 · 谷歌版》61页旗舰复刻包",
+        "en": "Ep.12 \"Flagship Model Benchmark (Edition A)\" 61-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "61 页高密度代码动效全片工程：双底切换、对比榜单、技术拆解卡与丝滑转场，代表元探长深度测评最高密度剪辑骨架。",
+        "en": "61-scene high-density technical review template featuring benchmark tables, split comparisons, and kinetic callouts."
+      },
+      "genres": [
+        "tech",
+        "review",
+        "explainer"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 69,
+        "trackCount": 18,
+        "slotCount": 40,
+        "scrubbedPrivateAssets": 216
+      },
+      "poster": "showcase/posters/ep12-astra-google-neon.jpg",
+      "archiveBytes": 477702,
+      "archiveSha256": "c6004427cfe0ea22effa1c64d29a7fc3db958892b42609b20c1412dde6a4de7e",
+      "downloadEndpoint": "/v1/motioncut/packs/ep12-astra-google-neon/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep12-astra-chatgpt-cut",
+      "slug": "ep12-astra-chatgpt-cut",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第12期《大模型深度实测 · 逐句精剪版》63页旗舰复刻包",
+        "en": "Ep.12 \"Sentence-Synced Deep Review (Edition B)\" 63-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "63 页逐句语义编排完整工程：涵盖逐句快切卡片、架构图示与实测画面槽位，全链路复刻高完播科技长口播。",
+        "en": "63-scene sentence-synchronized tech explainer package with architectural diagrams and replaceable demo slots."
+      },
+      "genres": [
+        "tech",
+        "review",
+        "explainer"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 76,
+        "trackCount": 12,
+        "slotCount": 31,
+        "scrubbedPrivateAssets": 41
+      },
+      "poster": "showcase/posters/ep12-astra-chatgpt-cut.jpg",
+      "archiveBytes": 270986,
+      "archiveSha256": "587e319e280978fbb4172c164aa37fc881773c22ae7453fcdf580cf0383832a2",
+      "downloadEndpoint": "/v1/motioncut/packs/ep12-astra-chatgpt-cut/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep13-creator-ai-workbench",
+      "slug": "ep13-creator-ai-workbench",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第13期《自媒体 AI 工作台保姆级分享》整片复刻包",
+        "en": "Ep.13 \"Creator AI Workbench Guide\" Episode Pack"
+      },
+      "summary": {
+        "zh-CN": "第 13 期完整工作流分享工程：含爆款数据佐证卡、选题雷达浮层、评论区高亮与画中画镜头环，替换录屏与口播即刻复刻。",
+        "en": "Creator workflow walkthrough template with proof cards, topic radar overlays, comment callouts, and camera ring frame."
+      },
+      "genres": [
+        "tutorial",
+        "vlog",
+        "tech"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 5,
+        "trackCount": 9,
+        "slotCount": 11,
+        "scrubbedPrivateAssets": 22
+      },
+      "poster": "showcase/posters/ep13-creator-ai-workbench.jpg",
+      "archiveBytes": 188689,
+      "archiveSha256": "f34fff1ed7fae9411051346bcc13fb6a48ccbd4d3fbb6a8b7feda644079dd626",
+      "downloadEndpoint": "/v1/motioncut/packs/ep13-creator-ai-workbench/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep14-us-apple-id-tutorial",
+      "slug": "ep14-us-apple-id-tutorial",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第14期《一分钟实操注册教学》快节奏步骤复刻包",
+        "en": "Ep.14 \"1-Minute Step-by-Step Guide\" Fast Tutorial Pack"
+      },
+      "summary": {
+        "zh-CN": "第 14 期高频实操教学骨架（已全量脱敏账号界面与个人录屏）：含规则清单、双阶段网页演示槽与 SP=27 双背景点阵底。",
+        "en": "Fast-paced step-by-step tutorial template (all personal account screens scrubbed to clean slots) with dual dot-matrix canvas."
+      },
+      "genres": [
+        "tutorial",
+        "tech"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 8,
+        "trackCount": 10,
+        "slotCount": 16,
+        "scrubbedPrivateAssets": 38
+      },
+      "poster": "showcase/posters/ep14-us-apple-id-tutorial.jpg",
+      "archiveBytes": 194438,
+      "archiveSha256": "0df0d35f10201d1d65a917fe4d3e34e00320016ece6b0f168435864c9e6705fd",
+      "downloadEndpoint": "/v1/motioncut/packs/ep14-us-apple-id-tutorial/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep15-google-account-tutorial",
+      "slug": "ep15-google-account-tutorial",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第15期《一分钟工具上手教程》10页实操复刻包",
+        "en": "Ep.15 \"1-Minute Onboarding Tutorial\" 10-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "第 15 期极速保姆级教程骨架（已全量脱敏个人注册录屏）：含开场痛点、准备清单、原因拆解与全流程步骤演示槽位。",
+        "en": "10-scene onboarding tutorial template with prep checklists, rationale cards, and sanitized screencast slots."
+      },
+      "genres": [
+        "tutorial",
+        "tech"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 10,
+        "trackCount": 10,
+        "slotCount": 19,
+        "scrubbedPrivateAssets": 57
+      },
+      "poster": "showcase/posters/ep15-google-account-tutorial.jpg",
+      "archiveBytes": 200927,
+      "archiveSha256": "391e0e87ce65619285e4b302c15acd2b03eb2dd6af3b4f66a154d8a3aac3d562",
+      "downloadEndpoint": "/v1/motioncut/packs/ep15-google-account-tutorial/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/ep16-2026-annual-podcast",
+      "slug": "ep16-2026-annual-podcast",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "第16期《2026 年度复盘 · 沉浸式个人长播客》25页复刻包",
+        "en": "Ep.16 \"Immersive Annual Podcast & Review\" 25-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "固化自第 16 期 16 分钟个人深度播客（已彻底剥离全部个人微信/生活图并转为实证占位槽）：全屏沉浸面对面＋克制右浮卡＋电影感收官。",
+        "en": "25-scene immersive personal podcast structure (all personal photos scrubbed to evidence slots) with restrained side cards and cinematic finale."
+      },
+      "genres": [
+        "vlog",
+        "podcast",
+        "documentary"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 25,
+        "trackCount": 11,
+        "slotCount": 18,
+        "scrubbedPrivateAssets": 92
+      },
+      "poster": "showcase/posters/ep16-2026-annual-podcast.jpg",
+      "archiveBytes": 236994,
+      "archiveSha256": "a42cdc7c22a75560a191dd92f8ae0ab87fef181bf4834de927bcb97a82240525",
+      "downloadEndpoint": "/v1/motioncut/packs/ep16-2026-annual-podcast/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/yuanbot-commercial-promo",
+      "slug": "yuanbot-commercial-promo",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-templates",
+      "title": {
+        "zh-CN": "《YuanBot 官网商业广告片》22页高能宣传片复刻包",
+        "en": "YuanBot Official Commercial Promo 22-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "产品发布会与软件商业宣传片标杆工程：22 页快节奏功能演示卡片、数据指标冲击与丝滑切镜，适合 SaaS/App 官网首屏宣传片。",
+        "en": "22-scene SaaS/app launch commercial template with high-impact metric cards, product feature showcases, and snappy pacing."
+      },
+      "genres": [
+        "promo",
+        "tech",
+        "ecommerce"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 7,
+        "trackCount": 6,
+        "slotCount": 10,
+        "scrubbedPrivateAssets": 15
+      },
+      "poster": "showcase/posters/yuanbot-commercial-promo.jpg",
+      "archiveBytes": 135915,
+      "archiveSha256": "f541a0acbbe71247d4c84a962df4cc11280478575711f4e8a01f95904aaa8939",
+      "downloadEndpoint": "/v1/motioncut/packs/yuanbot-commercial-promo/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/ai-native-deep-observation",
+      "slug": "ai-native-deep-observation",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-episodes",
+      "title": {
+        "zh-CN": "《从用上 AI，到生而 AI》深度思想观察复刻包",
+        "en": "\"From Using AI to AI-Native\" Editorial Essay Pack"
+      },
+      "summary": {
+        "zh-CN": "13 页硅谷一线深度观察与年度演讲式排版工程：核心拷问金句卡、对比框架与理性克制信息层，适合行业洞察与深度评论。",
+        "en": "13-scene editorial keynote template built around thesis litmus tests, strategic contrast cards, and calm information hierarchy."
+      },
+      "genres": [
+        "explainer",
+        "finance",
+        "documentary"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 13,
+        "trackCount": 5,
+        "slotCount": 10,
+        "scrubbedPrivateAssets": 28
+      },
+      "poster": "showcase/posters/ai-native-deep-observation.jpg",
+      "archiveBytes": 160487,
+      "archiveSha256": "43a82c818963b2a7f90abb59bae5b4cf35e751f93736d315cf7a9bbf1407a5e1",
+      "downloadEndpoint": "/v1/motioncut/packs/ai-native-deep-observation/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/cyber-ep01-sandbox-9x16",
+      "slug": "cyber-ep01-sandbox-9x16",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "cyber-vertical",
+      "title": {
+        "zh-CN": "赛博探长 9:16 竖屏标杆《AI 隔离沙箱》复刻包",
+        "en": "Cyber Sleuth 9:16 Vertical \"AI Sandbox\" Template Pack"
+      },
+      "summary": {
+        "zh-CN": "9:16 竖屏硬核科技快节奏样板：黑白双态动态点阵底、手机端大字安全区排版与 11 页高留存分镜，抖音/小红书/Reels 一键复刻。",
+        "en": "9:16 vertical tech explainer benchmark with dual dot-matrix background, mobile safe-area typography, and 11 kinetic scenes."
+      },
+      "genres": [
+        "tech",
+        "explainer",
+        "promo"
+      ],
+      "aspect": "9:16",
+      "stats": {
+        "sceneCount": 11,
+        "trackCount": 8,
+        "slotCount": 13,
+        "scrubbedPrivateAssets": 49
+      },
+      "poster": "showcase/posters/cyber-ep01-sandbox-9x16.jpg",
+      "archiveBytes": 405510,
+      "archiveSha256": "b2e8c7640a35afca7794707f996ed283ca6fdf0827579d91d7e04a8017c17568",
+      "downloadEndpoint": "/v1/motioncut/packs/cyber-ep01-sandbox-9x16/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/cyber-ep02-skydive-9x16",
+      "slug": "cyber-ep02-skydive-9x16",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "cyber-vertical",
+      "title": {
+        "zh-CN": "赛博探长 9:16 竖屏《全屏动效快切流》76镜复刻包",
+        "en": "Cyber Sleuth 9:16 \"Kinetic Rapid-Cut\" 76-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "76 镜纯代码高能竖屏连剪工程（无真人全画布）：密集语义切镜、强动词字卡与高频节奏控制，适合 60–90 秒爆款 AI 资讯快报。",
+        "en": "76-scene faceless 9:16 vertical rapid-cut motion template engineered for high-retention short-form AI news."
+      },
+      "genres": [
+        "tech",
+        "promo",
+        "music-beat"
+      ],
+      "aspect": "9:16",
+      "stats": {
+        "sceneCount": 76,
+        "trackCount": 8,
+        "slotCount": 10,
+        "scrubbedPrivateAssets": 142
+      },
+      "poster": "showcase/posters/cyber-ep02-skydive-9x16.jpg",
+      "archiveBytes": 361354,
+      "archiveSha256": "0a5f1424b35e2987f4e06fa34c9db798731e902959c325e952ef6434a2f2f783",
+      "downloadEndpoint": "/v1/motioncut/packs/cyber-ep02-skydive-9x16/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/cyber-ep03-countdown-9x16",
+      "slug": "cyber-ep03-countdown-9x16",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "cyber-vertical",
+      "title": {
+        "zh-CN": "赛博探长 9:16 2K 竖屏《三年倒计时 · 跟上 AI》111镜复刻包",
+        "en": "Cyber Sleuth 9:16 \"3-Year Countdown\" 111-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "111 镜 2K 竖屏满血信息流工程：倒计时强钩子开场、逐句全画布动画演进与情绪拉升节奏，一键复刻爆款竖屏 AI 观点片。",
+        "en": "111-scene 2K vertical kinetic essay template with countdown hook, continuous semantic motion, and escalating rhythm."
+      },
+      "genres": [
+        "tech",
+        "explainer",
+        "promo"
+      ],
+      "aspect": "9:16",
+      "stats": {
+        "sceneCount": 111,
+        "trackCount": 8,
+        "slotCount": 41,
+        "scrubbedPrivateAssets": 1
+      },
+      "poster": "showcase/posters/cyber-ep03-countdown-9x16.jpg",
+      "archiveBytes": 343338,
+      "archiveSha256": "ba514e41172002e779c3dc37d08002c2016a3e139647051a5d74ca445b029f59",
+      "downloadEndpoint": "/v1/motioncut/packs/cyber-ep03-countdown-9x16/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/cyber-ep04-kinetic-9x16",
+      "slug": "cyber-ep04-kinetic-9x16",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "cyber-vertical",
+      "title": {
+        "zh-CN": "赛博探长 9:16 2K 竖屏《高密度203镜动效引擎》复刻包",
+        "en": "Cyber Sleuth 9:16 \"203-Shot Hyper-Kinetic\" Pack"
+      },
+      "summary": {
+        "zh-CN": "203 镜超高密度竖屏动效全套工程（已自动脱敏实拍段转为槽位）：极致信息密度与微秒级节拍切换，展示纯代码剪辑上限。",
+        "en": "203-shot hyper-kinetic 9:16 vertical motion system demonstrating extreme programmatic pacing and modular shot slots."
+      },
+      "genres": [
+        "tech",
+        "music-beat",
+        "promo"
+      ],
+      "aspect": "9:16",
+      "stats": {
+        "sceneCount": 203,
+        "trackCount": 9,
+        "slotCount": 50,
+        "scrubbedPrivateAssets": 8
+      },
+      "poster": "showcase/posters/cyber-ep04-kinetic-9x16.jpg",
+      "archiveBytes": 400040,
+      "archiveSha256": "7ca843698cfa9df771cb8378d9ecbcefc754f4ebd3b9473ed235143755c69985",
+      "downloadEndpoint": "/v1/motioncut/packs/cyber-ep04-kinetic-9x16/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/cyber-ep05-ai-daily-9x16",
+      "slug": "cyber-ep05-ai-daily-9x16",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "cyber-vertical",
+      "title": {
+        "zh-CN": "赛博探长 9:16 2K 竖屏《一天 AI 大事》63镜日更复刻包",
+        "en": "Cyber Sleuth 9:16 \"AI Daily Digest\" 63-Scene Pack"
+      },
+      "summary": {
+        "zh-CN": "63 镜 AI 日更资讯竖屏模板：刀锋破屏钩子、热点快讯卡与多事件串联节奏，适合科技/财经日更博主批量高效复用。",
+        "en": "63-scene daily AI news digest template with blade-hook opener and modular multi-story vertical news cards."
+      },
+      "genres": [
+        "tech",
+        "explainer",
+        "vlog"
+      ],
+      "aspect": "9:16",
+      "stats": {
+        "sceneCount": 63,
+        "trackCount": 9,
+        "slotCount": 33,
+        "scrubbedPrivateAssets": 3
+      },
+      "poster": "showcase/posters/cyber-ep05-ai-daily-9x16.jpg",
+      "archiveBytes": 338717,
+      "archiveSha256": "6ea371e3e9bd1fcd61940df6e92656ea72c52b06a700845de4d9230db5d30261",
+      "downloadEndpoint": "/v1/motioncut/packs/cyber-ep05-ai-daily-9x16/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/track-info-baseline-v1",
+      "slug": "track-info-baseline-v1",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-tracks",
+      "title": {
+        "zh-CN": "元探长赛道 A · 资讯深度剪辑底线母包 v1.0",
+        "en": "Track A: Deep Tech & Finance Explainer Baseline Master v1.0"
+      },
+      "summary": {
+        "zh-CN": "固化自 25万+ 爆款《让 AI 控制 AI》的资讯深度母包：内置暖白/纯黑/双态动态点阵底与全套 AE 级 3D 开场与正片动效模板。",
+        "en": "Master baseline toolkit for deep tech & business explainers: dual/light/dark dynamic dot-matrix canvases + reusable 3D motion scenes."
+      },
+      "genres": [
+        "explainer",
+        "finance",
+        "tech"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 6,
+        "trackCount": 3,
+        "slotCount": 2,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/track-info-baseline-v1.jpg",
+      "archiveBytes": 284019,
+      "archiveSha256": "eea771216abb3547099bd46b69ad4e4d77f254d3634d2c0f1a606ffe308685c2",
+      "downloadEndpoint": "/v1/motioncut/packs/track-info-baseline-v1/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/track-tutorial-4k-v2",
+      "slug": "track-tutorial-4k-v2",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-tracks",
+      "title": {
+        "zh-CN": "元探长赛道 B · 4K 实操录屏教学母包 v2.0",
+        "en": "Track B: 4K Screencast Tutorial Baseline Master v2.0"
+      },
+      "summary": {
+        "zh-CN": "综合固化第 5/6 期《谷歌反重力教学》双爆款的实操教学母包：含 4K 录屏动态激光聚焦框、步骤零剧透卡与对比拆解模板。",
+        "en": "Master 4K screencast tutorial toolkit featuring animated spotlight boxes, zero-spoiler step checklists, and Retina dual backdrops."
+      },
+      "genres": [
+        "tutorial",
+        "tech"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 18,
+        "trackCount": 3,
+        "slotCount": 2,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/track-tutorial-4k-v2.jpg",
+      "archiveBytes": 282555,
+      "archiveSha256": "3482191b781e8c0c4d2a7786cdffe6852770bc56c70edb5074c6a4b7ea5ceaa8",
+      "downloadEndpoint": "/v1/motioncut/packs/track-tutorial-4k-v2/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/track-immersive-podcast-v1",
+      "slug": "track-immersive-podcast-v1",
+      "version": "1.0.0",
+      "kind": "template",
+      "ownership": "creator_yuantanzhang",
+      "requiredTier": "vip_68",
+      "tierBadge": {
+        "zh-CN": "¥68 月卡 / ¥398 永久 VIP",
+        "en": "VIP Member (¥68/mo or ¥398)"
+      },
+      "collection": "yuantanzhang-tracks",
+      "title": {
+        "zh-CN": "元探长赛道 C · 沉浸式个人长播客母包 v1.0",
+        "en": "Track C: Immersive Personal Podcast Master v1.0"
+      },
+      "summary": {
+        "zh-CN": "固化自第 16 期《2026 年度复盘》的个人深度播客母包：内置克制右侧浮卡、高可读手机组件、章节过渡与电影感尾声模板。",
+        "en": "Master personal podcast & annual review toolkit with restrained right-floating cards, mobile-legible callouts, and cinematic outro."
+      },
+      "genres": [
+        "podcast",
+        "vlog",
+        "documentary"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 4,
+        "trackCount": 3,
+        "slotCount": 2,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/track-immersive-podcast-v1.jpg",
+      "archiveBytes": 331920,
+      "archiveSha256": "c9c60bad0baea7e98368f645b3cca95487d7f9268760b416386b7a6bf2418a89",
+      "downloadEndpoint": "/v1/motioncut/packs/track-immersive-podcast-v1/download",
+      "unlockUrl": "https://www.yuansleuth.com/community/"
+    },
+    {
+      "id": "@yuantanzhang/style-guofeng-ink",
+      "slug": "style-guofeng-ink",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "水墨丹青 · 新中式动画",
+        "en": "Ink Wash & Xuanzhi"
+      },
+      "summary": {
+        "zh-CN": "宣纸留白 + 泼墨粒子晕染 + 朱砂印章点睛",
+        "en": "Ink Wash & Xuanzhi 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-guofeng-ink.jpg",
+      "archiveBytes": 77838,
+      "archiveSha256": "bb69969ac3fd4f976a32357b9918ae4afe621668f0b2f04bf61c1435e4c3c659",
+      "downloadEndpoint": "/v1/motioncut/packs/style-guofeng-ink/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-dunhuang-mural",
+      "slug": "style-dunhuang-mural",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "敦煌重彩 · 壁画金箔风",
+        "en": "Dunhuang Mineral & Gold Foil"
+      },
+      "summary": {
+        "zh-CN": "石青石绿矿彩 + 描金勾线 + 飞天飘带流光",
+        "en": "Dunhuang Mineral & Gold Foil 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-dunhuang-mural.jpg",
+      "archiveBytes": 4526,
+      "archiveSha256": "327377a0e13b86306d4846fc7140e1ace3e2e6776b21c688e902cda9a0f9fec7",
+      "downloadEndpoint": "/v1/motioncut/packs/style-dunhuang-mural/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-guofeng-papercut",
+      "slug": "style-guofeng-papercut",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "国潮剪纸 · 立体皮影风",
+        "en": "Chinese Paper-Cut & Shadow Puppet"
+      },
+      "summary": {
+        "zh-CN": "多层镂空剪纸 + 暖灯透光剪影 + 关节摆动",
+        "en": "Chinese Paper-Cut & Shadow Puppet 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-guofeng-papercut.jpg",
+      "archiveBytes": 4460,
+      "archiveSha256": "bbff4db68d7bb0f7c25cf9a0052d8c3cade99e506dcc889da82fc19eb91a954d",
+      "downloadEndpoint": "/v1/motioncut/packs/style-guofeng-papercut/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-blindbox-3d",
+      "slug": "style-blindbox-3d",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "潮玩盲盒 · Blind Box 3D",
+        "en": "Collectible Vinyl 3D"
+      },
+      "summary": {
+        "zh-CN": "磨砂软胶材质 + Q版三头身 + 棚拍柔光弹跳",
+        "en": "Collectible Vinyl 3D 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-blindbox-3d.jpg",
+      "archiveBytes": 4576,
+      "archiveSha256": "69a94a87a4897ddb4e023ee1cdf701c96bd6b2968ea704a55140f893c7d6dbcc",
+      "downloadEndpoint": "/v1/motioncut/packs/style-blindbox-3d/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-cinematic-miniature-3d",
+      "slug": "style-cinematic-miniature-3d",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "电影微缩 · 暖光 3D 萌系",
+        "en": "Cinematic Stylized 3D"
+      },
+      "summary": {
+        "zh-CN": "温暖次表面散射 + 细腻毛发 + 电影浅景深",
+        "en": "Cinematic Stylized 3D 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-cinematic-miniature-3d.jpg",
+      "archiveBytes": 104315,
+      "archiveSha256": "849cf86fbab5a41e19800834ed264a38812ab43c9d311031b8ededb46f3ec8b9",
+      "downloadEndpoint": "/v1/motioncut/packs/style-cinematic-miniature-3d/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-isometric-glass-3d",
+      "slug": "style-isometric-glass-3d",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "等距微缩 · 磨砂玻璃 3D",
+        "en": "Isometric Frosted Glass 3D"
+      },
+      "summary": {
+        "zh-CN": "45° 等距视角 + 磨砂玻璃拟态 + 精密科技架构",
+        "en": "Isometric Frosted Glass 3D 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-isometric-glass-3d.jpg",
+      "archiveBytes": 4490,
+      "archiveSha256": "b4b62413c5e1d69cf27889b1f87978ca5461ec345f748e4c28c3c454701ba3b8",
+      "downloadEndpoint": "/v1/motioncut/packs/style-isometric-glass-3d/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-warm-porcelain-cards",
+      "slug": "style-warm-porcelain-cards",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "暖白瓷编辑部 · 深度口播卡片风",
+        "en": "Warm Porcelain Editorial Motion"
+      },
+      "summary": {
+        "zh-CN": "暖白瓷 #F7F5F0 + 60/30/10 克制配色 + 迪士尼弹簧",
+        "en": "Warm Porcelain Editorial Motion 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-warm-porcelain-cards.jpg",
+      "archiveBytes": 4571,
+      "archiveSha256": "ee260ab268d4f0a28eedd7c0302b6188804f83ed9cfcef13f1d3c959c35d9307",
+      "downloadEndpoint": "/v1/motioncut/packs/style-warm-porcelain-cards/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-stage-matte-dark",
+      "slug": "style-stage-matte-dark",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "哑光黑幕 · 发布会动效风",
+        "en": "Stage Matte Dark Kinetic"
+      },
+      "summary": {
+        "zh-CN": "沉静哑光黑 + 超大字效反差 + 精密遮罩显影",
+        "en": "Stage Matte Dark Kinetic 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-stage-matte-dark.jpg",
+      "archiveBytes": 4554,
+      "archiveSha256": "0786d4b5c075f224f72269ba1ac8103da8e81bc428184b9cacee8f2e4e96ad38",
+      "downloadEndpoint": "/v1/motioncut/packs/style-stage-matte-dark/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-flat-grain-science",
+      "slug": "style-flat-grain-science",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "扁平几何矢量 · 颗粒科普风",
+        "en": "Conceptual Flat Vector Science"
+      },
+      "summary": {
+        "zh-CN": "圆润几何矢量 + 细腻颗粒渐变 + 宏观到微观缩放",
+        "en": "Conceptual Flat Vector Science 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-flat-grain-science.jpg",
+      "archiveBytes": 4526,
+      "archiveSha256": "11e6f613cef95a02ea7dd553a7444c5757dda3e89c91fdcd84768eaaf00cedfa",
+      "downloadEndpoint": "/v1/motioncut/packs/style-flat-grain-science/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-archive-collage-doc",
+      "slug": "style-archive-collage-doc",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "档案剪报 · 拼贴纪录片风",
+        "en": "Archival Mixed-Media Collage"
+      },
+      "summary": {
+        "zh-CN": "2.5D 剪报拼贴 + 荧光笔划重点 + 地图时间轴",
+        "en": "Archival Mixed-Media Collage 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-archive-collage-doc.jpg",
+      "archiveBytes": 4484,
+      "archiveSha256": "7dc823f29b70dc6d4de8f865f19f6981f14423eaa6ddd4b8d8ac9743e7c4ec15",
+      "downloadEndpoint": "/v1/motioncut/packs/style-archive-collage-doc/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-claymation-stopmotion",
+      "slug": "style-claymation-stopmotion",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "定格粘土 · Claymation 捏塑风",
+        "en": "Handcrafted Claymation"
+      },
+      "summary": {
+        "zh-CN": "真实指纹捏塑肌理 + 12fps 定格抽帧 + 微距暖光",
+        "en": "Handcrafted Claymation 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-claymation-stopmotion.jpg",
+      "archiveBytes": 171342,
+      "archiveSha256": "784d01affe7464a801145a184fef6c09f11d943cd4938bb825985a047efaa398",
+      "downloadEndpoint": "/v1/motioncut/packs/style-claymation-stopmotion/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-papercraft-diorama",
+      "slug": "style-papercraft-diorama",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "立体纸雕 · Papercraft 层次书风",
+        "en": "Layered Papercraft Diorama"
+      },
+      "summary": {
+        "zh-CN": "多层彩色卡纸叠影 + 纸纤维微距 + 折纸翻页",
+        "en": "Layered Papercraft Diorama 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-papercraft-diorama.jpg",
+      "archiveBytes": 4470,
+      "archiveSha256": "314dc59aabba17b2ee91e3a6b2386af1ce983d48749e88c5140414294f94a5e6",
+      "downloadEndpoint": "/v1/motioncut/packs/style-papercraft-diorama/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-whiteboard-sketch",
+      "slug": "style-whiteboard-sketch",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "手绘白板 · 极简线条科普风",
+        "en": "Whiteboard Line Sketch"
+      },
+      "summary": {
+        "zh-CN": "纯白画板 + 马克笔实时勾勒 + 单点荧光强调",
+        "en": "Whiteboard Line Sketch 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-whiteboard-sketch.jpg",
+      "archiveBytes": 4488,
+      "archiveSha256": "a9589bf03e46748eb718f7bcd5e863e17a80490f564d57698a0e7c710f983a91",
+      "downloadEndpoint": "/v1/motioncut/packs/style-whiteboard-sketch/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-watercolor-storybook",
+      "slug": "style-watercolor-storybook",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "治愈水彩 · 手绘绘本动漫风",
+        "en": "Pastoral Watercolor Anime"
+      },
+      "summary": {
+        "zh-CN": "温润水彩晕染 + 夏日云海光影 + 纸纹手绘笔触",
+        "en": "Pastoral Watercolor Anime 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-watercolor-storybook.jpg",
+      "archiveBytes": 170145,
+      "archiveSha256": "3705ba202cf5fa8a4b66562dc71a45eaace545fcadf00829daf63902ef03fdde",
+      "downloadEndpoint": "/v1/motioncut/packs/style-watercolor-storybook/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-kids-pastel-crayon",
+      "slug": "style-kids-pastel-crayon",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "粉彩蜡笔 · 幼教启蒙动画风",
+        "en": "Pastel Crayon Kids Animation"
+      },
+      "summary": {
+        "zh-CN": "护眼暖粉彩 + 粗蜡笔童趣轮廓 + 慢速弹性节奏",
+        "en": "Pastel Crayon Kids Animation 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-kids-pastel-crayon.jpg",
+      "archiveBytes": 4534,
+      "archiveSha256": "4422ef52a4e61a21ea957928381eba160e78b0207e5f584977ffe1135eb2b08f",
+      "downloadEndpoint": "/v1/motioncut/packs/style-kids-pastel-crayon/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    },
+    {
+      "id": "@yuantanzhang/style-cyber-neon-pop",
+      "slug": "style-cyber-neon-pop",
+      "version": "1.0.0",
+      "kind": "style",
+      "ownership": "official_yuanbot",
+      "requiredTier": "vip_398",
+      "tierBadge": {
+        "zh-CN": "¥398 永久 VIP 专享",
+        "en": "Lifetime VIP ($59 / ¥398)"
+      },
+      "collection": "official-styles",
+      "title": {
+        "zh-CN": "赛博霓虹 · 美漫波普故障风",
+        "en": "Neon Cyber & Comic Pop"
+      },
+      "summary": {
+        "zh-CN": "深夜冷蓝底 + 霓虹洋红青光 + 半调网点强卡点",
+        "en": "Neon Cyber & Comic Pop 24-token MotionCut style theme."
+      },
+      "genres": [
+        "explainer",
+        "promo",
+        "vlog"
+      ],
+      "aspect": "16:9",
+      "stats": {
+        "sceneCount": 1,
+        "trackCount": 0,
+        "slotCount": 0,
+        "scrubbedPrivateAssets": 0
+      },
+      "poster": "showcase/posters/style-cyber-neon-pop.jpg",
+      "archiveBytes": 93272,
+      "archiveSha256": "b9c90fd498ae8e379f46bf6b1614d99b796728ab3ad5d44ec3bce869ad63db05",
+      "downloadEndpoint": "/v1/motioncut/packs/style-cyber-neon-pop/download",
+      "unlockUrl": "https://yuan.space/console/billing"
+    }
+  ]
+}

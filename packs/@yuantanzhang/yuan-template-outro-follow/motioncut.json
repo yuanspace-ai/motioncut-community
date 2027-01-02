@@ -1,0 +1,74 @@
+{
+  "schema": "motioncut.v3",
+  "id": "yuan-template-outro-follow",
+  "version": "1.0.0",
+  "kind": "card",
+  "title": {
+    "zh-CN": "片尾关注引导卡",
+    "en": "Outro Follow Card"
+  },
+  "summary": {
+    "zh-CN": "片尾关注引导卡（YuanBot 官方内置 MotionCut v3.0 素材）",
+    "en": "Minimal matte-dark closing slate with clean bookmark and follow callout."
+  },
+  "genres": [
+    "social",
+    "opener",
+    "announcement"
+  ],
+  "creator": {
+    "handle": "yuantanzhang",
+    "collection": "open-templates"
+  },
+  "license": "CC0-1.0",
+  "entry": "src/index.html",
+  "tokens": null,
+  "durationSec": 3.6,
+  "capabilities": {
+    "themeable": false,
+    "editableParams": false,
+    "anchorAware": false
+  },
+  "responsive": {
+    "mode": "fixed",
+    "nativeSize": {
+      "width": 1920,
+      "height": 1080
+    },
+    "aspects": [
+      "16:9"
+    ],
+    "safeAreaAware": false,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "placement": {
+    "role": "graphic",
+    "snap": "free",
+    "loop": false,
+    "defaultBlend": "normal",
+    "avoidCaptions": false
+  },
+  "params": [],
+  "anchors": [
+    {
+      "id": "enter",
+      "defaultAt": 0,
+      "lock": "start",
+      "drivers": [
+        "timeline"
+      ]
+    }
+  ],
+  "keyframes": {},
+  "tracks": null,
+  "previews": {
+    "poster": "previews/poster.jpg"
+  },
+  "checksums": "checksums.json",
+  "lineage": {
+    "derivedFrom": null
+  }
+}

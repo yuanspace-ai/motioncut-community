@@ -1,0 +1,119 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-template-comment-quote@1.0.0.motioncut",
+  "durationSec": 3.6,
+  "entry": "src/index.html",
+  "files": [
+    {
+      "bytes": 1455,
+      "path": "motioncut.json",
+      "sha256": "e74cebd3641c5d47c5a2aa9adb4afff0c91f82487c310a57f87f4856ed61059d"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 22372,
+      "path": "previews/poster.jpg",
+      "sha256": "addefb247b10ce41022f22645a5b4045f1bfc5bab0770963579d058f0427a596"
+    },
+    {
+      "bytes": 14564,
+      "path": "previews/preview.mp4",
+      "sha256": "6b9398bd91c534f91ec98a4a6586ba74622f69878ccf8f91a397629cc7b226ad"
+    },
+    {
+      "bytes": 22372,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "addefb247b10ce41022f22645a5b4045f1bfc5bab0770963579d058f0427a596"
+    },
+    {
+      "bytes": 3344,
+      "path": "src/index.html",
+      "sha256": "0d86626cee98fe8d1a8935c5a28b9d227c2c3d5be62f20f872f7ff4f05ec4fc5"
+    }
+  ],
+  "genres": [
+    "quote",
+    "review",
+    "social"
+  ],
+  "integrity": {
+    "archiveBytes": 55524,
+    "archiveSha256": "8756aea9bc3458423e8b64038efccd325654148314290a465cf26429151490d1",
+    "checksumsSha256": "220ffbc3aa03a1fcb8d8c010a3638c16b0f186efc014f9a7a146f36da449a1f6"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-template-comment-quote@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": false,
+    "role": "graphic",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-template-comment-quote",
+  "qualifiedId": "@yuantanzhang/yuan-template-comment-quote",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9"
+    ],
+    "mode": "fixed",
+    "nativeSize": {
+      "height": 1080,
+      "width": 1920
+    },
+    "safeAreaAware": false,
+    "surface": "canvas",
+    "themes": [
+      "light"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-template-comment-quote",
+  "sourceDir": "packs/@yuantanzhang/yuan-template-comment-quote",
+  "summary": {
+    "en": "Editorial audience quote card highlighting top-voted questions and community discussions.",
+    "zh-CN": "高赞热评引用卡（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Top Comment Quote",
+    "zh-CN": "高赞热评引用卡"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

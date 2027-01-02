@@ -1,0 +1,118 @@
+{
+  "anchors": [
+    {
+      "defaultAt": 0,
+      "drivers": [
+        "timeline"
+      ],
+      "id": "enter",
+      "lock": "start"
+    }
+  ],
+  "capabilities": {
+    "anchorAware": false,
+    "editableParams": false,
+    "themeable": false
+  },
+  "downloadUrl": "registry/dist/@yuantanzhang/yuan-effect-soft-vignette@1.0.0.motioncut",
+  "durationSec": 4,
+  "entry": "src/effect.html",
+  "files": [
+    {
+      "bytes": 1415,
+      "path": "motioncut.json",
+      "sha256": "0b257da33b6895eba66b0a7e564811deabd51d153f952e65012d950feaaa51d9"
+    },
+    {
+      "bytes": 49,
+      "path": "LICENSE",
+      "sha256": "d03753cff8bbb44fe83afe2fa18cd10680018f70d1890fee09e0760c5896d7e5"
+    },
+    {
+      "bytes": 18274,
+      "path": "previews/poster.jpg",
+      "sha256": "01cd830665c18d68507a0a6664a5188885d610d49c2b5c282b58fd9a48ce6472"
+    },
+    {
+      "bytes": 6666,
+      "path": "previews/preview.mp4",
+      "sha256": "48343a802bd7bedb4e508134fd1ab173bbc465ed69112185183d9e20e8769f47"
+    },
+    {
+      "bytes": 18274,
+      "path": "previews/scrub-sprite.jpg",
+      "sha256": "01cd830665c18d68507a0a6664a5188885d610d49c2b5c282b58fd9a48ce6472"
+    },
+    {
+      "bytes": 675,
+      "path": "src/effect.html",
+      "sha256": "589d97826210cb84adae1809c6309f020c7f733c661815ff50ddde440c9e7445"
+    }
+  ],
+  "genres": [
+    "light",
+    "moody",
+    "film"
+  ],
+  "integrity": {
+    "archiveBytes": 42981,
+    "archiveSha256": "1a8cc84746f3c322106e081d2cbb796fb364f05639c37109092253dad33dc7a6",
+    "checksumsSha256": "0567b5b139cc097fa889730c7710a922c5bf180bc6669b073d229ffb6ee03d19"
+  },
+  "kind": "card",
+  "license": "CC0-1.0",
+  "lineage": {
+    "derivedFrom": null
+  },
+  "minEngineVersion": null,
+  "owner": "yuantanzhang",
+  "params": [],
+  "permissions": {
+    "declaredCapabilities": [],
+    "deterministicClock": true,
+    "filesystem": "none",
+    "hasSkill": false,
+    "network": "none",
+    "sandbox": "isolated-iframe"
+  },
+  "pinnedRef": "@yuantanzhang/yuan-effect-soft-vignette@1.0.0",
+  "placement": {
+    "avoidCaptions": false,
+    "defaultBlend": "normal",
+    "loop": true,
+    "role": "overlay",
+    "snap": "free"
+  },
+  "playgroundUrl": "v3/index.html?pack=%40yuantanzhang%2Fyuan-effect-soft-vignette",
+  "qualifiedId": "@yuantanzhang/yuan-effect-soft-vignette",
+  "requires": [],
+  "responsive": {
+    "aspects": [
+      "16:9",
+      "9:16",
+      "3:4",
+      "1:1"
+    ],
+    "mode": "adaptive",
+    "safeAreaAware": false,
+    "surface": "overlay",
+    "themes": [
+      "transparent"
+    ]
+  },
+  "schema": "motioncut.registry-item.v1",
+  "slug": "yuan-effect-soft-vignette",
+  "sourceDir": "packs/@yuantanzhang/yuan-effect-soft-vignette",
+  "summary": {
+    "en": "Restrained radial vignette drawing eye focus smoothly toward the center subject.",
+    "zh-CN": "柔焦电影暗角（YuanBot 官方内置 MotionCut v3.0 素材）"
+  },
+  "title": {
+    "en": "Soft Cinema Vignette",
+    "zh-CN": "柔焦电影暗角"
+  },
+  "tokensPath": null,
+  "tracks": null,
+  "verifiedOfficial": true,
+  "version": "1.0.0"
+}

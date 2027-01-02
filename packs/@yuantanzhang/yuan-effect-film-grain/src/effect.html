@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body,canvas{margin:0;width:100%;height:100%;background:transparent;display:block;overflow:hidden}</style></head><body><canvas id="c"></canvas><script>
+const c = document.getElementById('c'), x = c.getContext('2d');
+function draw(t) {
+  const w = c.width = 480, h = c.height = 270;
+  const img = x.createImageData(w, h), d = img.data;
+  let s = (Math.floor(t * 24) * 2654435761) >>> 0;
+  for (let i = 0; i < d.length; i += 4) {
+    s = (s * 1664525 + 1013904223) >>> 0;
+    const v = (s >>> 24);
+    d[i] = d[i + 1] = d[i + 2] = v;
+    d[i + 3] = 28;
+  }
+  x.putImageData(img, 0, 0);
+}
+window.film = { duration: 4, frame(t) { draw(t); } };
+if (!window.filmHost) { let t0 = 0; const tick = (n) => { if (!t0) t0 = n; draw(((n - t0) / 1000) % 4); requestAnimationFrame(tick); }; draw(1.0); requestAnimationFrame(tick); }
+</script></body></html>

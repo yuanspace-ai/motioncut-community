@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #f5f3ee; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", sans-serif; }
+  #viewport { position: fixed; inset: 0; overflow: hidden; }
+  #canvas { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; margin-left: -960px; margin-top: -540px; transform-origin: center center; }
+  #canvas { color: #14161a; }
+      .wrap { width: 100%; height: 100%; padding: 92px 136px; display: flex; flex-direction: column; }
+      .head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 52px; }
+      .head h1 { font-size: 68px; font-weight: 800; letter-spacing: -0.02em; }
+      .pill { font-size: 26px; font-weight: 600; padding: 12px 26px; border-radius: 999px; background: #14161a; color: #fff; }
+      .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; flex: 1; }
+      .card { background: #fff; border: 2px solid rgba(20,22,26,.09); border-radius: 28px; padding: 54px; display: flex; flex-direction: column; box-shadow: 0 24px 60px rgba(20,22,26,.06); }
+      .card.win { background: #14161a; color: #f8f9fb; border-color: #14161a; }
+      .tag { font-size: 24px; font-weight: 700; letter-spacing: .08em; opacity: .62; margin-bottom: 18px; }
+      .card h2 { font-size: 46px; font-weight: 800; margin-bottom: 14px; }
+      .price { font-size: 86px; font-weight: 800; letter-spacing: -0.03em; margin: 18px 0 34px; }
+      .card.win .price { color: #60a5fa; }
+      .rows { list-style: none; display: flex; flex-direction: column; gap: 22px; font-size: 32px; line-height: 1.4; }
+      .rows li { display: flex; justify-content: space-between; padding-top: 20px; border-top: 1px solid rgba(128,128,128,.22); }
+      .rows b { font-weight: 700; }
+</style></head>
+<body>
+<div id="viewport"><div id="canvas"><div class="wrap">
+        <div class="head" id="h"><h1>一笔账算清真实投入产出</h1><span class="pill">真实成本对照</span></div>
+        <div class="cols">
+          <div class="card" id="c1">
+            <div class="tag">传统人工流程</div>
+            <h2>单人反复切换工具</h2>
+            <div class="price">6.5 小时</div>
+            <ul class="rows">
+              <li><span>素材检索与整理</span><b>120 分钟</b></li>
+              <li><span>初剪与字幕对齐</span><b>180 分钟</b></li>
+              <li><span>返工修改与导出</span><b>90 分钟</b></li>
+            </ul>
+          </div>
+          <div class="card win" id="c2">
+            <div class="tag">AI 工作流协同</div>
+            <h2>端到端流水线自动推进</h2>
+            <div class="price">38 分钟</div>
+            <ul class="rows">
+              <li><span>自动归类与封面生成</span><b>3 分钟</b></li>
+              <li><span>语义粗剪与字幕校准</span><b>22 分钟</b></li>
+              <li><span>框选审片与一键精修</span><b>13 分钟</b></li>
+            </ul>
+          </div>
+        </div>
+      </div></div></div>
+<script>
+(() => {
+  const cv = document.getElementById('canvas');
+  const fit = () => {
+    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    cv.style.transform = 'scale(' + s.toFixed(6) + ')';
+  };
+  fit();
+  window.addEventListener('resize', fit);
+})();
+const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+      window.film = {
+        duration: 4.2,
+        frame(t) {
+          const h = ease(t / 0.4), a = ease((t - 0.15) / 0.55), b = ease((t - 0.35) / 0.55);
+          document.getElementById('h').style.cssText = 'opacity:' + h + ';transform:translateY(' + ((1 - h) * 24) + 'px)';
+          document.getElementById('c1').style.cssText = 'opacity:' + a + ';transform:translateY(' + ((1 - a) * 40) + 'px)';
+          document.getElementById('c2').style.cssText = 'opacity:' + b + ';transform:translateY(' + ((1 - b) * 40) + 'px)';
+        }
+      };
+if (!window.filmHost) {
+  let t0 = 0;
+  const tick = (now) => {
+    if (!t0) t0 = now;
+    window.film.frame(((now - t0) / 1000) % 4.2);
+    requestAnimationFrame(tick);
+  };
+  window.film.frame(1.6);
+  requestAnimationFrame(tick);
+}
+</script></body></html>
